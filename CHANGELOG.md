@@ -3,6 +3,9 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: pregled pre i posle na telefonu (samo snimci, ništa nije menjano)
+Tvoje „pokaži šta smo promenili vizuelno na telefonu, kako je bilo pre a kako je sada“. Snimci i video u `notes/telefon-pre-posle-2026-11-28/` (README objašnjava kako je „pre“ vraćen u pregledaču iz rezervi). Vidljive izmene: Our Work prvi ekran centriran, brojke u studijama jedna ispod druge, tekst ispod naslova na Home bez fade-a, Ballerine screenshotovi bez fade-a. Iste na oko: pozadine na Home i Resources, oblici na servisnim stranicama, dugme na Careers.
+
 ## 28.11.2026: pun audit posle rasporeda na telefonu (samo merenje)
 Sve u `reports/psi-2026-11-28/full-3x-after-phone-layout/`. Telefon u proseku 91 (bez sporih merenja 93,1), desktop 98, A11y 98,8, BP 100, SEO 66 (staging). Zeleno na telefonu: sve glavne stranice osim Bloga, svih 5 studija, 3 blog posta. Žuto: Blog i 19 blog postova (82–89; slike i font ostaju po tvojoj odluci). Pregledač: 0 JS grešaka, 0 pokvarenih slika, 0 horizontalnog skrola.
 
