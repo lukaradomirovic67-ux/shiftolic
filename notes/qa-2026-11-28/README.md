@@ -8,13 +8,11 @@ Tvoje „uradi QA celog sajta i reci šta je ostalo … i pronađi ako ima na te
 - Meni je proveren na 360, 375 i 390 px, a proverene su i forme i stranica 404.
 - Skripte su u `skripte/`, a podaci (visine svih sekcija na svim širinama, linkovi) u `podaci/`.
 
-## 1. Greška: meni na telefonu (svi telefoni)
-Kad se u meniju otvori **Services**, ostatak menija pada ispod ekrana, a meni ne može da se skroluje prstom. Slika: `telefon-meni.png`.
-- Na 360 i 375 px ne vide se kartica Growth, Resources i dugme „Book a call“.
-- Na 390 px vidi se Growth, ali Resources i „Book a call“ ostaju ispod ekrana.
-- Do njih se stiže samo ako se Services ponovo zatvori.
-- Uzrok: navbar je `fixed`, a meni nema svoj skrol.
-- Predlog (čeka tvoje „da“): na tablet i telefon breakpoint-u meni dobija najveću visinu „ekran minus navbar“ i sopstveni skrol. Dok sve staje na ekran, izgled se ne menja.
+## 1. Meni na telefonu: radi (ispravka istog dana)
+U prvoj verziji ovog izveštaja stajalo je da posle otvaranja **Services** ostatak menija ne može da se dosegne. To nije tačno. Lista u meniju (`navbar-links_holder`) ima sopstveni skrol, i sa pravim dodirom prstom sve se dosegne na 360 × 740: Growth, Our Work, Pricing, Resources i „Book a call“.
+- Moj prvi test je koristio simulirani gest skrola, koji ovu listu nije pomerao.
+- Ponovo provereno sa pravim dodirom (`skripte/touch-test.js`) i direktnim skrolom liste (`skripte/menu-holder.js`).
+- Slika: `telefon-meni.png`. Ništa nije menjano.
 
 ## 2. Previsoke sekcije na telefonu (390 × 844)
 Slika: `telefon-visoke-sekcije.png`. Jedan ekran telefona je 844 px.
@@ -63,16 +61,15 @@ Na blog postu tekst počinje posle oko 2 ekrana: naslov sa slikom, Share, „In 
 Ažurirano iz dokumenta „Nues: dan lansiranja, šta je ostalo“ (22.11.), `MANUAL_TASKS.md`, `QUESTIONS.md` i `notes/nereseno.md`, sa proverom na stagingu.
 
 **A. Tvoje odluke i odobrenja (pre lansiranja)**
-1. Meni na telefonu (odeljak 1): moj predlog čeka „da“.
-2. Previsoke sekcije (odeljak 2): koje menjamo.
-3. Glavni domen: `www.nues.agency` ili `nues.agency`. Predlog je www; sve je već pripremljeno za www.
-4. Webflow Integrations stranica: predlog je da ostane draft dok se ne napišu vodiči, a `/integrations` ide na `/resources`.
-5. Tekstovi nove Let's talk forme (copy nije finalan).
-6. Privacy Policy:
+1. Previsoke sekcije (odeljak 2): skice su u `notes/telefon-sekcije-skice-2026-11-28/`.
+2. Glavni domen: `www.nues.agency` ili `nues.agency`. Predlog je www; sve je već pripremljeno za www.
+3. Webflow Integrations stranica: predlog je da ostane draft dok se ne napišu vodiči, a `/integrations` ide na `/resources`.
+4. Tekstovi nove Let's talk forme (copy nije finalan).
+5. Privacy Policy:
    - rečenica da se ono što posetilac unese u formu čuva u Google tabeli i pre slanja (ja pišem predlog);
    - datum „Last updated: Oct 19, 2026“ na Privacy i Terms ažurirati pri lansiranju.
-7. Aeonik licenca (CoType): proveriti koja je licenca kupljena. Standardni web ugovor dozvoljava online samo njihove WOFF fajlove, a sada je OTF (`MANUAL_TASKS.md` 12).
-8. FAQ: 30 odgovora i 4 otvorena pitanja čekaju tim (`notes/nereseno.md`). Posle toga ide FAQPage schema na 6 stranica.
+6. Aeonik licenca (CoType): proveriti koja je licenca kupljena. Standardni web ugovor dozvoljava online samo njihove WOFF fajlove, a sada je OTF (`MANUAL_TASKS.md` 12).
+7. FAQ: 30 odgovora i 4 otvorena pitanja čekaju tim (`notes/nereseno.md`). Posle toga ide FAQPage schema na 6 stranica.
 
 **B. Forma na nalozima firme (pre lansiranja)**
 1. Cal.com nalog firme i događaj od 30 minuta. Pošalješ mi korisničko ime, ja menjam `data-cal-link`.
