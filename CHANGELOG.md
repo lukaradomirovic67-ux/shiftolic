@@ -3,6 +3,21 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: veća površina za klik na 6 sitnih linkova, izgled isti (objavljeno na staging)
+Tvoje „da uradimo ovo jedno po jedno“ (stavka 2). Rezerva: `backup/tap-areas-2026-11-28/styles-before.json` (nijedna od ovih klasa ranije nije imala padding ni margin).
+
+| Klasa (Webflow stil, sve širine) | Gde | Dodato | Visina za klik pre → posle (telefon / desktop) |
+|---|---|---|---|
+| `footer-v2_rating` | „5.0 on Clutch“ u footeru, svaka stranica | padding 6px gore/dole, margin −6px | 14 → 26 / 14 → 26 px |
+| `home-cta_rating-link` | „5.0“ Clutch u Home CTA | padding 6px, margin −6px | 14 → 26 / 14 → 26 px |
+| `ow-badges_clutch` | Clutch bedž u Our Work hero-u | padding 5px, margin −5px | 16 → 26 / 18 → 28 px |
+| `pr-faq_link` | „Ask it on the call“, Pricing FAQ | padding 4px (inline, ne pomera red) | 19 → 27 / 21 → 29 px |
+| `svc-faq_link` | „Ask it on the call“, Services FAQ | padding 4px | 19 → 27 / 21 → 29 px |
+| `bp-crumbs_link` | breadcrumb na blog postovima | padding 2px, margin −2px | 20 → 24 / 21 → 25 px |
+
+- Izgled: snimci oko svakog linka pre i posle, telefon 390 i desktop 1440, isti piksel po piksel (najveća razlika 1 od 255).
+- Nije menjano: klizač na Our Work (već ima nevidljivu površinu za klik od 24 px preko `::before`), godine na About timeline-u (vidljivi krugovi, veća površina bi promenila izgled), legal linkovi u footeru (23 px, praktično na granici).
+
 ## 28.11.2026: korak 1 posle QA-a (tvoje „uradi ovo pa idemo dalje“)
 | Šta | Gde | Pre | Posle |
 |---|---|---|---|

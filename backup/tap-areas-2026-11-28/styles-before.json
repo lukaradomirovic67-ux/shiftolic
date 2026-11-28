@@ -1,0 +1,7 @@
+{"note": "28.11.2026, before the tap-area change: none of these six classes had padding or margin at any breakpoint (query_styles).",
+ "footer-v2_rating": {"base": {"display": "flex", "align-items": "center", "grid-column-gap": "0.9375rem", "transition": "opacity 300ms ease"}},
+ "home-cta_rating-link": {"base": {"display": "flex", "align-items": "center", "grid-column-gap": "0.625rem", "grid-row-gap": "0.625rem", "transition": "opacity 300ms ease", "color": "inherit", "text-decoration": "none"}},
+ "ow-badges_clutch": {"base": {"display": "flex", "align-items": "center", "grid-column-gap": "10px", "transition": "opacity 300ms ease", "color": "inherit", "text-decoration": "none"}},
+ "pr-faq_link": {"base": {"color": "#ffffff", "text-decoration": "underline", "text-decoration-color": "rgba(255, 255, 255, 0.4)", "transition": "text-decoration-color, color 300ms ease"}},
+ "svc-faq_link": {"base": {"color": "#ffffff", "font-weight": "500", "text-decoration": "underline", "text-decoration-color": "rgba(255, 255, 255, 0.4)", "transition": "text-decoration-color, color 300ms ease"}},
+ "bp-crumbs_link": {"base": {"color": "rgba(255,255,255,0.6)", "text-decoration": "none", "transition": "color, opacity 300ms ease"}}}
