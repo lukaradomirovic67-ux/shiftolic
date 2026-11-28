@@ -2,6 +2,11 @@
 
 Stvari koje su namerno ostavljene kakve jesu, da se reše kasnije. Novije na vrhu.
 
+## Slike na case stranicama i Our Work ostaju kakve jesu (28.11.2026)
+Tvoja odluka: „nemoj dirati ovo, zaboravi“. Ne radi se:
+- kartice „sledeći projekat“ na dnu case stranica (Our Works Template) i dalje na telefonu skidaju snimak od 1200 px (na Ballerine oko 1,1 MB; sa poljem od 640 px bilo bi oko 0,4 MB);
+- slika u tabovima na Our Work (2400 px, 96 KB) i slike u slajderu (48–60 KB).
+
 ## Biografija autora na blog postovima ostaje skraćena na 3 reda (28.11.2026)
 Tvoja odluka: „biografiju ne diraj, ostaje kako jeste“. Na svih 23 posta bio (`bp-author_bio`) ostaje odsečen na 3 reda, bez „više“. Skica predloga koji nije usvojen: `notes/skica-bio-2026-11-28/`.
 
