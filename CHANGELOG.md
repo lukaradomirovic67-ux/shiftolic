@@ -3,6 +3,9 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: QA celog sajta i šta je ostalo (samo provera)
+Sve u `notes/qa-2026-11-28/`. 43 stranice na 5 širina (360, 390, 430, 768, 1440): horizontalni skrol 0, JS greške 0, pokvarene slike 0, SEO head bez duplikata. Nađeno: meni na telefonu, kad se otvori Services ostatak menija (Resources, „Book a call“, na 360/375 i Growth) je ispod ekrana i ne skroluje se; previsoke sekcije na telefonu: brojke „Measured after launch“ 4,5 ekrana, Tim 3,8, footer 2,5, vrednosti na Careers 2,3. Flow Conf post ima OG sliku u AVIF formatu. Spisak svega što je ostalo je u README-u.
+
 ## 28.11.2026: konačni audit (samo merenje)
 Sve u `reports/psi-2026-11-28/final-3x/`. Telefon 91 (bez sporih merenja PageSpeed servera 92,7), desktop 98, A11y 99, BP 100, SEO 66 (staging). Zeleno: telefon 22 od 42, desktop 41 od 42 (Home desktop 87 zbog jednog sporog merenja: 95 / 95 / 72). Žuto na telefonu: Blog, Let's talk (89) i 18 blog postova. Pregledač: 0 JS grešaka, 0 pokvarenih slika, 0 horizontalnog skrola. Staging je između dva audita objavio tim (19:32).
 

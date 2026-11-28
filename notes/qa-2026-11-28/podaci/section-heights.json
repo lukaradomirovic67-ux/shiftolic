@@ -1,0 +1,6768 @@
+{
+"/about": {
+"p390": [
+{
+"sel": "header.about-hero",
+"h": 844,
+"screens": 1
+},
+{
+"sel": "section.about-story",
+"h": 1135,
+"screens": 1.34
+},
+{
+"sel": "section.section_team",
+"h": 3237,
+"screens": 3.84
+},
+{
+"sel": "section.about-timeline",
+"h": 956,
+"screens": 1.13
+},
+{
+"sel": "section.about-map",
+"h": 822,
+"screens": 0.97
+},
+{
+"sel": "section.about-photos",
+"h": 1460,
+"screens": 1.73
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.about-hero",
+"h": 740,
+"screens": 1
+},
+{
+"sel": "section.about-story",
+"h": 1135,
+"screens": 1.53
+},
+{
+"sel": "section.section_team",
+"h": 3275,
+"screens": 4.43
+},
+{
+"sel": "section.about-timeline",
+"h": 924,
+"screens": 1.25
+},
+{
+"sel": "section.about-map",
+"h": 846,
+"screens": 1.14
+},
+{
+"sel": "section.about-photos",
+"h": 1460,
+"screens": 1.97
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.about-hero",
+"h": 932,
+"screens": 1
+},
+{
+"sel": "section.about-story",
+"h": 1110,
+"screens": 1.19
+},
+{
+"sel": "section.section_team",
+"h": 3237,
+"screens": 3.47
+},
+{
+"sel": "section.about-timeline",
+"h": 998,
+"screens": 1.07
+},
+{
+"sel": "section.about-map",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.about-photos",
+"h": 1460,
+"screens": 1.57
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.about-hero",
+"h": 1024,
+"screens": 1
+},
+{
+"sel": "section.about-story",
+"h": 1488,
+"screens": 1.45
+},
+{
+"sel": "section.section_team",
+"h": 2014,
+"screens": 1.97
+},
+{
+"sel": "section.about-timeline",
+"h": 1472,
+"screens": 1.44
+},
+{
+"sel": "section.about-map",
+"h": 926,
+"screens": 0.9
+},
+{
+"sel": "section.about-photos",
+"h": 1702,
+"screens": 1.66
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.about-hero",
+"h": 900,
+"screens": 1
+},
+{
+"sel": "section.about-story",
+"h": 1284,
+"screens": 1.43
+},
+{
+"sel": "section.section_team",
+"h": 1198,
+"screens": 1.33
+},
+{
+"sel": "section.about-timeline.is-scroll",
+"h": 3985,
+"screens": 4.43
+},
+{
+"sel": "section.about-map",
+"h": 1089,
+"screens": 1.21
+},
+{
+"sel": "section.about-photos",
+"h": 1050,
+"screens": 1.17
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/services/design-development": {
+"p390": [
+{
+"sel": "section.svc-hero",
+"h": 860,
+"screens": 1.02
+},
+{
+"sel": "section.section_trusted.is-launch",
+"h": 1282,
+"screens": 1.52
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1139,
+"screens": 1.35
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1425,
+"screens": 1.69
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 3796,
+"screens": 4.5
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.svc-section-dark",
+"h": 903,
+"screens": 1.07
+},
+{
+"sel": "section.section_cta-v2.w-variant-666a50c4-1629-1511-16f6-70ab5c6e2c45",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.svc-hero",
+"h": 860,
+"screens": 1.16
+},
+{
+"sel": "section.section_trusted.is-launch",
+"h": 1321,
+"screens": 1.79
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1161,
+"screens": 1.57
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1507,
+"screens": 2.04
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 3359,
+"screens": 4.54
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.svc-section-dark",
+"h": 943,
+"screens": 1.27
+},
+{
+"sel": "section.section_cta-v2.w-variant-666a50c4-1629-1511-16f6-70ab5c6e2c45",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.svc-hero",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.section_trusted.is-launch",
+"h": 1282,
+"screens": 1.38
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1139,
+"screens": 1.22
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1425,
+"screens": 1.53
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 4165,
+"screens": 4.47
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.svc-section-dark",
+"h": 864,
+"screens": 0.93
+},
+{
+"sel": "section.section_cta-v2.w-variant-666a50c4-1629-1511-16f6-70ab5c6e2c45",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.svc-hero",
+"h": 960,
+"screens": 0.94
+},
+{
+"sel": "section.section_trusted.is-launch",
+"h": 1191,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1327,
+"screens": 1.3
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1948,
+"screens": 1.9
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 4662,
+"screens": 4.55
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1028,
+"screens": 1
+},
+{
+"sel": "section.section_cta-v2.w-variant-666a50c4-1629-1511-16f6-70ab5c6e2c45",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.svc-hero",
+"h": 1080,
+"screens": 1.2
+},
+{
+"sel": "section.section_trusted.is-launch",
+"h": 806,
+"screens": 0.9
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1048,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1498,
+"screens": 1.66
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 4208,
+"screens": 4.68
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.svc-section-dark",
+"h": 1166,
+"screens": 1.3
+},
+{
+"sel": "section.section_cta-v2.w-variant-666a50c4-1629-1511-16f6-70ab5c6e2c45",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/": {
+"p390": [
+{
+"sel": "section.section_home-hero",
+"h": 1052,
+"screens": 1.25
+},
+{
+"sel": "section.section_trusted",
+"h": 1282,
+"screens": 1.52
+},
+{
+"sel": "section.section_home-projects",
+"h": 1474,
+"screens": 1.75
+},
+{
+"sel": "section.section_home-ways",
+"h": 1516,
+"screens": 1.8
+},
+{
+"sel": "section.section_home-why",
+"h": 1163,
+"screens": 1.38
+},
+{
+"sel": "section.section_home-cta",
+"h": 546,
+"screens": 0.65
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.section_home-crew",
+"h": 1573,
+"screens": 1.86
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.section_home-hero",
+"h": 1156,
+"screens": 1.56
+},
+{
+"sel": "section.section_trusted",
+"h": 1282,
+"screens": 1.73
+},
+{
+"sel": "section.section_home-projects",
+"h": 1477,
+"screens": 2
+},
+{
+"sel": "section.section_home-ways",
+"h": 1487,
+"screens": 2.01
+},
+{
+"sel": "section.section_home-why",
+"h": 1187,
+"screens": 1.6
+},
+{
+"sel": "section.section_home-cta",
+"h": 583,
+"screens": 0.79
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.section_home-crew",
+"h": 1573,
+"screens": 2.13
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.section_home-hero",
+"h": 1052,
+"screens": 1.13
+},
+{
+"sel": "section.section_trusted",
+"h": 1282,
+"screens": 1.38
+},
+{
+"sel": "section.section_home-projects",
+"h": 1519,
+"screens": 1.63
+},
+{
+"sel": "section.section_home-ways",
+"h": 1527,
+"screens": 1.64
+},
+{
+"sel": "section.section_home-why",
+"h": 1163,
+"screens": 1.25
+},
+{
+"sel": "section.section_home-cta",
+"h": 546,
+"screens": 0.59
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.section_home-crew",
+"h": 1573,
+"screens": 1.69
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.section_home-hero",
+"h": 1193,
+"screens": 1.16
+},
+{
+"sel": "section.section_trusted",
+"h": 1191,
+"screens": 1.16
+},
+{
+"sel": "section.section_home-projects",
+"h": 1960,
+"screens": 1.91
+},
+{
+"sel": "section.section_home-ways",
+"h": 1921,
+"screens": 1.88
+},
+{
+"sel": "section.section_home-why",
+"h": 1009,
+"screens": 0.99
+},
+{
+"sel": "section.section_home-cta",
+"h": 609,
+"screens": 0.59
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.section_home-crew",
+"h": 1752,
+"screens": 1.71
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.section_home-hero",
+"h": 900,
+"screens": 1
+},
+{
+"sel": "section.section_trusted",
+"h": 806,
+"screens": 0.9
+},
+{
+"sel": "section.section_home-projects",
+"h": 1498,
+"screens": 1.66
+},
+{
+"sel": "section.section_home-ways",
+"h": 1328,
+"screens": 1.48
+},
+{
+"sel": "section.section_home-why",
+"h": 1067,
+"screens": 1.19
+},
+{
+"sel": "section.section_home-cta",
+"h": 550,
+"screens": 0.61
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.section_home-crew",
+"h": 948,
+"screens": 1.05
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/services": {
+"p390": [
+{
+"sel": "section.svc-hero.is-overview.is-ready",
+"h": 844,
+"screens": 1
+},
+{
+"sel": "section.section_trusted",
+"h": 1282,
+"screens": 1.52
+},
+{
+"sel": "section.services-tabs",
+"h": 1284,
+"screens": 1.52
+},
+{
+"sel": "section.section_services-compare",
+"h": 1052,
+"screens": 1.25
+},
+{
+"sel": "section.section_services-ask.is-ready",
+"h": 1133,
+"screens": 1.34
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 3796,
+"screens": 4.5
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 903,
+"screens": 1.07
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.svc-hero.is-overview.is-ready",
+"h": 740,
+"screens": 1
+},
+{
+"sel": "section.section_trusted",
+"h": 1321,
+"screens": 1.79
+},
+{
+"sel": "section.services-tabs",
+"h": 1284,
+"screens": 1.73
+},
+{
+"sel": "section.section_services-compare",
+"h": 1054,
+"screens": 1.42
+},
+{
+"sel": "section.section_services-ask.is-ready",
+"h": 1133,
+"screens": 1.53
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 3359,
+"screens": 4.54
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 943,
+"screens": 1.27
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.svc-hero.is-overview.is-ready",
+"h": 932,
+"screens": 1
+},
+{
+"sel": "section.section_trusted",
+"h": 1282,
+"screens": 1.38
+},
+{
+"sel": "section.services-tabs",
+"h": 1280,
+"screens": 1.37
+},
+{
+"sel": "section.section_services-compare",
+"h": 1052,
+"screens": 1.13
+},
+{
+"sel": "section.section_services-ask.is-ready",
+"h": 1095,
+"screens": 1.18
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 4165,
+"screens": 4.47
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 864,
+"screens": 0.93
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.svc-hero.is-overview.is-ready",
+"h": 1024,
+"screens": 1
+},
+{
+"sel": "section.section_trusted",
+"h": 1191,
+"screens": 1.16
+},
+{
+"sel": "section.services-tabs",
+"h": 1178,
+"screens": 1.15
+},
+{
+"sel": "section.section_services-compare",
+"h": 1068,
+"screens": 1.04
+},
+{
+"sel": "section.section_services-ask.is-ready",
+"h": 1176,
+"screens": 1.15
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 4662,
+"screens": 4.55
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 1028,
+"screens": 1
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.svc-hero.is-overview.is-ready",
+"h": 900,
+"screens": 1
+},
+{
+"sel": "section.section_trusted",
+"h": 806,
+"screens": 0.9
+},
+{
+"sel": "section.services-tabs",
+"h": 3948,
+"screens": 4.39
+},
+{
+"sel": "section.section_services-compare",
+"h": 1199,
+"screens": 1.33
+},
+{
+"sel": "section.section_services-ask.is-ready",
+"h": 1291,
+"screens": 1.43
+},
+{
+"sel": "section.svc-section-dark.nr-on",
+"h": 4208,
+"screens": 4.68
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 1166,
+"screens": 1.3
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/pricing": {
+"p390": [
+{
+"sel": "header.pr-hero",
+"h": 1759,
+"screens": 2.08
+},
+{
+"sel": "section.pr-section.is-light",
+"h": 2031,
+"screens": 2.41
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1327,
+"screens": 1.57
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 954,
+"screens": 1.13
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.pr-section.is-faq",
+"h": 944,
+"screens": 1.12
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.pr-hero",
+"h": 1759,
+"screens": 2.38
+},
+{
+"sel": "section.pr-section.is-light",
+"h": 2052,
+"screens": 2.77
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1327,
+"screens": 1.79
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 981,
+"screens": 1.33
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.pr-section.is-faq",
+"h": 978,
+"screens": 1.32
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.pr-hero",
+"h": 1759,
+"screens": 1.89
+},
+{
+"sel": "section.pr-section.is-light",
+"h": 2031,
+"screens": 2.18
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1327,
+"screens": 1.42
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 954,
+"screens": 1.02
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.pr-section.is-faq",
+"h": 938,
+"screens": 1.01
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.pr-hero",
+"h": 1676,
+"screens": 1.64
+},
+{
+"sel": "section.pr-section.is-light",
+"h": 1062,
+"screens": 1.04
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1679,
+"screens": 1.64
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1033,
+"screens": 1.01
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.pr-section.is-faq",
+"h": 1056,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.pr-hero",
+"h": 1495,
+"screens": 1.66
+},
+{
+"sel": "section.pr-section.is-light",
+"h": 1001,
+"screens": 1.11
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1248,
+"screens": 1.39
+},
+{
+"sel": "section.pr-section.is-dark",
+"h": 1168,
+"screens": 1.3
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.pr-section.is-faq",
+"h": 1162,
+"screens": 1.29
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/services/webflow-development": {
+"p390": [
+{
+"sel": "section.svc-hero.w-variant-d6f767e0-ac36-3087-bd37-44a60a9cc777",
+"h": 860,
+"screens": 1.02
+},
+{
+"sel": "section.section_trusted.is-build",
+"h": 1282,
+"screens": 1.52
+},
+{
+"sel": "section.svc-section-dark.is-build",
+"h": 1139,
+"screens": 1.35
+},
+{
+"sel": "section.svc-section-dark.w-variant-3b3cc24f-0b79-50ac-4f8f-f0600c3ba13",
+"h": 1425,
+"screens": 1.69
+},
+{
+"sel": "section.svc-section-dark.w-variant-bb13aff5-1855-7023-72ad-d8e9a78dc9c",
+"h": 3796,
+"screens": 4.5
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 903,
+"screens": 1.07
+},
+{
+"sel": "section.section_cta-v2.w-variant-14d66c0a-c755-28c3-55a4-208379cd344a",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.svc-hero.w-variant-d6f767e0-ac36-3087-bd37-44a60a9cc777",
+"h": 860,
+"screens": 1.16
+},
+{
+"sel": "section.section_trusted.is-build",
+"h": 1321,
+"screens": 1.79
+},
+{
+"sel": "section.svc-section-dark.is-build",
+"h": 1161,
+"screens": 1.57
+},
+{
+"sel": "section.svc-section-dark.w-variant-3b3cc24f-0b79-50ac-4f8f-f0600c3ba13",
+"h": 1507,
+"screens": 2.04
+},
+{
+"sel": "section.svc-section-dark.w-variant-bb13aff5-1855-7023-72ad-d8e9a78dc9c",
+"h": 3359,
+"screens": 4.54
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 943,
+"screens": 1.27
+},
+{
+"sel": "section.section_cta-v2.w-variant-14d66c0a-c755-28c3-55a4-208379cd344a",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.svc-hero.w-variant-d6f767e0-ac36-3087-bd37-44a60a9cc777",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.section_trusted.is-build",
+"h": 1282,
+"screens": 1.38
+},
+{
+"sel": "section.svc-section-dark.is-build",
+"h": 1139,
+"screens": 1.22
+},
+{
+"sel": "section.svc-section-dark.w-variant-3b3cc24f-0b79-50ac-4f8f-f0600c3ba13",
+"h": 1425,
+"screens": 1.53
+},
+{
+"sel": "section.svc-section-dark.w-variant-bb13aff5-1855-7023-72ad-d8e9a78dc9c",
+"h": 4165,
+"screens": 4.47
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 864,
+"screens": 0.93
+},
+{
+"sel": "section.section_cta-v2.w-variant-14d66c0a-c755-28c3-55a4-208379cd344a",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.svc-hero.w-variant-d6f767e0-ac36-3087-bd37-44a60a9cc777",
+"h": 960,
+"screens": 0.94
+},
+{
+"sel": "section.section_trusted.is-build",
+"h": 1191,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark.is-build",
+"h": 1327,
+"screens": 1.3
+},
+{
+"sel": "section.svc-section-dark.w-variant-3b3cc24f-0b79-50ac-4f8f-f0600c3ba13",
+"h": 1948,
+"screens": 1.9
+},
+{
+"sel": "section.svc-section-dark.w-variant-bb13aff5-1855-7023-72ad-d8e9a78dc9c",
+"h": 4662,
+"screens": 4.55
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 1028,
+"screens": 1
+},
+{
+"sel": "section.section_cta-v2.w-variant-14d66c0a-c755-28c3-55a4-208379cd344a",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.svc-hero.w-variant-d6f767e0-ac36-3087-bd37-44a60a9cc777",
+"h": 1080,
+"screens": 1.2
+},
+{
+"sel": "section.section_trusted.is-build",
+"h": 806,
+"screens": 0.9
+},
+{
+"sel": "section.svc-section-dark.is-build",
+"h": 1048,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark.w-variant-3b3cc24f-0b79-50ac-4f8f-f0600c3ba13",
+"h": 1498,
+"screens": 1.66
+},
+{
+"sel": "section.svc-section-dark.w-variant-bb13aff5-1855-7023-72ad-d8e9a78dc9c",
+"h": 4208,
+"screens": 4.68
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.svc-section-dark.w-variant-a593d9fb-e396-ed5e-4975-2df08be9acd",
+"h": 1166,
+"screens": 1.3
+},
+{
+"sel": "section.section_cta-v2.w-variant-14d66c0a-c755-28c3-55a4-208379cd344a",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/services/seo-aeo": {
+"p390": [
+{
+"sel": "section.svc-hero.w-variant-a61a9363-49cf-4ab6-4439-8c36225edb21",
+"h": 860,
+"screens": 1.02
+},
+{
+"sel": "section.section_trusted.is-seo",
+"h": 1282,
+"screens": 1.52
+},
+{
+"sel": "section.svc-section-dark.is-seo",
+"h": 1179,
+"screens": 1.4
+},
+{
+"sel": "section.svc-section-dark.w-variant-544cc956-3ae9-99cf-c291-3528d10409f",
+"h": 1425,
+"screens": 1.69
+},
+{
+"sel": "section.svc-section-dark.w-variant-8304371c-e6ee-ab6f-c266-0ec111eee84",
+"h": 3796,
+"screens": 4.5
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.svc-section-dark.w-variant-347a22aa-55f0-f75c-0731-e6f8e9c1fe7",
+"h": 903,
+"screens": 1.07
+},
+{
+"sel": "section.section_cta-v2.w-variant-14c55401-4874-d431-2e77-ab25d5bfb14a",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.svc-hero.w-variant-a61a9363-49cf-4ab6-4439-8c36225edb21",
+"h": 860,
+"screens": 1.16
+},
+{
+"sel": "section.section_trusted.is-seo",
+"h": 1321,
+"screens": 1.79
+},
+{
+"sel": "section.svc-section-dark.is-seo",
+"h": 1239,
+"screens": 1.67
+},
+{
+"sel": "section.svc-section-dark.w-variant-544cc956-3ae9-99cf-c291-3528d10409f",
+"h": 1507,
+"screens": 2.04
+},
+{
+"sel": "section.svc-section-dark.w-variant-8304371c-e6ee-ab6f-c266-0ec111eee84",
+"h": 3359,
+"screens": 4.54
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.svc-section-dark.w-variant-347a22aa-55f0-f75c-0731-e6f8e9c1fe7",
+"h": 943,
+"screens": 1.27
+},
+{
+"sel": "section.section_cta-v2.w-variant-14c55401-4874-d431-2e77-ab25d5bfb14a",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.svc-hero.w-variant-a61a9363-49cf-4ab6-4439-8c36225edb21",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.section_trusted.is-seo",
+"h": 1282,
+"screens": 1.38
+},
+{
+"sel": "section.svc-section-dark.is-seo",
+"h": 1179,
+"screens": 1.26
+},
+{
+"sel": "section.svc-section-dark.w-variant-544cc956-3ae9-99cf-c291-3528d10409f",
+"h": 1425,
+"screens": 1.53
+},
+{
+"sel": "section.svc-section-dark.w-variant-8304371c-e6ee-ab6f-c266-0ec111eee84",
+"h": 4165,
+"screens": 4.47
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.svc-section-dark.w-variant-347a22aa-55f0-f75c-0731-e6f8e9c1fe7",
+"h": 864,
+"screens": 0.93
+},
+{
+"sel": "section.section_cta-v2.w-variant-14c55401-4874-d431-2e77-ab25d5bfb14a",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.svc-hero.w-variant-a61a9363-49cf-4ab6-4439-8c36225edb21",
+"h": 960,
+"screens": 0.94
+},
+{
+"sel": "section.section_trusted.is-seo",
+"h": 1191,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark.is-seo",
+"h": 1387,
+"screens": 1.35
+},
+{
+"sel": "section.svc-section-dark.w-variant-544cc956-3ae9-99cf-c291-3528d10409f",
+"h": 1948,
+"screens": 1.9
+},
+{
+"sel": "section.svc-section-dark.w-variant-8304371c-e6ee-ab6f-c266-0ec111eee84",
+"h": 4662,
+"screens": 4.55
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.svc-section-dark.w-variant-347a22aa-55f0-f75c-0731-e6f8e9c1fe7",
+"h": 1028,
+"screens": 1
+},
+{
+"sel": "section.section_cta-v2.w-variant-14c55401-4874-d431-2e77-ab25d5bfb14a",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.svc-hero.w-variant-a61a9363-49cf-4ab6-4439-8c36225edb21",
+"h": 1080,
+"screens": 1.2
+},
+{
+"sel": "section.section_trusted.is-seo",
+"h": 806,
+"screens": 0.9
+},
+{
+"sel": "section.svc-section-dark.is-seo",
+"h": 1048,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark.w-variant-544cc956-3ae9-99cf-c291-3528d10409f",
+"h": 1498,
+"screens": 1.66
+},
+{
+"sel": "section.svc-section-dark.w-variant-8304371c-e6ee-ab6f-c266-0ec111eee84",
+"h": 4208,
+"screens": 4.68
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.svc-section-dark.w-variant-347a22aa-55f0-f75c-0731-e6f8e9c1fe7",
+"h": 1166,
+"screens": 1.3
+},
+{
+"sel": "section.section_cta-v2.w-variant-14c55401-4874-d431-2e77-ab25d5bfb14a",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/services/growth": {
+"p390": [
+{
+"sel": "section.svc-hero.w-variant-d4e9933a-2c80-3abf-fbec-dfbf5cb9c2b3",
+"h": 860,
+"screens": 1.02
+},
+{
+"sel": "section.section_trusted.is-plus",
+"h": 1282,
+"screens": 1.52
+},
+{
+"sel": "section.svc-section-dark.is-plus",
+"h": 1139,
+"screens": 1.35
+},
+{
+"sel": "section.svc-section-dark.w-variant-90cec5df-0c82-a49e-c3e1-b3feadcff69",
+"h": 1425,
+"screens": 1.69
+},
+{
+"sel": "section.svc-section-dark.w-variant-2f8a7ddb-6fea-ede0-efef-b8261ef51ea",
+"h": 3796,
+"screens": 4.5
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 1.01
+},
+{
+"sel": "section.svc-section-dark.w-variant-dfb1fff5-bdbe-b296-d468-8108b79d168",
+"h": 903,
+"screens": 1.07
+},
+{
+"sel": "section.section_cta-v2.w-variant-2d54d8e5-decf-9485-8bef-ef54d4c21356",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.svc-hero.w-variant-d4e9933a-2c80-3abf-fbec-dfbf5cb9c2b3",
+"h": 860,
+"screens": 1.16
+},
+{
+"sel": "section.section_trusted.is-plus",
+"h": 1321,
+"screens": 1.79
+},
+{
+"sel": "section.svc-section-dark.is-plus",
+"h": 1139,
+"screens": 1.54
+},
+{
+"sel": "section.svc-section-dark.w-variant-90cec5df-0c82-a49e-c3e1-b3feadcff69",
+"h": 1507,
+"screens": 2.04
+},
+{
+"sel": "section.svc-section-dark.w-variant-2f8a7ddb-6fea-ede0-efef-b8261ef51ea",
+"h": 3359,
+"screens": 4.54
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.section_reviews",
+"h": 880,
+"screens": 1.19
+},
+{
+"sel": "section.svc-section-dark.w-variant-dfb1fff5-bdbe-b296-d468-8108b79d168",
+"h": 943,
+"screens": 1.27
+},
+{
+"sel": "section.section_cta-v2.w-variant-2d54d8e5-decf-9485-8bef-ef54d4c21356",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.svc-hero.w-variant-d4e9933a-2c80-3abf-fbec-dfbf5cb9c2b3",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.section_trusted.is-plus",
+"h": 1282,
+"screens": 1.38
+},
+{
+"sel": "section.svc-section-dark.is-plus",
+"h": 1139,
+"screens": 1.22
+},
+{
+"sel": "section.svc-section-dark.w-variant-90cec5df-0c82-a49e-c3e1-b3feadcff69",
+"h": 1425,
+"screens": 1.53
+},
+{
+"sel": "section.svc-section-dark.w-variant-2f8a7ddb-6fea-ede0-efef-b8261ef51ea",
+"h": 4165,
+"screens": 4.47
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.section_reviews",
+"h": 857,
+"screens": 0.92
+},
+{
+"sel": "section.svc-section-dark.w-variant-dfb1fff5-bdbe-b296-d468-8108b79d168",
+"h": 864,
+"screens": 0.93
+},
+{
+"sel": "section.section_cta-v2.w-variant-2d54d8e5-decf-9485-8bef-ef54d4c21356",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.svc-hero.w-variant-d4e9933a-2c80-3abf-fbec-dfbf5cb9c2b3",
+"h": 960,
+"screens": 0.94
+},
+{
+"sel": "section.section_trusted.is-plus",
+"h": 1191,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark.is-plus",
+"h": 1327,
+"screens": 1.3
+},
+{
+"sel": "section.svc-section-dark.w-variant-90cec5df-0c82-a49e-c3e1-b3feadcff69",
+"h": 1948,
+"screens": 1.9
+},
+{
+"sel": "section.svc-section-dark.w-variant-2f8a7ddb-6fea-ede0-efef-b8261ef51ea",
+"h": 4662,
+"screens": 4.55
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.section_reviews",
+"h": 1059,
+"screens": 1.03
+},
+{
+"sel": "section.svc-section-dark.w-variant-dfb1fff5-bdbe-b296-d468-8108b79d168",
+"h": 1028,
+"screens": 1
+},
+{
+"sel": "section.section_cta-v2.w-variant-2d54d8e5-decf-9485-8bef-ef54d4c21356",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.svc-hero.w-variant-d4e9933a-2c80-3abf-fbec-dfbf5cb9c2b3",
+"h": 1080,
+"screens": 1.2
+},
+{
+"sel": "section.section_trusted.is-plus",
+"h": 806,
+"screens": 0.9
+},
+{
+"sel": "section.svc-section-dark.is-plus",
+"h": 1048,
+"screens": 1.16
+},
+{
+"sel": "section.svc-section-dark.w-variant-90cec5df-0c82-a49e-c3e1-b3feadcff69",
+"h": 1498,
+"screens": 1.66
+},
+{
+"sel": "section.svc-section-dark.w-variant-2f8a7ddb-6fea-ede0-efef-b8261ef51ea",
+"h": 4208,
+"screens": 4.68
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.section_reviews",
+"h": 1123,
+"screens": 1.25
+},
+{
+"sel": "section.svc-section-dark.w-variant-dfb1fff5-bdbe-b296-d468-8108b79d168",
+"h": 1166,
+"screens": 1.3
+},
+{
+"sel": "section.section_cta-v2.w-variant-2d54d8e5-decf-9485-8bef-ef54d4c21356",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/resources": {
+"p390": [
+{
+"sel": "header.res-hero",
+"h": 817,
+"screens": 0.97
+},
+{
+"sel": "section.res-notes",
+"h": 1430,
+"screens": 1.69
+},
+{
+"sel": "section.res-cases.is-ready",
+"h": 1013,
+"screens": 1.2
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.res-hero",
+"h": 817,
+"screens": 1.1
+},
+{
+"sel": "section.res-notes",
+"h": 1439,
+"screens": 1.94
+},
+{
+"sel": "section.res-cases.is-ready",
+"h": 996,
+"screens": 1.35
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.res-hero",
+"h": 778,
+"screens": 0.84
+},
+{
+"sel": "section.res-notes",
+"h": 1395,
+"screens": 1.5
+},
+{
+"sel": "section.res-cases.is-ready",
+"h": 1035,
+"screens": 1.11
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.res-hero",
+"h": 978,
+"screens": 0.95
+},
+{
+"sel": "section.res-notes",
+"h": 1326,
+"screens": 1.3
+},
+{
+"sel": "section.res-cases.is-ready",
+"h": 1344,
+"screens": 1.31
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.res-hero",
+"h": 1120,
+"screens": 1.24
+},
+{
+"sel": "section.res-notes",
+"h": 1073,
+"screens": 1.19
+},
+{
+"sel": "section.res-cases.is-ready",
+"h": 871,
+"screens": 0.97
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/our-work": {
+"p390": [
+{
+"sel": "section.ow-hero",
+"h": 1352,
+"screens": 1.6
+},
+{
+"sel": "section.ow-case.is-ready",
+"h": 1043,
+"screens": 1.24
+},
+{
+"sel": "section.ow-work",
+"h": 3745,
+"screens": 4.44
+},
+{
+"sel": "section.ow-numbers.nr-on",
+"h": 3796,
+"screens": 4.5
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1117,
+"screens": 1.32
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.ow-hero",
+"h": 1267,
+"screens": 1.71
+},
+{
+"sel": "section.ow-case.is-ready",
+"h": 1022,
+"screens": 1.38
+},
+{
+"sel": "section.ow-work",
+"h": 3576,
+"screens": 4.83
+},
+{
+"sel": "section.ow-numbers.nr-on",
+"h": 3359,
+"screens": 4.54
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1083,
+"screens": 1.46
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.ow-hero",
+"h": 1394,
+"screens": 1.5
+},
+{
+"sel": "section.ow-case.is-ready",
+"h": 1045,
+"screens": 1.12
+},
+{
+"sel": "section.ow-work",
+"h": 3922,
+"screens": 4.21
+},
+{
+"sel": "section.ow-numbers.nr-on",
+"h": 4165,
+"screens": 4.47
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1134,
+"screens": 1.22
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.ow-hero",
+"h": 1277,
+"screens": 1.25
+},
+{
+"sel": "section.ow-case.is-ready",
+"h": 1231,
+"screens": 1.2
+},
+{
+"sel": "section.ow-work",
+"h": 2115,
+"screens": 2.07
+},
+{
+"sel": "section.ow-numbers.nr-on",
+"h": 4662,
+"screens": 4.55
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1635,
+"screens": 1.6
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.ow-hero",
+"h": 1665,
+"screens": 1.85
+},
+{
+"sel": "section.ow-case.is-ready",
+"h": 1075,
+"screens": 1.19
+},
+{
+"sel": "section.ow-work",
+"h": 3263,
+"screens": 3.63
+},
+{
+"sel": "section.ow-numbers.nr-on",
+"h": 4208,
+"screens": 4.68
+},
+{
+"sel": "section.section_video-testimonials",
+"h": 1024,
+"screens": 1.14
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog": {
+"p390": [
+{
+"sel": "header.ins-hero",
+"h": 975,
+"screens": 1.16
+},
+{
+"sel": "section.ins-list",
+"h": 3778,
+"screens": 4.48
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.ins-hero",
+"h": 975,
+"screens": 1.32
+},
+{
+"sel": "section.ins-list",
+"h": 3847,
+"screens": 5.2
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.ins-hero",
+"h": 975,
+"screens": 1.05
+},
+{
+"sel": "section.ins-list",
+"h": 3778,
+"screens": 4.05
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.ins-hero",
+"h": 1151,
+"screens": 1.12
+},
+{
+"sel": "section.ins-list",
+"h": 2782,
+"screens": 2.72
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.ins-hero",
+"h": 1388,
+"screens": 1.54
+},
+{
+"sel": "section.ins-list",
+"h": 2005,
+"screens": 2.23
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/careers": {
+"p390": [
+{
+"sel": "header.section_careers-hero.is-split.is-in.is-settled",
+"h": 894,
+"screens": 1.06
+},
+{
+"sel": "section.section_careers-values",
+"h": 1941,
+"screens": 2.3
+},
+{
+"sel": "section.section_careers-benefits",
+"h": 931,
+"screens": 1.1
+},
+{
+"sel": "section.section_careers-jobs",
+"h": 753,
+"screens": 0.89
+},
+{
+"sel": "section.section_team",
+"h": 3237,
+"screens": 3.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.section_careers-hero.is-split.is-in.is-settled",
+"h": 864,
+"screens": 1.17
+},
+{
+"sel": "section.section_careers-values",
+"h": 1857,
+"screens": 2.51
+},
+{
+"sel": "section.section_careers-benefits",
+"h": 908,
+"screens": 1.23
+},
+{
+"sel": "section.section_careers-jobs",
+"h": 723,
+"screens": 0.98
+},
+{
+"sel": "section.section_team",
+"h": 3275,
+"screens": 4.43
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.section_careers-hero.is-split.is-in.is-settled",
+"h": 934,
+"screens": 1
+},
+{
+"sel": "section.section_careers-values",
+"h": 2053,
+"screens": 2.2
+},
+{
+"sel": "section.section_careers-benefits",
+"h": 962,
+"screens": 1.03
+},
+{
+"sel": "section.section_careers-jobs",
+"h": 793,
+"screens": 0.85
+},
+{
+"sel": "section.section_team",
+"h": 3237,
+"screens": 3.47
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.section_careers-hero.is-split.is-in.is-settled",
+"h": 1006,
+"screens": 0.98
+},
+{
+"sel": "section.section_careers-values",
+"h": 1524,
+"screens": 1.49
+},
+{
+"sel": "section.section_careers-benefits",
+"h": 1203,
+"screens": 1.18
+},
+{
+"sel": "section.section_careers-jobs",
+"h": 922,
+"screens": 0.9
+},
+{
+"sel": "section.section_team",
+"h": 2014,
+"screens": 1.97
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.section_careers-hero.is-split.is-in.is-settled",
+"h": 1000,
+"screens": 1.11
+},
+{
+"sel": "section.section_careers-values",
+"h": 1324,
+"screens": 1.47
+},
+{
+"sel": "section.section_careers-benefits",
+"h": 1073,
+"screens": 1.19
+},
+{
+"sel": "section.section_careers-jobs",
+"h": 1060,
+"screens": 1.18
+},
+{
+"sel": "section.section_team",
+"h": 1198,
+"screens": 1.33
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/lets-talk": {
+"p390": [
+{
+"sel": "section.lt-hero",
+"h": 1533,
+"screens": 1.82
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.lt-hero",
+"h": 1533,
+"screens": 2.07
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.lt-hero",
+"h": 1485,
+"screens": 1.59
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.lt-hero",
+"h": 1606,
+"screens": 1.57
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.lt-hero",
+"h": 1118,
+"screens": 1.24
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/privacy-policy": {
+"p390": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 355,
+"screens": 0.42
+},
+{
+"sel": "section.section_content28",
+"h": 3256,
+"screens": 3.86
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 355,
+"screens": 0.48
+},
+{
+"sel": "section.section_content28",
+"h": 3355,
+"screens": 4.53
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 355,
+"screens": 0.38
+},
+{
+"sel": "section.section_content28",
+"h": 3136,
+"screens": 3.36
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 405,
+"screens": 0.4
+},
+{
+"sel": "section.section_content28",
+"h": 3611,
+"screens": 3.53
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 477,
+"screens": 0.53
+},
+{
+"sel": "section.section_content28",
+"h": 3854,
+"screens": 4.28
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/terms-of-service": {
+"p390": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 355,
+"screens": 0.42
+},
+{
+"sel": "section.section_content28",
+"h": 4304,
+"screens": 5.1
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 355,
+"screens": 0.48
+},
+{
+"sel": "section.section_content28",
+"h": 4502,
+"screens": 6.08
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 355,
+"screens": 0.38
+},
+{
+"sel": "section.section_content28",
+"h": 4223,
+"screens": 4.53
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 405,
+"screens": 0.4
+},
+{
+"sel": "section.section_content28",
+"h": 4442,
+"screens": 4.34
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.section_header65.text-color-white",
+"h": 477,
+"screens": 0.53
+},
+{
+"sel": "section.section_content28",
+"h": 4547,
+"screens": 5.05
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/our-work/ballerine": {
+"p390": [
+{
+"sel": "section.cs-hero",
+"h": 1043,
+"screens": 1.24
+},
+{
+"sel": "section.cs-body",
+"h": 4799,
+"screens": 5.69
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.85
+},
+{
+"sel": "section.cs-next",
+"h": 871,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.cs-hero",
+"h": 1023,
+"screens": 1.38
+},
+{
+"sel": "section.cs-body",
+"h": 4907,
+"screens": 6.63
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.97
+},
+{
+"sel": "section.cs-next",
+"h": 838,
+"screens": 1.13
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.cs-hero",
+"h": 1069,
+"screens": 1.15
+},
+{
+"sel": "section.cs-body",
+"h": 4808,
+"screens": 5.16
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.74
+},
+{
+"sel": "section.cs-next",
+"h": 916,
+"screens": 0.98
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.cs-hero",
+"h": 1121,
+"screens": 1.09
+},
+{
+"sel": "section.cs-body",
+"h": 3480,
+"screens": 3.4
+},
+{
+"sel": "section.section_cs-team",
+"h": 894,
+"screens": 0.87
+},
+{
+"sel": "section.cs-next",
+"h": 596,
+"screens": 0.58
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.cs-hero",
+"h": 1206,
+"screens": 1.34
+},
+{
+"sel": "section.cs-body",
+"h": 4057,
+"screens": 4.51
+},
+{
+"sel": "section.section_cs-team",
+"h": 661,
+"screens": 0.73
+},
+{
+"sel": "section.cs-next",
+"h": 865,
+"screens": 0.96
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/our-work/shiftolic": {
+"p390": [
+{
+"sel": "section.cs-hero",
+"h": 1002,
+"screens": 1.19
+},
+{
+"sel": "section.cs-body",
+"h": 4416,
+"screens": 5.23
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.82
+},
+{
+"sel": "section.cs-next",
+"h": 871,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.cs-hero",
+"h": 1021,
+"screens": 1.38
+},
+{
+"sel": "section.cs-body",
+"h": 4371,
+"screens": 5.91
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.97
+},
+{
+"sel": "section.cs-next",
+"h": 838,
+"screens": 1.13
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.cs-hero",
+"h": 990,
+"screens": 1.06
+},
+{
+"sel": "section.cs-body",
+"h": 4349,
+"screens": 4.67
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.74
+},
+{
+"sel": "section.cs-next",
+"h": 916,
+"screens": 0.98
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.cs-hero",
+"h": 1030,
+"screens": 1.01
+},
+{
+"sel": "section.cs-body",
+"h": 2883,
+"screens": 2.82
+},
+{
+"sel": "section.section_cs-team",
+"h": 894,
+"screens": 0.87
+},
+{
+"sel": "section.cs-next",
+"h": 596,
+"screens": 0.58
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.cs-hero",
+"h": 1206,
+"screens": 1.34
+},
+{
+"sel": "section.cs-body",
+"h": 3368,
+"screens": 3.74
+},
+{
+"sel": "section.section_cs-team",
+"h": 661,
+"screens": 0.73
+},
+{
+"sel": "section.cs-next",
+"h": 865,
+"screens": 0.96
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/our-work/sustain-commercial-solar": {
+"p390": [
+{
+"sel": "section.cs-hero",
+"h": 1041,
+"screens": 1.23
+},
+{
+"sel": "section.cs-body",
+"h": 4506,
+"screens": 5.34
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.85
+},
+{
+"sel": "section.cs-next",
+"h": 871,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.cs-hero",
+"h": 1021,
+"screens": 1.38
+},
+{
+"sel": "section.cs-body",
+"h": 4563,
+"screens": 6.17
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.97
+},
+{
+"sel": "section.cs-next",
+"h": 837,
+"screens": 1.13
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.cs-hero",
+"h": 1067,
+"screens": 1.15
+},
+{
+"sel": "section.cs-body",
+"h": 4490,
+"screens": 4.82
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.74
+},
+{
+"sel": "section.cs-next",
+"h": 916,
+"screens": 0.98
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.cs-hero",
+"h": 1030,
+"screens": 1.01
+},
+{
+"sel": "section.cs-body",
+"h": 3090,
+"screens": 3.02
+},
+{
+"sel": "section.section_cs-team",
+"h": 894,
+"screens": 0.87
+},
+{
+"sel": "section.cs-next",
+"h": 595,
+"screens": 0.58
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.cs-hero",
+"h": 1206,
+"screens": 1.34
+},
+{
+"sel": "section.cs-body",
+"h": 3548,
+"screens": 3.94
+},
+{
+"sel": "section.section_cs-team",
+"h": 661,
+"screens": 0.73
+},
+{
+"sel": "section.cs-next",
+"h": 859,
+"screens": 0.95
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/our-work/trak-pro": {
+"p390": [
+{
+"sel": "section.cs-hero",
+"h": 1041,
+"screens": 1.23
+},
+{
+"sel": "section.cs-body",
+"h": 4994,
+"screens": 5.92
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.82
+},
+{
+"sel": "section.cs-next",
+"h": 871,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.cs-hero",
+"h": 1021,
+"screens": 1.38
+},
+{
+"sel": "section.cs-body",
+"h": 5102,
+"screens": 6.89
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.97
+},
+{
+"sel": "section.cs-next",
+"h": 837,
+"screens": 1.13
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.cs-hero",
+"h": 1029,
+"screens": 1.1
+},
+{
+"sel": "section.cs-body",
+"h": 4952,
+"screens": 5.31
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.74
+},
+{
+"sel": "section.cs-next",
+"h": 916,
+"screens": 0.98
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.cs-hero",
+"h": 1030,
+"screens": 1.01
+},
+{
+"sel": "section.cs-body",
+"h": 3323,
+"screens": 3.25
+},
+{
+"sel": "section.section_cs-team",
+"h": 894,
+"screens": 0.87
+},
+{
+"sel": "section.cs-next",
+"h": 595,
+"screens": 0.58
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.cs-hero",
+"h": 1206,
+"screens": 1.34
+},
+{
+"sel": "section.cs-body",
+"h": 3967,
+"screens": 4.41
+},
+{
+"sel": "section.section_cs-team",
+"h": 661,
+"screens": 0.73
+},
+{
+"sel": "section.cs-next",
+"h": 859,
+"screens": 0.95
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/our-work/veyor-digital": {
+"p390": [
+{
+"sel": "section.cs-hero",
+"h": 1041,
+"screens": 1.23
+},
+{
+"sel": "section.cs-body",
+"h": 7128,
+"screens": 8.45
+},
+{
+"sel": "section.section_cs-team",
+"h": 717,
+"screens": 0.85
+},
+{
+"sel": "section.cs-next",
+"h": 872,
+"screens": 1.03
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "section.cs-hero",
+"h": 1021,
+"screens": 1.38
+},
+{
+"sel": "section.cs-body",
+"h": 7363,
+"screens": 9.95
+},
+{
+"sel": "section.section_cs-team",
+"h": 740,
+"screens": 1
+},
+{
+"sel": "section.cs-next",
+"h": 838,
+"screens": 1.13
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "section.cs-hero",
+"h": 1029,
+"screens": 1.1
+},
+{
+"sel": "section.cs-body",
+"h": 6754,
+"screens": 7.25
+},
+{
+"sel": "section.section_cs-team",
+"h": 694,
+"screens": 0.74
+},
+{
+"sel": "section.cs-next",
+"h": 917,
+"screens": 0.98
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "section.cs-hero",
+"h": 1030,
+"screens": 1.01
+},
+{
+"sel": "section.cs-body",
+"h": 4993,
+"screens": 4.88
+},
+{
+"sel": "section.section_cs-team",
+"h": 894,
+"screens": 0.87
+},
+{
+"sel": "section.cs-next",
+"h": 596,
+"screens": 0.58
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "section.cs-hero",
+"h": 1206,
+"screens": 1.34
+},
+{
+"sel": "section.cs-body",
+"h": 6044,
+"screens": 6.72
+},
+{
+"sel": "section.section_cs-team",
+"h": 661,
+"screens": 0.73
+},
+{
+"sel": "section.cs-next",
+"h": 865,
+"screens": 0.96
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 13224,
+"screens": 15.67
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 14099,
+"screens": 19.05
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 12480,
+"screens": 13.39
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 12033,
+"screens": 11.75
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 12477,
+"screens": 13.86
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 11771,
+"screens": 13.95
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 12522,
+"screens": 16.92
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.81
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 851,
+"screens": 0.91
+},
+{
+"sel": "section.bp-main",
+"h": 10975,
+"screens": 11.78
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 10674,
+"screens": 10.42
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 10967,
+"screens": 12.19
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 720,
+"screens": 0.8
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/aeo-vs-seo-in-2026-whats-the-difference-and-why-it-matters": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 13739,
+"screens": 16.28
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 14436,
+"screens": 19.51
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 851,
+"screens": 0.91
+},
+{
+"sel": "section.bp-main",
+"h": 12892,
+"screens": 13.83
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 12510,
+"screens": 12.22
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 12608,
+"screens": 14.01
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/b2b-saas-seo-in-2026-a-strategy-guide-for-marketing-leaders": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 839,
+"screens": 0.99
+},
+{
+"sel": "section.bp-main",
+"h": 13495,
+"screens": 15.99
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 14449,
+"screens": 19.53
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 12704,
+"screens": 13.63
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 12358,
+"screens": 12.07
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 12467,
+"screens": 13.85
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/best-15-webflow-apps-for-marketing-teams-in-2026": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 801,
+"screens": 0.95
+},
+{
+"sel": "section.bp-main",
+"h": 15915,
+"screens": 18.86
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 813,
+"screens": 1.1
+},
+{
+"sel": "section.bp-main",
+"h": 16765,
+"screens": 22.66
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.81
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 15019,
+"screens": 16.11
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 14584,
+"screens": 14.24
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 695,
+"screens": 0.68
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1570,
+"screens": 1.74
+},
+{
+"sel": "section.bp-main",
+"h": 15149,
+"screens": 16.83
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 720,
+"screens": 0.8
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/from-guests-to-sponsors-notes-from-flow-conf-2026": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 7474,
+"screens": 8.86
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 7733,
+"screens": 10.45
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 7140,
+"screens": 7.66
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 7453,
+"screens": 7.28
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1570,
+"screens": 1.74
+},
+{
+"sel": "section.bp-main",
+"h": 7805,
+"screens": 8.67
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/how-to-delete-a-cms-collection-page-in-webflow-without-breaking-your-site": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 8511,
+"screens": 10.08
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 890,
+"screens": 1.2
+},
+{
+"sel": "section.bp-main",
+"h": 8867,
+"screens": 11.98
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 889,
+"screens": 0.95
+},
+{
+"sel": "section.bp-main",
+"h": 8021,
+"screens": 8.61
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 8356,
+"screens": 8.16
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 8541,
+"screens": 9.49
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/how-to-improve-your-website-conversion-rate-in-2026": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 12273,
+"screens": 14.54
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 13138,
+"screens": 17.75
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 11620,
+"screens": 12.47
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 11331,
+"screens": 11.07
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 695,
+"screens": 0.68
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1570,
+"screens": 1.74
+},
+{
+"sel": "section.bp-main",
+"h": 11484,
+"screens": 12.76
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/is-webflow-good-for-ecommerce-an-honest-answer-for-2026": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 10944,
+"screens": 12.97
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 11385,
+"screens": 15.38
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1387,
+"screens": 1.87
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 10343,
+"screens": 11.1
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 10337,
+"screens": 10.1
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 10571,
+"screens": 11.75
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/sanity-vs-webflow-cms-which-one-your-team-actually-needs": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 8587,
+"screens": 10.17
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 9038,
+"screens": 12.21
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1387,
+"screens": 1.87
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 851,
+"screens": 0.91
+},
+{
+"sel": "section.bp-main",
+"h": 7992,
+"screens": 8.58
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 7941,
+"screens": 7.76
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 7895,
+"screens": 8.77
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/saas-content-marketing-in-2026-a-strategy-guide": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 12937,
+"screens": 15.33
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 813,
+"screens": 1.1
+},
+{
+"sel": "section.bp-main",
+"h": 13766,
+"screens": 18.6
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 12184,
+"screens": 13.07
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 11591,
+"screens": 11.32
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 695,
+"screens": 0.68
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1570,
+"screens": 1.74
+},
+{
+"sel": "section.bp-main",
+"h": 11814,
+"screens": 13.13
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/source-by-webflow-what-it-is-and-what-it-means-for-teams-on-webflow": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 8301,
+"screens": 9.84
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 8805,
+"screens": 11.9
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 889,
+"screens": 0.95
+},
+{
+"sel": "section.bp-main",
+"h": 7889,
+"screens": 8.46
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 7767,
+"screens": 7.59
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 7903,
+"screens": 8.78
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/the-signs-your-current-webflow-site-is-holding-your-business-back": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 7820,
+"screens": 9.27
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 8053,
+"screens": 10.88
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 7489,
+"screens": 8.04
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 8281,
+"screens": 8.09
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 8893,
+"screens": 9.88
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/the-website-redesign-process-a-step-by-step-guide": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 6567,
+"screens": 7.78
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 813,
+"screens": 1.1
+},
+{
+"sel": "section.bp-main",
+"h": 6817,
+"screens": 9.21
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 6267,
+"screens": 6.72
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 6019,
+"screens": 5.88
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 6123,
+"screens": 6.8
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/three-webflow-features-from-2026-worth-paying-attention-to-and-one-to-skip": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 906,
+"screens": 1.07
+},
+{
+"sel": "section.bp-main",
+"h": 7720,
+"screens": 9.15
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 890,
+"screens": 1.2
+},
+{
+"sel": "section.bp-main",
+"h": 8257,
+"screens": 11.16
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 889,
+"screens": 0.95
+},
+{
+"sel": "section.bp-main",
+"h": 7429,
+"screens": 7.97
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 7470,
+"screens": 7.3
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 7726,
+"screens": 8.58
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/webflow-for-b2b-lead-generation-how-to-turn-your-site-into-a-pipeline-engine": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 10853,
+"screens": 12.86
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 890,
+"screens": 1.2
+},
+{
+"sel": "section.bp-main",
+"h": 11323,
+"screens": 15.3
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.81
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.bp-main",
+"h": 10211,
+"screens": 10.96
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 9948,
+"screens": 9.72
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 695,
+"screens": 0.68
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 10221,
+"screens": 11.36
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 720,
+"screens": 0.8
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/webflow-templates-how-to-choose-one-and-when-to-go-custom": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 839,
+"screens": 0.99
+},
+{
+"sel": "section.bp-main",
+"h": 8102,
+"screens": 9.6
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 8444,
+"screens": 11.41
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.bp-main",
+"h": 7596,
+"screens": 8.15
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 7200,
+"screens": 7.03
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 7282,
+"screens": 8.09
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/webflow-forms-in-2026-how-to-turn-them-into-a-lead-engine": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 839,
+"screens": 0.99
+},
+{
+"sel": "section.bp-main",
+"h": 14630,
+"screens": 17.33
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 15483,
+"screens": 20.92
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 822,
+"screens": 0.88
+},
+{
+"sel": "section.bp-main",
+"h": 13651,
+"screens": 14.65
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 13111,
+"screens": 12.8
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 695,
+"screens": 0.68
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 13187,
+"screens": 14.65
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/webflow-vs-framer-in-2026-which-one-is-right-for-your-site": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 14298,
+"screens": 16.94
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 813,
+"screens": 1.1
+},
+{
+"sel": "section.bp-main",
+"h": 15013,
+"screens": 20.29
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 851,
+"screens": 0.91
+},
+{
+"sel": "section.bp-main",
+"h": 13324,
+"screens": 14.3
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 12850,
+"screens": 12.55
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 13141,
+"screens": 14.6
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/404": {
+"p390": [
+{
+"sel": "section.notfound-hero",
+"h": 844,
+"screens": 1
+}
+],
+"p360": [
+{
+"sel": "section.notfound-hero",
+"h": 740,
+"screens": 1
+}
+],
+"p430": [
+{
+"sel": "section.notfound-hero",
+"h": 932,
+"screens": 1
+}
+],
+"t768": [
+{
+"sel": "section.notfound-hero",
+"h": 1024,
+"screens": 1
+}
+],
+"d1440": [
+{
+"sel": "section.notfound-hero",
+"h": 900,
+"screens": 1
+}
+]
+},
+"/blog/webflow-vs-squarespace-in-2026-when-each-one-makes-sense": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 868,
+"screens": 1.03
+},
+{
+"sel": "section.bp-main",
+"h": 15898,
+"screens": 18.84
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 852,
+"screens": 1.15
+},
+{
+"sel": "section.bp-main",
+"h": 16782,
+"screens": 22.68
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 889,
+"screens": 0.95
+},
+{
+"sel": "section.bp-main",
+"h": 14898,
+"screens": 15.98
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 14253,
+"screens": 13.92
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 14523,
+"screens": 16.14
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/webflow-vs-wix-in-2026-which-one-is-right-for-your-site": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 829,
+"screens": 0.98
+},
+{
+"sel": "section.bp-main",
+"h": 15412,
+"screens": 18.26
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 813,
+"screens": 1.1
+},
+{
+"sel": "section.bp-main",
+"h": 16277,
+"screens": 22
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 851,
+"screens": 0.91
+},
+{
+"sel": "section.bp-main",
+"h": 14395,
+"screens": 15.44
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1027,
+"screens": 1
+},
+{
+"sel": "section.bp-main",
+"h": 13875,
+"screens": 13.55
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1646,
+"screens": 1.83
+},
+{
+"sel": "section.bp-main",
+"h": 14041,
+"screens": 15.6
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+},
+"/blog/webflow-vs-wordpress-for-b2b-saas-in-2026-whats-changed-and-when-each-one-wins": {
+"p390": [
+{
+"sel": "header.bp-hero",
+"h": 906,
+"screens": 1.07
+},
+{
+"sel": "section.bp-main",
+"h": 19290,
+"screens": 22.86
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.59
+},
+{
+"sel": "section.section_cta-v2",
+"h": 494,
+"screens": 0.58
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 1.9
+}
+],
+"p360": [
+{
+"sel": "header.bp-hero",
+"h": 928,
+"screens": 1.25
+},
+{
+"sel": "section.bp-main",
+"h": 20489,
+"screens": 27.69
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1363,
+"screens": 1.84
+},
+{
+"sel": "section.section_cta-v2",
+"h": 521,
+"screens": 0.7
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1605,
+"screens": 2.17
+}
+],
+"p430": [
+{
+"sel": "header.bp-hero",
+"h": 860,
+"screens": 0.92
+},
+{
+"sel": "section.bp-main",
+"h": 18178,
+"screens": 19.5
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 1340,
+"screens": 1.44
+},
+{
+"sel": "section.section_cta-v2",
+"h": 459,
+"screens": 0.49
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1582,
+"screens": 1.7
+}
+],
+"t768": [
+{
+"sel": "header.bp-hero",
+"h": 1077,
+"screens": 1.05
+},
+{
+"sel": "section.bp-main",
+"h": 17479,
+"screens": 17.07
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 721,
+"screens": 0.7
+},
+{
+"sel": "section.section_cta-v2",
+"h": 485,
+"screens": 0.47
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1480,
+"screens": 1.45
+}
+],
+"d1440": [
+{
+"sel": "header.bp-hero",
+"h": 1723,
+"screens": 1.91
+},
+{
+"sel": "section.bp-main",
+"h": 17481,
+"screens": 19.42
+},
+{
+"sel": "section.bp-more.is-ready",
+"h": 751,
+"screens": 0.83
+},
+{
+"sel": "section.section_cta-v2",
+"h": 559,
+"screens": 0.62
+},
+{
+"sel": "div.padding-global.is-wide",
+"h": 1035,
+"screens": 1.15
+}
+]
+}
+}
