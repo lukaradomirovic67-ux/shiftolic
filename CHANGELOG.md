@@ -3,6 +3,9 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: pun audit posle rasporeda na telefonu (samo merenje)
+Sve u `reports/psi-2026-11-28/full-3x-after-phone-layout/`. Telefon u proseku 91 (bez sporih merenja 93,1), desktop 98, A11y 98,8, BP 100, SEO 66 (staging). Zeleno na telefonu: sve glavne stranice osim Bloga, svih 5 studija, 3 blog posta. Žuto: Blog i 19 blog postova (82–89; slike i font ostaju po tvojoj odluci). Pregledač: 0 JS grešaka, 0 pokvarenih slika, 0 horizontalnog skrola.
+
 ## 28.11.2026: raspored na telefonu za zeleni PageSpeed (tvoje odluke, objavljeno na staging)
 Tvoje „Raspored na telefonu“ i izbor iz predloga (`notes/predlog-telefon-2026-11-28.png`). Tvoje „ne možeš da mi mičeš slike, moraju tu stajati“: slike na blog postovima i na Blog stranici ostaju kakve jesu i gde jesu (te stranice nisu menjane). Rezerva: `backup/phone-layout-2026-11-28/`.
 
