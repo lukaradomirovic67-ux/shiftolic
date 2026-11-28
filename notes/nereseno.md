@@ -2,6 +2,9 @@
 
 Stvari koje su namerno ostavljene kakve jesu, da se reše kasnije. Novije na vrhu.
 
+## Flow Conf post: slika za deljenje ostaje AVIF do lansiranja (28.11.2026)
+Tvoja odluka: „b“. Slika posta „From Guests to Sponsors“ je AVIF, a LinkedIn AVIF verovatno ne prikazuje. Zamena WebP-om kroz API bi telefonu za taj post slala ~120 KB umesto 32 KB (Webflow ne pravi manje verzije za slike ubačene kroz API). Posle lansiranja proveriti adresu u LinkedIn Post Inspector-u; ako se slika ne prikaže, zameniti je WebP-om (ili tim ubacuje WebP kroz Webflow, pa Webflow napravi i male verzije).
+
 ## Posle konačnog copy-ja i lansiranja (23.11.2026)
 Tvoja odluka: „to sve posle copy-ja i launcha može, ove tri tačke“.
 
