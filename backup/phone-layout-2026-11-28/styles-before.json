@@ -1,0 +1,7 @@
+{
+ "note": "Webflow styles before the phone layout changes (28.11.2026), from query_styles.",
+ "cs-stats": {"base": {"display":"flex","margin-left":"-26px","flex-wrap":"wrap","column-gap":"25px","row-gap":"24px"}, "small": {"display":"grid","grid-template-columns":"1fr 1fr","column-gap":"25px","row-gap":"24px"}, "tiny": {"margin-left":"-19px","grid-column-gap":"18px","column-gap":"18px"}},
+ "cs-stat": {"base": {"display":"flex","padding-left":"25px","flex-direction":"column","grid-column-gap":"15px","grid-row-gap":"15px","border-left-style":"solid","border-left-width":"1px","border-left-color":"rgba(255,255,255,0.2)"}, "small": {"grid-row-gap":"10px"}, "tiny": {"padding-left":"18px"}},
+ "ow-hero_content": {"base": {"display":"flex","flex-direction":"column","align-items":"center","grid-row-gap":"50px","text-align":"center"}, "medium": {"grid-row-gap":"40px"}, "small": {"grid-row-gap":"32px"}},
+ "ow-hero_bottom": {"base": {"position":"relative","z-index":"2","padding-bottom":"100px","margin-top":"calc(-1 * min(320px, 22vw))"}, "medium": {"padding-bottom":"80px"}, "small": {"padding-bottom":"64px"}}
+}
