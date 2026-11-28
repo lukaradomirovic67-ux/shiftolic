@@ -1,0 +1,6 @@
+{"careers-value_card":{"base":{"width":"calc((100% - 3.125rem) / 3)","padding":"1.5625rem","grid-row-gap":"1.5625rem","border-radius":"2rem","justify-content":"flex-end"},"medium":{"width":"calc((100% - 1.5625rem) / 2)"},"small":{"width":"100%","border-radius":"1.5rem"}},
+ "careers-card_title":{"base":{"font-size":"2rem","line-height":"1","font-weight":"500"},"medium":{"font-size":"1.5rem"}},
+ "careers-card_text":{"base":{"opacity":"0.6","font-size":"1.125rem","line-height":"1.5"},"small":{"font-size":"1rem"}},
+ "careers-value_visual":{"base":{"position":"relative","width":"100%","aspect-ratio":"380 / 281"}},
+ "careers-value_content":{"base":{"display":"flex","flex-direction":"column","grid-row-gap":"0.9375rem"}},
+ "note":"From query_styles 28.11.2026 before the phone changes; full raw response for the other classes is in styles-before-raw.json"}

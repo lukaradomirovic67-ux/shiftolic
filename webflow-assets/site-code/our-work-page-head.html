@@ -73,6 +73,8 @@
    and reach the Figma size (600px rings in a 1000px graphic at 1440). */
 [data-ow-rings] .ow-numbers_inner{position:relative;display:flex;flex-direction:column;align-items:center;grid-row-gap:2.5rem}
 [data-ow-rings] .ow-numbers_inner::after{content:"";display:block;flex:none;width:1px;height:320vh}
+/* Phones (28.11.2026): shorter scroll room under the rings (320vh -> 100vh), same animation, finishes after about one screen of scrolling. */
+@media (max-width:767px){[data-ow-rings] .ow-numbers_inner::after{height:100vh}}
 [data-ow-rings] .ow-numbers_viz{position:sticky;top:0;width:100%;height:100vh;height:100svh;max-width:none;aspect-ratio:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:5.5rem;padding-bottom:1.5rem;box-sizing:border-box}
 [data-ow-rings].nr-on .ow-numbers_ring,[data-ow-rings].nr-on .ow-numbers_ring-m,[data-ow-rings].nr-on .ow-numbers_viz>.ow-stat{display:none}
 .nr-box{position:relative;width:min(980px,100%,calc((100vh - 7rem) * 1000 / 680));width:min(980px,100%,calc((100svh - 7rem) * 1000 / 680));aspect-ratio:1000/680;container-type:inline-size}

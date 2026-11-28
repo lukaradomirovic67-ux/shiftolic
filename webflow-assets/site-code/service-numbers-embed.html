@@ -43,6 +43,8 @@
 .nr-list{display:none}
 @media (max-width:767px){
 .nr-box::before{left:50%;width:200%;height:200%}
+/* Phones (28.11.2026): shorter scroll room under the rings (320vh -> 100vh). Same animation, it finishes after about one screen of scrolling instead of three. */
+[data-svc-rings] .svc-container::after{height:100vh}
 [data-svc-rings] .svc-container{grid-row-gap:1.5rem}
 [data-svc-rings] .svc-num_stage{grid-row-gap:1.5rem;padding-top:5rem}
 .nr-box{width:min(100%,calc(100vh - 360px),420px);width:min(100%,calc(100svh - 360px),420px);aspect-ratio:1/1}
