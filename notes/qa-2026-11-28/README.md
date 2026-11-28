@@ -79,7 +79,7 @@ Ažurirano iz dokumenta „Nues: dan lansiranja, šta je ostalo“ (22.11.), `MA
 5. U Designer-u na formi „Book a call“: tekst poruka o uspehu i grešci i veza labela sa poljima (API je to odbio).
 
 **C. Tim i sadržaj**
-1. Post „Nues is officially certified Webflow partner“ je i dalje draft (404). Objaviti ga i dodati u sitemap, ili ostaje 301 stare adrese na `/about`.
+1. ~~Post „Nues is officially certified Webflow partner“ je i dalje draft (404).~~ Objavljen 28.11. na staging, ista adresa kao na starom sajtu, dodat u ručni sitemap (43 adrese). Naslov na stranici ima grešku iz originala („officialy“); adresa mora da ostane takva, a naslov može da se ispravi ako tim odobri.
 2. Flow Conf post: slika za deljenje u JPG ili WebP umesto AVIF.
 3. Slike za deljenje (OG) za glavne stranice (dizajner).
 4. „Stat 1“ brojke za Intaker, Harper, LaSalle, Biotech i Hypersonix.
@@ -91,7 +91,7 @@ Ažurirano iz dokumenta „Nues: dan lansiranja, šta je ostalo“ (22.11.), `MA
 1. Plaćeni plan.
 2. Domen.
 3. Global canonical.
-4. Sitemap: 42 adrese u `webflow-assets/seo/sitemap-manual.xml`, ili automatski bez 5 case stranica bez studije.
+4. Sitemap: 43 adrese u `webflow-assets/seo/sitemap-manual.xml`, ili automatski bez 5 case stranica bez studije.
 5. robots.txt.
 6. 301 preusmeravanja: 6 starih adresa i 5 projekata bez studije. Za Flow Conf post 301 više ne treba, jer je objavljen.
 7. Adresa za prijave sa formi.

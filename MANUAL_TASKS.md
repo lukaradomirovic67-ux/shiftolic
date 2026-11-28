@@ -69,7 +69,7 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
    - Kad projekat dobije napisanu studiju (Case title), njegov red se briše odavde.
 
    Izmena 23.11.2026: Flow Conf post je objavljen na novom sajtu (staging 200), pa za njega ne treba redirect, a u ručnom sitemap-u je sada 42 adrese. Post „Nues is officially certified Webflow partner“ (/blog/nues-is-officialy-certified-webflow-partner) je 23.11. prebačen u Blogs CMS sa istim slug-om, kao **draft** (item `6b04c3054f7d242dfc40c598`), pa ni za njega ne treba redirect.
-   Ostaje: neko iz tima pregleda draft u CMS-u i objavi ga (Publish na item-u), pa ga posle objave dodati u ručni sitemap (biće 43 adrese).
+   ~~Ostaje: neko iz tima pregleda draft u CMS-u i objavi ga~~ **Urađeno 28.11.2026:** post je objavljen na staging (tvoje „možemo li da dodamo ovaj blog post“), adresa je ista kao na starom sajtu pa redirect ne treba; dodat je u ručni sitemap (sada 43 adrese).
 
    Provereno 17.11.2026: sitemap starog sajta (www.nues.agency/sitemap.xml) ima 40 adresa. Njih 34 postoje na novom sajtu
    sa istom putanjom (Home, About, Let's talk, Our work i 5 case studija, Blog i 20 postova, Resources, Privacy, Terms)

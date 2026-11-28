@@ -3,6 +3,19 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: objavljen post „Nues is officialy Certified Webflow Partner“ (objavljeno na staging)
+Tvoje „možemo li kako da dodamo ovaj blog post kod nas, on samo fali sa starog sajta“. Post je prenet sa starog sajta 23.11. kao draft (tekst slovo po slovo isti, vidi unos od 23.11.); sada je objavljen. Rezerva: `backup/partner-post-publish-2026-11-28/`.
+
+| Gde | Pre | Posle |
+|---|---|---|
+| Blogs item `6b04c3054f7d242dfc40c598` | draft, /blog/nues-is-officialy-certified-webflow-partner na stagingu 404 | objavljen (publish item), adresa 200 |
+| `webflow-assets/seo/sitemap-manual.xml` | 42 adrese | 43 adrese (dodata ova) |
+
+- Adresa je ista kao na starom sajtu (`www.nues.agency/blog/nues-is-officialy-certified-webflow-partner`), pa za nju ne treba 301.
+- Provereno na stagingu (telefon i desktop): title „Nues is now a Webflow Certified Partner | Nues“, description, og:image (WebP), BlogPosting i BreadcrumbList schema ispravni, autor Danilo Stikovic, datum September 30, 2026, sve slike učitane i sa alt-om, 0 JS grešaka, bez horizontalnog skrola.
+- Na Blogu je prvi u „All insights“ (najnoviji datum); izdvojena kartica na vrhu Bloga nije promenjena. Resources sada piše „23 Insights“. U „više postova“ na drugim postovima se pojavljuje, a na svojoj stranici ne.
+- Naslov (H1) ima grešku iz originala: „officialy“. Adresa mora da ostane takva (ista kao na starom sajtu), a naslov se može ispraviti u „officially“ ako odobriš; nije diran.
+
 ## 28.11.2026: previsoke sekcije na telefonu skraćene (tvoje odobrenje skica, objavljeno na staging)
 Tvoje „ajde uradi“ za skice u `notes/telefon-sekcije-skice-2026-11-28/`. Samo telefon; tablet (768) i desktop (1440) isti, provereno merenjem. Rezerva: `backup/phone-sections-2026-11-28/` (stilovi, kod brojki, Our Work head kod, objavljeni HTML pre). Slike pre i posle: `notes/telefon-sekcije-posle-2026-11-28/`.
 
