@@ -11,6 +11,7 @@ Tvoje „Raspored na telefonu“ i izbor iz predloga (`notes/predlog-telefon-202
 | Our Work, klasa `ow-hero_content` (Webflow stil, breakpoint small) | `padding-top: max(0px, calc(50svh - 279px))`, `padding-bottom: max(0px, calc(50svh - 287px))`: pill, naslov, tekst i bedževi centrirani u prvom ekranu; slajder odmah ispod, i dalje na granici tamnog i svetlog dela. Provereno na 375×667, 360×740, 412×823, 390×844, 430×932 i položeno 740×360. |
 | Studije slučaja (svih 5), klasa `cs-stats` (breakpoint small) | `grid-template-columns: 1fr` (bilo `1fr 1fr`): brojke u hero delu jedna ispod druge; screenshot ispod prvog ekrana. |
 | Home, head kod stranice | Pozadina sa letvicama i svetla traka: iste slike u malim verzijama upisane u kod (540 px / 1,8 KB i 160 px / 0,8 KB). Izgled isti, Chrome ih ne računa kao glavni sadržaj. |
+| Home, head kod stranice (tvoje „Da, samo klizanje“) | Tekst ispod naslova (`home-hero_text-wrapper`) na telefonu ulazi samo klizanjem, bez fade-a. Posle lakih pozadina on je glavni element; sa fade-om ga je Chrome beležio tek posle ~1,6 s (Home je u prvom merenju pao na 75). |
 
 Zašto: na telefonu je glavni element (LCP) bila slika, a PageSpeed za sliku na vrhu ubraja i fontove (3,5–5 s). Sa ovim je glavni element naslov (oko 1,1 s), kao na servisnim stranicama.
 
