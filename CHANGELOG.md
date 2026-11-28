@@ -3,6 +3,9 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: konačni audit (samo merenje)
+Sve u `reports/psi-2026-11-28/final-3x/`. Telefon 91 (bez sporih merenja PageSpeed servera 92,7), desktop 98, A11y 99, BP 100, SEO 66 (staging). Zeleno: telefon 22 od 42, desktop 41 od 42 (Home desktop 87 zbog jednog sporog merenja: 95 / 95 / 72). Žuto na telefonu: Blog, Let's talk (89) i 18 blog postova. Pregledač: 0 JS grešaka, 0 pokvarenih slika, 0 horizontalnog skrola. Staging je između dva audita objavio tim (19:32).
+
 ## 28.11.2026: pregled pre i posle na telefonu (samo snimci, ništa nije menjano)
 Tvoje „pokaži šta smo promenili vizuelno na telefonu, kako je bilo pre a kako je sada“. Snimci i video u `notes/telefon-pre-posle-2026-11-28/` (README objašnjava kako je „pre“ vraćen u pregledaču iz rezervi). Vidljive izmene: Our Work prvi ekran centriran, brojke u studijama jedna ispod druge, tekst ispod naslova na Home bez fade-a, Ballerine screenshotovi bez fade-a. Iste na oko: pozadine na Home i Resources, oblici na servisnim stranicama, dugme na Careers.
 

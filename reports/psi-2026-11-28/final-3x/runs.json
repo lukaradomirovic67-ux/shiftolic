@@ -1,0 +1,1934 @@
+{
+"about--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:03.412Z",
+"perf": 100,
+"lcp_ms": 303,
+"tbt_ms": 75,
+"observed_fcp_ms": 348
+},
+{
+"fetchTime": "2026-11-28T18:58:04.988Z",
+"perf": 97,
+"lcp_ms": 293,
+"tbt_ms": 137,
+"observed_fcp_ms": 449
+},
+{
+"fetchTime": "2026-11-28T19:02:03.888Z",
+"perf": 100,
+"lcp_ms": 302,
+"tbt_ms": 0,
+"observed_fcp_ms": 229
+}
+],
+"about--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:03.855Z",
+"perf": 99,
+"lcp_ms": 1217,
+"tbt_ms": 75,
+"observed_fcp_ms": 267
+},
+{
+"fetchTime": "2026-11-28T18:58:04.140Z",
+"perf": 100,
+"lcp_ms": 1224,
+"tbt_ms": 47,
+"observed_fcp_ms": 227
+},
+{
+"fetchTime": "2026-11-28T19:02:03.653Z",
+"perf": 99,
+"lcp_ms": 1223,
+"tbt_ms": 69,
+"observed_fcp_ms": 182
+}
+],
+"blog--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:39.393Z",
+"perf": 94,
+"lcp_ms": 1210,
+"tbt_ms": 155,
+"observed_fcp_ms": 552
+},
+{
+"fetchTime": "2026-11-28T18:58:45.732Z",
+"perf": 96,
+"lcp_ms": 1193,
+"tbt_ms": 112,
+"observed_fcp_ms": 461
+},
+{
+"fetchTime": "2026-11-28T19:02:44.947Z",
+"perf": 96,
+"lcp_ms": 1189,
+"tbt_ms": 116,
+"observed_fcp_ms": 426
+}
+],
+"blog--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:38.637Z",
+"perf": 82,
+"lcp_ms": 4250,
+"tbt_ms": 217,
+"observed_fcp_ms": 307
+},
+{
+"fetchTime": "2026-11-28T18:58:43.639Z",
+"perf": 90,
+"lcp_ms": 3607,
+"tbt_ms": 23,
+"observed_fcp_ms": 212
+},
+{
+"fetchTime": "2026-11-28T19:02:42.760Z",
+"perf": 85,
+"lcp_ms": 4254,
+"tbt_ms": 95,
+"observed_fcp_ms": 241
+}
+],
+"blog__aeo-for-marketing-teams-what-you-can-do-without-a-developer--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:25.511Z",
+"perf": 100,
+"lcp_ms": 289,
+"tbt_ms": 15,
+"observed_fcp_ms": 247
+},
+{
+"fetchTime": "2026-11-28T18:59:27.335Z",
+"perf": 99,
+"lcp_ms": 1042,
+"tbt_ms": 0,
+"observed_fcp_ms": 179
+},
+{
+"fetchTime": "2026-11-28T19:03:30.422Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 43,
+"observed_fcp_ms": 322
+}
+],
+"blog__aeo-for-marketing-teams-what-you-can-do-without-a-developer--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:25.110Z",
+"perf": 88,
+"lcp_ms": 3791,
+"tbt_ms": 101,
+"observed_fcp_ms": 261
+},
+{
+"fetchTime": "2026-11-28T18:59:23.952Z",
+"perf": 89,
+"lcp_ms": 3779,
+"tbt_ms": 23,
+"observed_fcp_ms": 237
+},
+{
+"fetchTime": "2026-11-28T19:03:27.102Z",
+"perf": 96,
+"lcp_ms": 2566,
+"tbt_ms": 96,
+"observed_fcp_ms": 345
+}
+],
+"blog__aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:28.775Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 48,
+"observed_fcp_ms": 289
+},
+{
+"fetchTime": "2026-11-28T18:59:31.049Z",
+"perf": 99,
+"lcp_ms": 1033,
+"tbt_ms": 0,
+"observed_fcp_ms": 160
+},
+{
+"fetchTime": "2026-11-28T19:03:32.911Z",
+"perf": 97,
+"lcp_ms": 328,
+"tbt_ms": 154,
+"observed_fcp_ms": 468
+}
+],
+"blog__aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:26.199Z",
+"perf": 87,
+"lcp_ms": 3802,
+"tbt_ms": 171,
+"observed_fcp_ms": 339
+},
+{
+"fetchTime": "2026-11-28T18:59:30.312Z",
+"perf": 88,
+"lcp_ms": 3795,
+"tbt_ms": 121,
+"observed_fcp_ms": 290
+},
+{
+"fetchTime": "2026-11-28T19:03:31.276Z",
+"perf": 79,
+"lcp_ms": 5497,
+"tbt_ms": 54,
+"observed_fcp_ms": 1326
+}
+],
+"blog__aeo-vs-seo-in-2026-whats-the-difference-and-why-it-matters--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:31.795Z",
+"perf": 99,
+"lcp_ms": 290,
+"tbt_ms": 113,
+"observed_fcp_ms": 401
+},
+{
+"fetchTime": "2026-11-28T18:59:34.426Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 68,
+"observed_fcp_ms": 301
+},
+{
+"fetchTime": "2026-11-28T19:03:34.941Z",
+"perf": 99,
+"lcp_ms": 312,
+"tbt_ms": 91,
+"observed_fcp_ms": 314
+}
+],
+"blog__aeo-vs-seo-in-2026-whats-the-difference-and-why-it-matters--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:31.536Z",
+"perf": 87,
+"lcp_ms": 3798,
+"tbt_ms": 141,
+"observed_fcp_ms": 348
+},
+{
+"fetchTime": "2026-11-28T18:59:31.160Z",
+"perf": 89,
+"lcp_ms": 3801,
+"tbt_ms": 20,
+"observed_fcp_ms": 276
+},
+{
+"fetchTime": "2026-11-28T19:03:34.214Z",
+"perf": 76,
+"lcp_ms": 5317,
+"tbt_ms": 199,
+"observed_fcp_ms": 1257
+}
+],
+"blog__b2b-saas-seo-in-2026-a-strategy-guide-for-marketing-leaders--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:36.243Z",
+"perf": 99,
+"lcp_ms": 1013,
+"tbt_ms": 47,
+"observed_fcp_ms": 156
+},
+{
+"fetchTime": "2026-11-28T18:59:38.293Z",
+"perf": 100,
+"lcp_ms": 291,
+"tbt_ms": 78,
+"observed_fcp_ms": 329
+},
+{
+"fetchTime": "2026-11-28T19:03:37.126Z",
+"perf": 99,
+"lcp_ms": 292,
+"tbt_ms": 114,
+"observed_fcp_ms": 363
+}
+],
+"blog__b2b-saas-seo-in-2026-a-strategy-guide-for-marketing-leaders--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:33.490Z",
+"perf": 88,
+"lcp_ms": 3789,
+"tbt_ms": 69,
+"observed_fcp_ms": 277
+},
+{
+"fetchTime": "2026-11-28T18:59:35.178Z",
+"perf": 89,
+"lcp_ms": 3778,
+"tbt_ms": 13,
+"observed_fcp_ms": 232
+},
+{
+"fetchTime": "2026-11-28T19:03:35.721Z",
+"perf": 88,
+"lcp_ms": 3797,
+"tbt_ms": 93,
+"observed_fcp_ms": 291
+}
+],
+"blog__best-15-webflow-apps-for-marketing-teams-in-2026--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:40.815Z",
+"perf": 99,
+"lcp_ms": 991,
+"tbt_ms": 3,
+"observed_fcp_ms": 298
+},
+{
+"fetchTime": "2026-11-28T18:59:41.008Z",
+"perf": 97,
+"lcp_ms": 1144,
+"tbt_ms": 105,
+"observed_fcp_ms": 397
+},
+{
+"fetchTime": "2026-11-28T19:03:47.824Z",
+"perf": 98,
+"lcp_ms": 1097,
+"tbt_ms": 55,
+"observed_fcp_ms": 421
+}
+],
+"blog__best-15-webflow-apps-for-marketing-teams-in-2026--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:41.565Z",
+"perf": 53,
+"lcp_ms": 5409,
+"tbt_ms": 753,
+"observed_fcp_ms": 2280
+},
+{
+"fetchTime": "2026-11-28T18:59:39.676Z",
+"perf": 87,
+"lcp_ms": 3941,
+"tbt_ms": 101,
+"observed_fcp_ms": 274
+},
+{
+"fetchTime": "2026-11-28T19:03:43.846Z",
+"perf": 76,
+"lcp_ms": 5319,
+"tbt_ms": 200,
+"observed_fcp_ms": 1306
+}
+],
+"blog__from-guests-to-sponsors-notes-from-flow-conf-2026--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:46.758Z",
+"perf": 98,
+"lcp_ms": 1111,
+"tbt_ms": 42,
+"observed_fcp_ms": 433
+},
+{
+"fetchTime": "2026-11-28T18:59:45.964Z",
+"perf": 96,
+"lcp_ms": 1132,
+"tbt_ms": 114,
+"observed_fcp_ms": 408
+},
+{
+"fetchTime": "2026-11-28T19:03:54.395Z",
+"perf": 97,
+"lcp_ms": 982,
+"tbt_ms": 123,
+"observed_fcp_ms": 401
+}
+],
+"blog__from-guests-to-sponsors-notes-from-flow-conf-2026--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:43.626Z",
+"perf": 88,
+"lcp_ms": 3791,
+"tbt_ms": 84,
+"observed_fcp_ms": 261
+},
+{
+"fetchTime": "2026-11-28T18:59:44.136Z",
+"perf": 88,
+"lcp_ms": 3791,
+"tbt_ms": 71,
+"observed_fcp_ms": 224
+},
+{
+"fetchTime": "2026-11-28T19:03:49.778Z",
+"perf": 88,
+"lcp_ms": 3801,
+"tbt_ms": 107,
+"observed_fcp_ms": 259
+}
+],
+"blog__how-to-delete-a-cms-collection-page-in-webflow-without-breaking-your-site--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:51.773Z",
+"perf": 100,
+"lcp_ms": 291,
+"tbt_ms": 68,
+"observed_fcp_ms": 316
+},
+{
+"fetchTime": "2026-11-28T18:59:49.433Z",
+"perf": 98,
+"lcp_ms": 1047,
+"tbt_ms": 23,
+"observed_fcp_ms": 152
+},
+{
+"fetchTime": "2026-11-28T19:03:55.965Z",
+"perf": 92,
+"lcp_ms": 327,
+"tbt_ms": 222,
+"observed_fcp_ms": 474
+}
+],
+"blog__how-to-delete-a-cms-collection-page-in-webflow-without-breaking-your-site--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:50.040Z",
+"perf": 88,
+"lcp_ms": 3791,
+"tbt_ms": 85,
+"observed_fcp_ms": 255
+},
+{
+"fetchTime": "2026-11-28T18:59:49.315Z",
+"perf": 84,
+"lcp_ms": 3154,
+"tbt_ms": 388,
+"observed_fcp_ms": 264
+},
+{
+"fetchTime": "2026-11-28T19:03:55.446Z",
+"perf": 88,
+"lcp_ms": 3792,
+"tbt_ms": 78,
+"observed_fcp_ms": 222
+}
+],
+"blog__how-to-improve-your-website-conversion-rate-in-2026--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:52.986Z",
+"perf": 97,
+"lcp_ms": 1021,
+"tbt_ms": 126,
+"observed_fcp_ms": 385
+},
+{
+"fetchTime": "2026-11-28T18:59:55.500Z",
+"perf": 98,
+"lcp_ms": 1122,
+"tbt_ms": 64,
+"observed_fcp_ms": 358
+},
+{
+"fetchTime": "2026-11-28T19:03:57.531Z",
+"perf": 98,
+"lcp_ms": 1101,
+"tbt_ms": 66,
+"observed_fcp_ms": 331
+}
+],
+"blog__how-to-improve-your-website-conversion-rate-in-2026--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:52.110Z",
+"perf": 78,
+"lcp_ms": 5281,
+"tbt_ms": 150,
+"observed_fcp_ms": 1304
+},
+{
+"fetchTime": "2026-11-28T18:59:53.455Z",
+"perf": 88,
+"lcp_ms": 3796,
+"tbt_ms": 117,
+"observed_fcp_ms": 232
+},
+{
+"fetchTime": "2026-11-28T19:03:56.135Z",
+"perf": 67,
+"lcp_ms": 5460,
+"tbt_ms": 254,
+"observed_fcp_ms": 2218
+}
+],
+"blog__is-webflow-good-for-ecommerce-an-honest-answer-for-2026--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:00.504Z",
+"perf": 99,
+"lcp_ms": 1021,
+"tbt_ms": 23,
+"observed_fcp_ms": 301
+},
+{
+"fetchTime": "2026-11-28T19:00:00.979Z",
+"perf": 97,
+"lcp_ms": 1096,
+"tbt_ms": 104,
+"observed_fcp_ms": 437
+},
+{
+"fetchTime": "2026-11-28T19:04:07.114Z",
+"perf": 98,
+"lcp_ms": 1062,
+"tbt_ms": 49,
+"observed_fcp_ms": 220
+}
+],
+"blog__is-webflow-good-for-ecommerce-an-honest-answer-for-2026--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:54.812Z",
+"perf": 94,
+"lcp_ms": 3156,
+"tbt_ms": 48,
+"observed_fcp_ms": 176
+},
+{
+"fetchTime": "2026-11-28T18:59:59.537Z",
+"perf": 91,
+"lcp_ms": 3160,
+"tbt_ms": 162,
+"observed_fcp_ms": 287
+},
+{
+"fetchTime": "2026-11-28T19:04:06.564Z",
+"perf": 89,
+"lcp_ms": 3782,
+"tbt_ms": 68,
+"observed_fcp_ms": 265
+}
+],
+"blog__saas-content-marketing-in-2026-a-strategy-guide--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:06.735Z",
+"perf": 99,
+"lcp_ms": 1035,
+"tbt_ms": 1,
+"observed_fcp_ms": 166
+},
+{
+"fetchTime": "2026-11-28T19:00:03.628Z",
+"perf": 98,
+"lcp_ms": 1078,
+"tbt_ms": 73,
+"observed_fcp_ms": 168
+},
+{
+"fetchTime": "2026-11-28T19:04:09.487Z",
+"perf": 98,
+"lcp_ms": 1055,
+"tbt_ms": 12,
+"observed_fcp_ms": 164
+}
+],
+"blog__saas-content-marketing-in-2026-a-strategy-guide--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:01.664Z",
+"perf": 88,
+"lcp_ms": 3793,
+"tbt_ms": 71,
+"observed_fcp_ms": 276
+},
+{
+"fetchTime": "2026-11-28T19:00:01.992Z",
+"perf": 88,
+"lcp_ms": 3792,
+"tbt_ms": 101,
+"observed_fcp_ms": 239
+},
+{
+"fetchTime": "2026-11-28T19:04:08.463Z",
+"perf": 91,
+"lcp_ms": 3482,
+"tbt_ms": 45,
+"observed_fcp_ms": 258
+}
+],
+"blog__sanity-vs-webflow-cms-which-one-your-team-actually-needs--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:09.587Z",
+"perf": 100,
+"lcp_ms": 289,
+"tbt_ms": 58,
+"observed_fcp_ms": 299
+},
+{
+"fetchTime": "2026-11-28T19:00:09.054Z",
+"perf": 98,
+"lcp_ms": 1061,
+"tbt_ms": 35,
+"observed_fcp_ms": 168
+},
+{
+"fetchTime": "2026-11-28T19:04:15.008Z",
+"perf": 99,
+"lcp_ms": 291,
+"tbt_ms": 107,
+"observed_fcp_ms": 378
+}
+],
+"blog__sanity-vs-webflow-cms-which-one-your-team-actually-needs--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:08.629Z",
+"perf": 88,
+"lcp_ms": 3789,
+"tbt_ms": 67,
+"observed_fcp_ms": 254
+},
+{
+"fetchTime": "2026-11-28T19:00:06.863Z",
+"perf": 86,
+"lcp_ms": 4123,
+"tbt_ms": 103,
+"observed_fcp_ms": 361
+},
+{
+"fetchTime": "2026-11-28T19:04:11.553Z",
+"perf": 88,
+"lcp_ms": 3939,
+"tbt_ms": 60,
+"observed_fcp_ms": 242
+}
+],
+"blog__source-by-webflow-what-it-is-and-what-it-means-for-teams-on-webflow--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:11.432Z",
+"perf": 100,
+"lcp_ms": 291,
+"tbt_ms": 5,
+"observed_fcp_ms": 377
+},
+{
+"fetchTime": "2026-11-28T19:00:12.774Z",
+"perf": 100,
+"lcp_ms": 309,
+"tbt_ms": 41,
+"observed_fcp_ms": 282
+},
+{
+"fetchTime": "2026-11-28T19:04:16.880Z",
+"perf": 100,
+"lcp_ms": 291,
+"tbt_ms": 28,
+"observed_fcp_ms": 238
+}
+],
+"blog__source-by-webflow-what-it-is-and-what-it-means-for-teams-on-webflow--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:10.971Z",
+"perf": 91,
+"lcp_ms": 3494,
+"tbt_ms": 66,
+"observed_fcp_ms": 269
+},
+{
+"fetchTime": "2026-11-28T19:00:11.942Z",
+"perf": 83,
+"lcp_ms": 4828,
+"tbt_ms": 23,
+"observed_fcp_ms": 276
+},
+{
+"fetchTime": "2026-11-28T19:04:17.157Z",
+"perf": 88,
+"lcp_ms": 3790,
+"tbt_ms": 81,
+"observed_fcp_ms": 258
+}
+],
+"blog__the-signs-your-current-webflow-site-is-holding-your-business-back--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:14.751Z",
+"perf": 100,
+"lcp_ms": 288,
+"tbt_ms": 21,
+"observed_fcp_ms": 256
+},
+{
+"fetchTime": "2026-11-28T19:00:19.855Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 47,
+"observed_fcp_ms": 337
+},
+{
+"fetchTime": "2026-11-28T19:04:23.557Z",
+"perf": 100,
+"lcp_ms": 299,
+"tbt_ms": 8,
+"observed_fcp_ms": 299
+}
+],
+"blog__the-signs-your-current-webflow-site-is-holding-your-business-back--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:12.309Z",
+"perf": 89,
+"lcp_ms": 3788,
+"tbt_ms": 51,
+"observed_fcp_ms": 240
+},
+{
+"fetchTime": "2026-11-28T19:00:18.767Z",
+"perf": 89,
+"lcp_ms": 3790,
+"tbt_ms": 35,
+"observed_fcp_ms": 273
+},
+{
+"fetchTime": "2026-11-28T19:04:22.450Z",
+"perf": 86,
+"lcp_ms": 3800,
+"tbt_ms": 175,
+"observed_fcp_ms": 291
+}
+],
+"blog__the-website-redesign-process-a-step-by-step-guide--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:20.777Z",
+"perf": 97,
+"lcp_ms": 1089,
+"tbt_ms": 102,
+"observed_fcp_ms": 388
+},
+{
+"fetchTime": "2026-11-28T19:00:21.116Z",
+"perf": 98,
+"lcp_ms": 1091,
+"tbt_ms": 61,
+"observed_fcp_ms": 308
+},
+{
+"fetchTime": "2026-11-28T19:04:23.898Z",
+"perf": 99,
+"lcp_ms": 849,
+"tbt_ms": 34,
+"observed_fcp_ms": 178
+}
+],
+"blog__the-website-redesign-process-a-step-by-step-guide--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:20.037Z",
+"perf": 88,
+"lcp_ms": 3795,
+"tbt_ms": 111,
+"observed_fcp_ms": 278
+},
+{
+"fetchTime": "2026-11-28T19:00:20.795Z",
+"perf": 96,
+"lcp_ms": 2857,
+"tbt_ms": 44,
+"observed_fcp_ms": 156
+},
+{
+"fetchTime": "2026-11-28T19:04:23.919Z",
+"perf": 88,
+"lcp_ms": 3845,
+"tbt_ms": 71,
+"observed_fcp_ms": 270
+}
+],
+"blog__three-webflow-features-from-2026-worth-paying-attention-to-and-one-to-skip--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:25.565Z",
+"perf": 100,
+"lcp_ms": 298,
+"tbt_ms": 22,
+"observed_fcp_ms": 231
+},
+{
+"fetchTime": "2026-11-28T19:00:24.931Z",
+"perf": 97,
+"lcp_ms": 289,
+"tbt_ms": 145,
+"observed_fcp_ms": 415
+},
+{
+"fetchTime": "2026-11-28T19:04:30.857Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 8,
+"observed_fcp_ms": 278
+}
+],
+"blog__three-webflow-features-from-2026-worth-paying-attention-to-and-one-to-skip--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:25.412Z",
+"perf": 78,
+"lcp_ms": 5288,
+"tbt_ms": 98,
+"observed_fcp_ms": 1320
+},
+{
+"fetchTime": "2026-11-28T19:00:23.284Z",
+"perf": 92,
+"lcp_ms": 3330,
+"tbt_ms": 24,
+"observed_fcp_ms": 246
+},
+{
+"fetchTime": "2026-11-28T19:04:28.931Z",
+"perf": 88,
+"lcp_ms": 3788,
+"tbt_ms": 85,
+"observed_fcp_ms": 213
+}
+],
+"blog__webflow-for-b2b-lead-generation-how-to-turn-your-site-into-a-pipeline-engine--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:28.310Z",
+"perf": 100,
+"lcp_ms": 294,
+"tbt_ms": 73,
+"observed_fcp_ms": 446
+},
+{
+"fetchTime": "2026-11-28T19:00:27.086Z",
+"perf": 100,
+"lcp_ms": 296,
+"tbt_ms": 24,
+"observed_fcp_ms": 202
+},
+{
+"fetchTime": "2026-11-28T19:04:36.696Z",
+"perf": 97,
+"lcp_ms": 291,
+"tbt_ms": 156,
+"observed_fcp_ms": 422
+}
+],
+"blog__webflow-for-b2b-lead-generation-how-to-turn-your-site-into-a-pipeline-engine--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:26.938Z",
+"perf": 90,
+"lcp_ms": 3160,
+"tbt_ms": 184,
+"observed_fcp_ms": 314
+},
+{
+"fetchTime": "2026-11-28T19:00:27.387Z",
+"perf": 79,
+"lcp_ms": 5295,
+"tbt_ms": 107,
+"observed_fcp_ms": 1319
+},
+{
+"fetchTime": "2026-11-28T19:04:35.321Z",
+"perf": 88,
+"lcp_ms": 3792,
+"tbt_ms": 138,
+"observed_fcp_ms": 240
+}
+],
+"blog__webflow-forms-in-2026-how-to-turn-them-into-a-lead-engine--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:30.310Z",
+"perf": 98,
+"lcp_ms": 291,
+"tbt_ms": 128,
+"observed_fcp_ms": 439
+},
+{
+"fetchTime": "2026-11-28T19:00:35.597Z",
+"perf": 99,
+"lcp_ms": 292,
+"tbt_ms": 114,
+"observed_fcp_ms": 418
+},
+{
+"fetchTime": "2026-11-28T19:04:39.289Z",
+"perf": 99,
+"lcp_ms": 316,
+"tbt_ms": 108,
+"observed_fcp_ms": 364
+}
+],
+"blog__webflow-forms-in-2026-how-to-turn-them-into-a-lead-engine--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:28.534Z",
+"perf": 89,
+"lcp_ms": 3807,
+"tbt_ms": 48,
+"observed_fcp_ms": 181
+},
+{
+"fetchTime": "2026-11-28T19:00:34.473Z",
+"perf": 89,
+"lcp_ms": 3776,
+"tbt_ms": 18,
+"observed_fcp_ms": 194
+},
+{
+"fetchTime": "2026-11-28T19:04:37.758Z",
+"perf": 78,
+"lcp_ms": 5283,
+"tbt_ms": 125,
+"observed_fcp_ms": 1319
+}
+],
+"blog__webflow-templates-how-to-choose-one-and-when-to-go-custom--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:37.761Z",
+"perf": 100,
+"lcp_ms": 299,
+"tbt_ms": 0,
+"observed_fcp_ms": 212
+},
+{
+"fetchTime": "2026-11-28T19:00:37.758Z",
+"perf": 98,
+"lcp_ms": 1092,
+"tbt_ms": 79,
+"observed_fcp_ms": 210
+},
+{
+"fetchTime": "2026-11-28T19:04:42.704Z",
+"perf": 96,
+"lcp_ms": 345,
+"tbt_ms": 176,
+"observed_fcp_ms": 435
+}
+],
+"blog__webflow-templates-how-to-choose-one-and-when-to-go-custom--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:37.617Z",
+"perf": 97,
+"lcp_ms": 2558,
+"tbt_ms": 37,
+"observed_fcp_ms": 178
+},
+{
+"fetchTime": "2026-11-28T19:00:36.063Z",
+"perf": 88,
+"lcp_ms": 3791,
+"tbt_ms": 122,
+"observed_fcp_ms": 271
+},
+{
+"fetchTime": "2026-11-28T19:04:41.629Z",
+"perf": 88,
+"lcp_ms": 3788,
+"tbt_ms": 82,
+"observed_fcp_ms": 220
+}
+],
+"blog__webflow-vs-framer-in-2026-which-one-is-right-for-your-site--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:44.684Z",
+"perf": 99,
+"lcp_ms": 990,
+"tbt_ms": 8,
+"observed_fcp_ms": 265
+},
+{
+"fetchTime": "2026-11-28T19:00:40.422Z",
+"perf": 99,
+"lcp_ms": 995,
+"tbt_ms": 41,
+"observed_fcp_ms": 269
+},
+{
+"fetchTime": "2026-11-28T19:04:46.067Z",
+"perf": 99,
+"lcp_ms": 1036,
+"tbt_ms": 20,
+"observed_fcp_ms": 203
+}
+],
+"blog__webflow-vs-framer-in-2026-which-one-is-right-for-your-site--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:39.876Z",
+"perf": 91,
+"lcp_ms": 3488,
+"tbt_ms": 32,
+"observed_fcp_ms": 248
+},
+{
+"fetchTime": "2026-11-28T19:00:37.878Z",
+"perf": 89,
+"lcp_ms": 3777,
+"tbt_ms": 30,
+"observed_fcp_ms": 243
+},
+{
+"fetchTime": "2026-11-28T19:04:45.025Z",
+"perf": 88,
+"lcp_ms": 3790,
+"tbt_ms": 114,
+"observed_fcp_ms": 242
+}
+],
+"blog__webflow-vs-squarespace-in-2026-when-each-one-makes-sense--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:45.614Z",
+"perf": 100,
+"lcp_ms": 295,
+"tbt_ms": 52,
+"observed_fcp_ms": 239
+},
+{
+"fetchTime": "2026-11-28T19:00:46.347Z",
+"perf": 99,
+"lcp_ms": 289,
+"tbt_ms": 85,
+"observed_fcp_ms": 337
+},
+{
+"fetchTime": "2026-11-28T19:04:56.210Z",
+"perf": 98,
+"lcp_ms": 1087,
+"tbt_ms": 17,
+"observed_fcp_ms": 174
+}
+],
+"blog__webflow-vs-squarespace-in-2026-when-each-one-makes-sense--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:45.551Z",
+"perf": 88,
+"lcp_ms": 3793,
+"tbt_ms": 99,
+"observed_fcp_ms": 263
+},
+{
+"fetchTime": "2026-11-28T19:00:45.411Z",
+"perf": 90,
+"lcp_ms": 3628,
+"tbt_ms": 16,
+"observed_fcp_ms": 241
+},
+{
+"fetchTime": "2026-11-28T19:04:53.446Z",
+"perf": 84,
+"lcp_ms": 3308,
+"tbt_ms": 359,
+"observed_fcp_ms": 603
+}
+],
+"blog__webflow-vs-wix-in-2026-which-one-is-right-for-your-site--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:49.906Z",
+"perf": 98,
+"lcp_ms": 1098,
+"tbt_ms": 17,
+"observed_fcp_ms": 172
+},
+{
+"fetchTime": "2026-11-28T19:00:53.616Z",
+"perf": 97,
+"lcp_ms": 1091,
+"tbt_ms": 116,
+"observed_fcp_ms": 386
+},
+{
+"fetchTime": "2026-11-28T19:04:57.379Z",
+"perf": 99,
+"lcp_ms": 1035,
+"tbt_ms": 8,
+"observed_fcp_ms": 272
+}
+],
+"blog__webflow-vs-wix-in-2026-which-one-is-right-for-your-site--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:48.051Z",
+"perf": 89,
+"lcp_ms": 3788,
+"tbt_ms": 54,
+"observed_fcp_ms": 289
+},
+{
+"fetchTime": "2026-11-28T19:00:49.063Z",
+"perf": 88,
+"lcp_ms": 3790,
+"tbt_ms": 99,
+"observed_fcp_ms": 245
+},
+{
+"fetchTime": "2026-11-28T19:04:58.086Z",
+"perf": 90,
+"lcp_ms": 3158,
+"tbt_ms": 227,
+"observed_fcp_ms": 308
+}
+],
+"blog__webflow-vs-wordpress-for-b2b-saas-in-2026-whats-changed-and-when-each-one-wins--desktop": [
+{
+"fetchTime": "2026-11-28T18:56:53.729Z",
+"perf": 97,
+"lcp_ms": 291,
+"tbt_ms": 142,
+"observed_fcp_ms": 393
+},
+{
+"fetchTime": "2026-11-28T19:00:56.789Z",
+"perf": 100,
+"lcp_ms": 289,
+"tbt_ms": 18,
+"observed_fcp_ms": 285
+},
+{
+"fetchTime": "2026-11-28T19:05:01.024Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 58,
+"observed_fcp_ms": 335
+}
+],
+"blog__webflow-vs-wordpress-for-b2b-saas-in-2026-whats-changed-and-when-each-one-wins--mobile": [
+{
+"fetchTime": "2026-11-28T18:56:52.633Z",
+"perf": 90,
+"lcp_ms": 3641,
+"tbt_ms": 70,
+"observed_fcp_ms": 266
+},
+{
+"fetchTime": "2026-11-28T19:00:54.307Z",
+"perf": 88,
+"lcp_ms": 3931,
+"tbt_ms": 41,
+"observed_fcp_ms": 250
+},
+{
+"fetchTime": "2026-11-28T19:04:57.692Z",
+"perf": 87,
+"lcp_ms": 3946,
+"tbt_ms": 93,
+"observed_fcp_ms": 277
+}
+],
+"careers--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:42.359Z",
+"perf": 97,
+"lcp_ms": 1167,
+"tbt_ms": 33,
+"observed_fcp_ms": 156
+},
+{
+"fetchTime": "2026-11-28T18:58:51.491Z",
+"perf": 95,
+"lcp_ms": 604,
+"tbt_ms": 167,
+"observed_fcp_ms": 439
+},
+{
+"fetchTime": "2026-11-28T19:02:47.233Z",
+"perf": 98,
+"lcp_ms": 1088,
+"tbt_ms": 1,
+"observed_fcp_ms": 158
+}
+],
+"careers--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:41.769Z",
+"perf": 100,
+"lcp_ms": 1212,
+"tbt_ms": 62,
+"observed_fcp_ms": 181
+},
+{
+"fetchTime": "2026-11-28T18:58:46.636Z",
+"perf": 99,
+"lcp_ms": 1211,
+"tbt_ms": 122,
+"observed_fcp_ms": 197
+},
+{
+"fetchTime": "2026-11-28T19:02:46.434Z",
+"perf": 96,
+"lcp_ms": 2137,
+"tbt_ms": 68,
+"observed_fcp_ms": 156
+}
+],
+"home--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:04.087Z",
+"perf": 95,
+"lcp_ms": 1474,
+"tbt_ms": 57,
+"observed_fcp_ms": 517
+},
+{
+"fetchTime": "2026-11-28T18:58:04.096Z",
+"perf": 95,
+"lcp_ms": 1504,
+"tbt_ms": 54,
+"observed_fcp_ms": 160
+},
+{
+"fetchTime": "2026-11-28T19:02:05.334Z",
+"perf": 72,
+"lcp_ms": 1733,
+"tbt_ms": 449,
+"observed_fcp_ms": 1015
+}
+],
+"home--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:03.679Z",
+"perf": 99,
+"lcp_ms": 1061,
+"tbt_ms": 24,
+"observed_fcp_ms": 291
+},
+{
+"fetchTime": "2026-11-28T18:58:03.788Z",
+"perf": 99,
+"lcp_ms": 1062,
+"tbt_ms": 40,
+"observed_fcp_ms": 379
+},
+{
+"fetchTime": "2026-11-28T19:02:03.851Z",
+"perf": 98,
+"lcp_ms": 1063,
+"tbt_ms": 123,
+"observed_fcp_ms": 242
+}
+],
+"lets-talk--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:56.674Z",
+"perf": 100,
+"lcp_ms": 690,
+"tbt_ms": 24,
+"observed_fcp_ms": 212
+},
+{
+"fetchTime": "2026-11-28T18:58:56.904Z",
+"perf": 99,
+"lcp_ms": 685,
+"tbt_ms": 70,
+"observed_fcp_ms": 271
+},
+{
+"fetchTime": "2026-11-28T19:02:56.959Z",
+"perf": 99,
+"lcp_ms": 665,
+"tbt_ms": 91,
+"observed_fcp_ms": 299
+}
+],
+"lets-talk--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:54.254Z",
+"perf": 91,
+"lcp_ms": 2760,
+"tbt_ms": 111,
+"observed_fcp_ms": 264
+},
+{
+"fetchTime": "2026-11-28T18:58:56.978Z",
+"perf": 89,
+"lcp_ms": 2767,
+"tbt_ms": 165,
+"observed_fcp_ms": 244
+},
+{
+"fetchTime": "2026-11-28T19:02:51.501Z",
+"perf": 87,
+"lcp_ms": 2782,
+"tbt_ms": 223,
+"observed_fcp_ms": 263
+}
+],
+"our-work--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:37.105Z",
+"perf": 87,
+"lcp_ms": 291,
+"tbt_ms": 299,
+"observed_fcp_ms": 410
+},
+{
+"fetchTime": "2026-11-28T18:58:39.651Z",
+"perf": 96,
+"lcp_ms": 1200,
+"tbt_ms": 107,
+"observed_fcp_ms": 335
+},
+{
+"fetchTime": "2026-11-28T19:02:40.462Z",
+"perf": 86,
+"lcp_ms": 293,
+"tbt_ms": 326,
+"observed_fcp_ms": 572
+}
+],
+"our-work--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:36.067Z",
+"perf": 96,
+"lcp_ms": 1061,
+"tbt_ms": 214,
+"observed_fcp_ms": 252
+},
+{
+"fetchTime": "2026-11-28T18:58:35.255Z",
+"perf": 96,
+"lcp_ms": 1090,
+"tbt_ms": 142,
+"observed_fcp_ms": 1347
+},
+{
+"fetchTime": "2026-11-28T19:02:34.079Z",
+"perf": 100,
+"lcp_ms": 1064,
+"tbt_ms": 31,
+"observed_fcp_ms": 316
+}
+],
+"our-work__ballerine--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:21.859Z",
+"perf": 100,
+"lcp_ms": 301,
+"tbt_ms": 12,
+"observed_fcp_ms": 235
+},
+{
+"fetchTime": "2026-11-28T18:59:08.627Z",
+"perf": 99,
+"lcp_ms": 290,
+"tbt_ms": 91,
+"observed_fcp_ms": 363
+},
+{
+"fetchTime": "2026-11-28T19:03:09.570Z",
+"perf": 89,
+"lcp_ms": 356,
+"tbt_ms": 236,
+"observed_fcp_ms": 1907
+}
+],
+"our-work__ballerine--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:59.908Z",
+"perf": 94,
+"lcp_ms": 1076,
+"tbt_ms": 49,
+"observed_fcp_ms": 1330
+},
+{
+"fetchTime": "2026-11-28T18:59:04.816Z",
+"perf": 99,
+"lcp_ms": 1061,
+"tbt_ms": 122,
+"observed_fcp_ms": 291
+},
+{
+"fetchTime": "2026-11-28T19:03:05.755Z",
+"perf": 98,
+"lcp_ms": 1060,
+"tbt_ms": 177,
+"observed_fcp_ms": 306
+}
+],
+"our-work__shiftolic--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:09.075Z",
+"perf": 100,
+"lcp_ms": 315,
+"tbt_ms": 41,
+"observed_fcp_ms": 293
+},
+{
+"fetchTime": "2026-11-28T18:59:11.172Z",
+"perf": 100,
+"lcp_ms": 288,
+"tbt_ms": 0,
+"observed_fcp_ms": 212
+},
+{
+"fetchTime": "2026-11-28T19:03:13.269Z",
+"perf": 99,
+"lcp_ms": 1038,
+"tbt_ms": 36,
+"observed_fcp_ms": 148
+}
+],
+"our-work__shiftolic--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:09.229Z",
+"perf": 99,
+"lcp_ms": 1059,
+"tbt_ms": 98,
+"observed_fcp_ms": 282
+},
+{
+"fetchTime": "2026-11-28T18:59:11.097Z",
+"perf": 98,
+"lcp_ms": 1080,
+"tbt_ms": 69,
+"observed_fcp_ms": 1308
+},
+{
+"fetchTime": "2026-11-28T19:03:09.880Z",
+"perf": 100,
+"lcp_ms": 1060,
+"tbt_ms": 13,
+"observed_fcp_ms": 240
+}
+],
+"our-work__sustain-commercial-solar--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:11.358Z",
+"perf": 100,
+"lcp_ms": 293,
+"tbt_ms": 21,
+"observed_fcp_ms": 216
+},
+{
+"fetchTime": "2026-11-28T18:59:17.224Z",
+"perf": 100,
+"lcp_ms": 290,
+"tbt_ms": 50,
+"observed_fcp_ms": 303
+},
+{
+"fetchTime": "2026-11-28T19:03:15.154Z",
+"perf": 98,
+"lcp_ms": 1126,
+"tbt_ms": 73,
+"observed_fcp_ms": 152
+}
+],
+"our-work__sustain-commercial-solar--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:11.404Z",
+"perf": 100,
+"lcp_ms": 1060,
+"tbt_ms": 67,
+"observed_fcp_ms": 234
+},
+{
+"fetchTime": "2026-11-28T18:59:13.588Z",
+"perf": 99,
+"lcp_ms": 1059,
+"tbt_ms": 119,
+"observed_fcp_ms": 254
+},
+{
+"fetchTime": "2026-11-28T19:03:13.951Z",
+"perf": 97,
+"lcp_ms": 1066,
+"tbt_ms": 183,
+"observed_fcp_ms": 389
+}
+],
+"our-work__trak-pro--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:14.534Z",
+"perf": 100,
+"lcp_ms": 288,
+"tbt_ms": 44,
+"observed_fcp_ms": 273
+},
+{
+"fetchTime": "2026-11-28T18:59:20.664Z",
+"perf": 99,
+"lcp_ms": 288,
+"tbt_ms": 86,
+"observed_fcp_ms": 308
+},
+{
+"fetchTime": "2026-11-28T19:03:19.847Z",
+"perf": 99,
+"lcp_ms": 1027,
+"tbt_ms": 0,
+"observed_fcp_ms": 258
+}
+],
+"our-work__trak-pro--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:12.632Z",
+"perf": 99,
+"lcp_ms": 1062,
+"tbt_ms": 149,
+"observed_fcp_ms": 309
+},
+{
+"fetchTime": "2026-11-28T18:59:17.777Z",
+"perf": 99,
+"lcp_ms": 1062,
+"tbt_ms": 108,
+"observed_fcp_ms": 374
+},
+{
+"fetchTime": "2026-11-28T19:03:18.425Z",
+"perf": 100,
+"lcp_ms": 1060,
+"tbt_ms": 88,
+"observed_fcp_ms": 256
+}
+],
+"our-work__veyor-digital--desktop": [
+{
+"fetchTime": "2026-11-28T18:55:21.872Z",
+"perf": 98,
+"lcp_ms": 1142,
+"tbt_ms": 37,
+"observed_fcp_ms": 182
+},
+{
+"fetchTime": "2026-11-28T18:59:22.746Z",
+"perf": 99,
+"lcp_ms": 290,
+"tbt_ms": 112,
+"observed_fcp_ms": 323
+},
+{
+"fetchTime": "2026-11-28T19:03:24.709Z",
+"perf": 98,
+"lcp_ms": 1094,
+"tbt_ms": 6,
+"observed_fcp_ms": 152
+}
+],
+"our-work__veyor-digital--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:16.810Z",
+"perf": 98,
+"lcp_ms": 1091,
+"tbt_ms": 95,
+"observed_fcp_ms": 1315
+},
+{
+"fetchTime": "2026-11-28T18:59:21.685Z",
+"perf": 100,
+"lcp_ms": 1061,
+"tbt_ms": 24,
+"observed_fcp_ms": 293
+},
+{
+"fetchTime": "2026-11-28T19:03:21.958Z",
+"perf": 100,
+"lcp_ms": 1061,
+"tbt_ms": 42,
+"observed_fcp_ms": 244
+}
+],
+"pricing--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:27.734Z",
+"perf": 96,
+"lcp_ms": 1355,
+"tbt_ms": 93,
+"observed_fcp_ms": 291
+},
+{
+"fetchTime": "2026-11-28T18:58:27.843Z",
+"perf": 93,
+"lcp_ms": 1350,
+"tbt_ms": 149,
+"observed_fcp_ms": 368
+},
+{
+"fetchTime": "2026-11-28T19:02:32.607Z",
+"perf": 97,
+"lcp_ms": 1286,
+"tbt_ms": 57,
+"observed_fcp_ms": 305
+}
+],
+"pricing--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:24.970Z",
+"perf": 100,
+"lcp_ms": 1068,
+"tbt_ms": 47,
+"observed_fcp_ms": 176
+},
+{
+"fetchTime": "2026-11-28T18:58:27.639Z",
+"perf": 99,
+"lcp_ms": 1065,
+"tbt_ms": 119,
+"observed_fcp_ms": 266
+},
+{
+"fetchTime": "2026-11-28T19:02:27.779Z",
+"perf": 99,
+"lcp_ms": 1092,
+"tbt_ms": 97,
+"observed_fcp_ms": 257
+}
+],
+"privacy-policy--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:59.234Z",
+"perf": 100,
+"lcp_ms": 554,
+"tbt_ms": 79,
+"observed_fcp_ms": 197
+},
+{
+"fetchTime": "2026-11-28T18:59:00.882Z",
+"perf": 100,
+"lcp_ms": 587,
+"tbt_ms": 25,
+"observed_fcp_ms": 350
+},
+{
+"fetchTime": "2026-11-28T19:02:59.183Z",
+"perf": 100,
+"lcp_ms": 594,
+"tbt_ms": 25,
+"observed_fcp_ms": 186
+}
+],
+"privacy-policy--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:57.876Z",
+"perf": 97,
+"lcp_ms": 1869,
+"tbt_ms": 156,
+"observed_fcp_ms": 244
+},
+{
+"fetchTime": "2026-11-28T18:58:58.021Z",
+"perf": 95,
+"lcp_ms": 2426,
+"tbt_ms": 26,
+"observed_fcp_ms": 210
+},
+{
+"fetchTime": "2026-11-28T19:02:58.116Z",
+"perf": 93,
+"lcp_ms": 2644,
+"tbt_ms": 33,
+"observed_fcp_ms": 198
+}
+],
+"resources--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:38.711Z",
+"perf": 98,
+"lcp_ms": 291,
+"tbt_ms": 127,
+"observed_fcp_ms": 409
+},
+{
+"fetchTime": "2026-11-28T18:58:43.392Z",
+"perf": 96,
+"lcp_ms": 322,
+"tbt_ms": 171,
+"observed_fcp_ms": 494
+},
+{
+"fetchTime": "2026-11-28T19:02:42.272Z",
+"perf": 100,
+"lcp_ms": 291,
+"tbt_ms": 74,
+"observed_fcp_ms": 325
+}
+],
+"resources--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:37.680Z",
+"perf": 98,
+"lcp_ms": 2406,
+"tbt_ms": 42,
+"observed_fcp_ms": 170
+},
+{
+"fetchTime": "2026-11-28T18:58:41.067Z",
+"perf": 100,
+"lcp_ms": 1066,
+"tbt_ms": 40,
+"observed_fcp_ms": 176
+},
+{
+"fetchTime": "2026-11-28T19:02:40.911Z",
+"perf": 96,
+"lcp_ms": 1062,
+"tbt_ms": 234,
+"observed_fcp_ms": 405
+}
+],
+"services--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:03.473Z",
+"perf": 100,
+"lcp_ms": 307,
+"tbt_ms": 0,
+"observed_fcp_ms": 267
+},
+{
+"fetchTime": "2026-11-28T18:58:04.793Z",
+"perf": 99,
+"lcp_ms": 292,
+"tbt_ms": 102,
+"observed_fcp_ms": 332
+},
+{
+"fetchTime": "2026-11-28T19:02:04.238Z",
+"perf": 99,
+"lcp_ms": 886,
+"tbt_ms": 56,
+"observed_fcp_ms": 162
+}
+],
+"services--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:04.216Z",
+"perf": 96,
+"lcp_ms": 1259,
+"tbt_ms": 190,
+"observed_fcp_ms": 1261
+},
+{
+"fetchTime": "2026-11-28T18:58:04.345Z",
+"perf": 98,
+"lcp_ms": 1212,
+"tbt_ms": 141,
+"observed_fcp_ms": 249
+},
+{
+"fetchTime": "2026-11-28T19:02:04.151Z",
+"perf": 83,
+"lcp_ms": 2909,
+"tbt_ms": 180,
+"observed_fcp_ms": 2258
+}
+],
+"services__design-development--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:03.828Z",
+"perf": 100,
+"lcp_ms": 296,
+"tbt_ms": 16,
+"observed_fcp_ms": 212
+},
+{
+"fetchTime": "2026-11-28T18:58:04.638Z",
+"perf": 99,
+"lcp_ms": 927,
+"tbt_ms": 68,
+"observed_fcp_ms": 226
+},
+{
+"fetchTime": "2026-11-28T19:02:03.852Z",
+"perf": 100,
+"lcp_ms": 301,
+"tbt_ms": 16,
+"observed_fcp_ms": 184
+}
+],
+"services__design-development--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:03.701Z",
+"perf": 98,
+"lcp_ms": 1085,
+"tbt_ms": 20,
+"observed_fcp_ms": 1336
+},
+{
+"fetchTime": "2026-11-28T18:58:04.312Z",
+"perf": 99,
+"lcp_ms": 1073,
+"tbt_ms": 79,
+"observed_fcp_ms": 185
+},
+{
+"fetchTime": "2026-11-28T19:02:04.839Z",
+"perf": 99,
+"lcp_ms": 1069,
+"tbt_ms": 112,
+"observed_fcp_ms": 273
+}
+],
+"services__growth--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:21.671Z",
+"perf": 98,
+"lcp_ms": 1087,
+"tbt_ms": 31,
+"observed_fcp_ms": 318
+},
+{
+"fetchTime": "2026-11-28T18:58:26.530Z",
+"perf": 97,
+"lcp_ms": 966,
+"tbt_ms": 114,
+"observed_fcp_ms": 172
+},
+{
+"fetchTime": "2026-11-28T19:02:25.467Z",
+"perf": 100,
+"lcp_ms": 291,
+"tbt_ms": 64,
+"observed_fcp_ms": 409
+}
+],
+"services__growth--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:21.151Z",
+"perf": 100,
+"lcp_ms": 1075,
+"tbt_ms": 35,
+"observed_fcp_ms": 215
+},
+{
+"fetchTime": "2026-11-28T18:58:26.884Z",
+"perf": 98,
+"lcp_ms": 1063,
+"tbt_ms": 144,
+"observed_fcp_ms": 259
+},
+{
+"fetchTime": "2026-11-28T19:02:24.722Z",
+"perf": 100,
+"lcp_ms": 1065,
+"tbt_ms": 83,
+"observed_fcp_ms": 243
+}
+],
+"services__seo-aeo--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:20.550Z",
+"perf": 99,
+"lcp_ms": 336,
+"tbt_ms": 97,
+"observed_fcp_ms": 386
+},
+{
+"fetchTime": "2026-11-28T18:58:24.916Z",
+"perf": 99,
+"lcp_ms": 886,
+"tbt_ms": 39,
+"observed_fcp_ms": 145
+},
+{
+"fetchTime": "2026-11-28T19:02:22.609Z",
+"perf": 100,
+"lcp_ms": 297,
+"tbt_ms": 30,
+"observed_fcp_ms": 195
+}
+],
+"services__seo-aeo--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:18.352Z",
+"perf": 99,
+"lcp_ms": 1066,
+"tbt_ms": 80,
+"observed_fcp_ms": 388
+},
+{
+"fetchTime": "2026-11-28T18:58:24.713Z",
+"perf": 98,
+"lcp_ms": 1066,
+"tbt_ms": 139,
+"observed_fcp_ms": 228
+},
+{
+"fetchTime": "2026-11-28T19:02:21.226Z",
+"perf": 98,
+"lcp_ms": 1064,
+"tbt_ms": 164,
+"observed_fcp_ms": 251
+}
+],
+"services__webflow-development--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:18.342Z",
+"perf": 99,
+"lcp_ms": 854,
+"tbt_ms": 53,
+"observed_fcp_ms": 225
+},
+{
+"fetchTime": "2026-11-28T18:58:22.988Z",
+"perf": 99,
+"lcp_ms": 927,
+"tbt_ms": 74,
+"observed_fcp_ms": 204
+},
+{
+"fetchTime": "2026-11-28T19:02:19.516Z",
+"perf": 99,
+"lcp_ms": 318,
+"tbt_ms": 112,
+"observed_fcp_ms": 311
+}
+],
+"services__webflow-development--mobile": [
+{
+"fetchTime": "2026-11-28T18:54:17.753Z",
+"perf": 99,
+"lcp_ms": 1077,
+"tbt_ms": 78,
+"observed_fcp_ms": 218
+},
+{
+"fetchTime": "2026-11-28T18:58:18.962Z",
+"perf": 100,
+"lcp_ms": 1084,
+"tbt_ms": 39,
+"observed_fcp_ms": 231
+},
+{
+"fetchTime": "2026-11-28T19:02:16.921Z",
+"perf": 100,
+"lcp_ms": 1068,
+"tbt_ms": 26,
+"observed_fcp_ms": 137
+}
+],
+"terms-of-service--desktop": [
+{
+"fetchTime": "2026-11-28T18:54:59.845Z",
+"perf": 100,
+"lcp_ms": 252,
+"tbt_ms": 34,
+"observed_fcp_ms": 302
+},
+{
+"fetchTime": "2026-11-28T18:59:05.072Z",
+"perf": 98,
+"lcp_ms": 761,
+"tbt_ms": 84,
+"observed_fcp_ms": 311
+},
+{
+"fetchTime": "2026-11-28T19:03:03.435Z",
+"perf": 99,
+"lcp_ms": 629,
+"tbt_ms": 93,
+"observed_fcp_ms": 288
+}
+],
+"terms-of-service--mobile": [
+{
+"fetchTime": "2026-11-28T18:55:00.350Z",
+"perf": 92,
+"lcp_ms": 2466,
+"tbt_ms": 172,
+"observed_fcp_ms": 206
+},
+{
+"fetchTime": "2026-11-28T18:59:05.042Z",
+"perf": 88,
+"lcp_ms": 2608,
+"tbt_ms": 214,
+"observed_fcp_ms": 1278
+},
+{
+"fetchTime": "2026-11-28T19:03:01.963Z",
+"perf": 92,
+"lcp_ms": 2467,
+"tbt_ms": 159,
+"observed_fcp_ms": 265
+}
+]
+}
