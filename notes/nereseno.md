@@ -2,6 +2,9 @@
 
 Stvari koje su namerno ostavljene kakve jesu, da se reše kasnije. Novije na vrhu.
 
+## Biografija autora na blog postovima ostaje skraćena na 3 reda (28.11.2026)
+Tvoja odluka: „biografiju ne diraj, ostaje kako jeste“. Na svih 23 posta bio (`bp-author_bio`) ostaje odsečen na 3 reda, bez „više“. Skica predloga koji nije usvojen: `notes/skica-bio-2026-11-28/`.
+
 ## Privacy Policy: rečenica o tabeli leadova ide sa novim copy-jem (28.11.2026)
 Tvoja odluka: „nemoj to menjati sada, za koji dan će se pisati copy pa će se i to preći“. Predlog teksta: `notes/privacy-predlog-2026-11-28/README.md`.
 

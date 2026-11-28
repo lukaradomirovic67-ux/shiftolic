@@ -1,0 +1,170 @@
+{
+ "360x740 now": {
+  "sh": 1059,
+  "ch": 628,
+  "over": 431,
+  "cards": [
+   122,
+   146,
+   122,
+   122
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 1133,
+  "vh": 740
+ },
+ "360x740 a": {
+  "sh": 831,
+  "ch": 628,
+  "over": 203,
+  "cards": [
+   71,
+   89,
+   89,
+   71
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 904,
+  "vh": 740
+ },
+ "360x740 b": {
+  "sh": 746,
+  "ch": 628,
+  "over": 118,
+  "cards": [
+   143,
+   143,
+   108,
+   108
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 819,
+  "vh": 740
+ },
+ "375x667 now": {
+  "sh": 1035,
+  "ch": 555,
+  "over": 480,
+  "cards": [
+   122,
+   146,
+   122,
+   98
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 1109,
+  "vh": 667
+ },
+ "375x667 a": {
+  "sh": 813,
+  "ch": 555,
+  "over": 258,
+  "cards": [
+   71,
+   89,
+   71,
+   71
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 887,
+  "vh": 667
+ },
+ "375x667 b": {
+  "sh": 729,
+  "ch": 555,
+  "over": 174,
+  "cards": [
+   127,
+   127,
+   108,
+   108
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 803,
+  "vh": 667
+ },
+ "390x844 now": {
+  "sh": 1035,
+  "ch": 732,
+  "over": 303,
+  "cards": [
+   122,
+   146,
+   122,
+   98
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 1109,
+  "vh": 844
+ },
+ "390x844 a": {
+  "sh": 796,
+  "ch": 732,
+  "over": 64,
+  "cards": [
+   71,
+   71,
+   71,
+   71
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 869,
+  "vh": 844
+ },
+ "390x844 b": {
+  "sh": 732,
+  "ch": 732,
+  "over": 0,
+  "cards": [
+   127,
+   127,
+   108,
+   108
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 803,
+  "vh": 844
+ },
+ "430x932 now": {
+  "sh": 1011,
+  "ch": 820,
+  "over": 191,
+  "cards": [
+   122,
+   122,
+   122,
+   98
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 1085,
+  "vh": 932
+ },
+ "430x932 a": {
+  "sh": 820,
+  "ch": 820,
+  "over": 0,
+  "cards": [
+   71,
+   71,
+   71,
+   71
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 869,
+  "vh": 932
+ },
+ "430x932 b": {
+  "sh": 820,
+  "ch": 820,
+  "over": 0,
+  "cards": [
+   127,
+   127,
+   108,
+   108
+  ],
+  "arrowPos": "absolute",
+  "btnBottom": 803,
+  "vh": 932
+ }
+}
