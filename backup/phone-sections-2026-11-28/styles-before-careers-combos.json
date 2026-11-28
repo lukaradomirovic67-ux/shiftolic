@@ -1,0 +1,4 @@
+{"careers-value_card.is-wide":{"base":{"width":"calc((100% - 1.5625rem) / 2)"},"small":{"width":"100%"}},
+ "careers-value_card.is-wide.is-full-tablet":{"medium":{"width":"100%"}},
+ "careers-value_visual.is-wide":{"base":{"aspect-ratio":"607.5 / 272"}},
+ "note":"Combo classes on the 4th and 5th value cards, before the phone change (28.11.2026). Only careers-value_card.is-wide small width was changed (100% -> calc((100% - 0.75rem) / 2))."}

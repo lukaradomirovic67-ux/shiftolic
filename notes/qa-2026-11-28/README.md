@@ -61,7 +61,7 @@ Na blog postu tekst počinje posle oko 2 ekrana: naslov sa slikom, Share, „In 
 Ažurirano iz dokumenta „Nues: dan lansiranja, šta je ostalo“ (22.11.), `MANUAL_TASKS.md`, `QUESTIONS.md` i `notes/nereseno.md`, sa proverom na stagingu.
 
 **A. Tvoje odluke i odobrenja (pre lansiranja)**
-1. Previsoke sekcije (odeljak 2): skice su u `notes/telefon-sekcije-skice-2026-11-28/`.
+1. ~~Previsoke sekcije (odeljak 2)~~: urađeno 28.11. (`notes/telefon-sekcije-posle-2026-11-28/`).
 2. Glavni domen: `www.nues.agency` ili `nues.agency`. Predlog je www; sve je već pripremljeno za www.
 3. Webflow Integrations stranica: predlog je da ostane draft dok se ne napišu vodiči, a `/integrations` ide na `/resources`.
 4. Tekstovi nove Let's talk forme (copy nije finalan).

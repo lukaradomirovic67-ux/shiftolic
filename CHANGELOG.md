@@ -3,6 +3,20 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: previsoke sekcije na telefonu skraćene (tvoje odobrenje skica, objavljeno na staging)
+Tvoje „ajde uradi“ za skice u `notes/telefon-sekcije-skice-2026-11-28/`. Samo telefon; tablet (768) i desktop (1440) isti, provereno merenjem. Rezerva: `backup/phone-sections-2026-11-28/` (stilovi, kod brojki, Our Work head kod, objavljeni HTML pre). Slike pre i posle: `notes/telefon-sekcije-posle-2026-11-28/`.
+
+| Gde | Šta | Telefon 390 px |
+|---|---|---|
+| Komponenta Service Numbers (`b93b6b62-…2724`), embed `e82b3ed3-…456b` (Services i 4 servisne) | u postojećem `@media (max-width:767px)` dodato `[data-svc-rings] .svc-container::after{height:100vh}` (bilo 320vh za sve širine); ista animacija, završi se posle ~1 ekrana skrola | 3.796 → 1.939 px |
+| Our Work, page head kod | `@media (max-width:767px){[data-ow-rings] .ow-numbers_inner::after{height:100vh}}` | 3.796 → 1.939 px |
+| Tim (About, Careers), breakpoint tiny (do 478 px) | `team_grid` 1fr 1fr, razmak 12px; `team_card` visina auto + aspect-ratio 3/4 (bilo 380px); `team_info` 12px; `team_name` 15px; `team_role` 12px; `team_hire` min-height 0, padding 16px; `team_hire-title` 18px / 1.2; `team_hire-btn` padding levo/desno 12px | 3.237 → 1.145 px |
+| Footer, breakpoint small (do 767 px) | `footer-v2_offices` u redu (bilo kolona), razmak 10px; `footer-v2_office` visina 8.25rem (bilo 10.625rem), flex-basis 0, padding 0.875rem; `footer-v2_office-title` 0.8125rem / 1.3; `footer-v2_watermark` 4.5rem (bilo 9.375rem); `footer-v2_n` 9.375rem (bilo 18.75rem) | 2.098 → 1.796 px |
+| Vrednosti (Careers), breakpoint small | `careers-values_grid` razmak 0.75rem; `careers-value_card` širina pola reda, padding 0.875rem, razmak 0.75rem; combo `careers-value_card.is-wide` širina pola reda (bilo 100%; poslednja kartica ostaje cela širina preko `is-full-tablet`); `careers-value_visual` max-height 8.5rem; `careers-card_title` 1.0625rem; `careers-card_text` 0.8125rem / 1.35; `careers-value_content` razmak 0.25rem | 1.941 → 853 px |
+
+- Prva objava je ostavila „Be honest“ preko cele širine (combo `is-wide`); popravljeno i objavljeno ponovo. Pomoćno pravilo `:last-child` koje sam usput dodao je uklonjeno.
+- Na 479–767 px Tim je ostao kakav je bio (već 2 kolone); footer i vrednosti važe do 767 px.
+
 ## 28.11.2026: QA celog sajta i šta je ostalo (samo provera)
 Sve u `notes/qa-2026-11-28/`. 43 stranice na 5 širina (360, 390, 430, 768, 1440): horizontalni skrol 0, JS greške 0, pokvarene slike 0, SEO head bez duplikata. Nađeno: previsoke sekcije na telefonu: brojke „Measured after launch“ 4,5 ekrana, Tim 3,8, footer 2,5, vrednosti na Careers 2,3. Flow Conf post ima OG sliku u AVIF formatu. Spisak svega što je ostalo je u README-u. **Ispravka istog dana:** meni na telefonu radi (lista se skroluje prstom); prvi nalaz o meniju bio je od mog simuliranog gesta, ništa nije menjano.
 
