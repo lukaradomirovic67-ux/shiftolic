@@ -123,6 +123,9 @@ Nazive menija proverite u trenutnom Webflow interfejsu.
     - Glavni CSS sajta (581 KB) sada nije minifikovan.
     - Posle sledeće objave proveravam da se ništa nije promenilo.
 12. **[PRESKOČENO 13.11., tvoja odluka: ne radimo]** **Aeonik u WOFF2** (vidi QUESTIONS 18): ako postoje WOFF2 fajlovi iz licence, upload-ovati ih umesto `.otf` za težine 300, 400, 500 i 600, pod istim imenom porodice **Aeonik**.
+    - **Dopuna 28.11.2026, licenca (tvoj korak: proveriti).** Javni CoType web ugovor (Web Licence, „cotype-eula-webfonts-sep-26.pdf“ sa cotypefoundry.com/licensing) kaže: „You MAY only put online and/or link to the WOFF file formats provided by CoType Foundry. You MAY NOT put online and/or link to any other file format, including, but not limited to, TrueType or OpenType.“ i „You may not … convert into another font format, … add or subtract any glyphs …“.
+    - Sajt sada učitava Aeonik kao `.otf` (`aeonik-regular.otf`, `aeonik-medium.otf`, `aeonik-semibold.otf`, …). Ako je vaša licenca ovaj standardni web ugovor, online smeju samo WOFF fajlovi koje daje CoType. Proveriti kod onoga ko je kupio font koju licencu imate (desktop, web, stariji ili poseban ugovor).
+    - Posledica za brzinu: izbacivanje nekorišćenih znakova (subset) nije dozvoljeno ovim ugovorom, pa to ne radim. Izmereno lokalno samo radi procene, ništa nije postavljeno: subset bi bio ~25–41 KB po težini umesto ~60 KB.
 
 ## SEO korak 4, tehnički SEO (dodato 13.11.)
 13. **Slike za deljenje (og:image): pravi dizajner** (tvoja odluka 13.11, potvrđena 14.11).
