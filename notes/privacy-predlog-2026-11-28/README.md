@@ -1,4 +1,6 @@
-# Privacy Policy: predlog rečenice o tabeli leadova (28.11.2026), čeka odobrenje
+# Privacy Policy: predlog rečenice o tabeli leadova (28.11.2026), odloženo do novog copy-ja
+
+Tvoja odluka 28.11.: „nemoj to menjati sada, za koji dan će se pisati copy pa će se i to preći“. Predlog ostaje ovde kao materijal za copy.
 
 Ništa nije upisano na sajt. Činjenice iz koda forme (`webflow-assets/site-code/lets-talk-footer.html`, `webflow-assets/lead-capture/leads-apps-script.gs`): ono što posetilac upiše u formu na Let's talk čuva se u Google tabeli korak po korak dok popunjava formu, i kad napusti stranicu, i ako ne zakaže termin. Kolone: ime, email, telefon, firma, sajt, budžet, kako su čuli za nas, napomene, izabrani termin, emailovi gostiju, vremenska zona, stranica sa koje je došao, UTM.
 
