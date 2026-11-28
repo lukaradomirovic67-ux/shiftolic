@@ -1,0 +1,9 @@
+{"note": "28.11.2026, before the compact phone menu (proposal A, approved 'uradi a'). Only main and medium breakpoints had values; small and tiny had none for these classes (query_styles).",
+ "navbar_services-card": {"medium": {"padding-top":"1.25rem","padding-right":"1.25rem","padding-bottom":"1.25rem","padding-left":"1.25rem","flex-grow":"0","flex-shrink":"0","flex-basis":"auto"}, "main_radius": "1rem"},
+ "navbar_services-card-title": {"medium": {"max-width":"none","font-size":"1.5rem"}, "main": {"font-size":"2rem","line-height":"1"}},
+ "navbar_services-card-subtitle": {"medium": {"opacity":"0.6","font-size":"1rem","white-space":"normal"}, "main": {"font-size":"1.125rem","line-height":"1.5"}},
+ "navbar_services-card-text": {"medium": {"padding-right":"3rem","grid-row-gap":"0.5rem"}},
+ "navbar_services-card-arrow": {"medium": {"top":"1.25rem","right":"1.25rem","width":"2rem","height":"2rem","opacity":"1"}},
+ "navbar-menu-services_grid": {"medium": {"height":"auto","flex-direction":"column","grid-column-gap":"0.75rem","grid-row-gap":"0.75rem"}},
+ "navbar-dropdown-menu_content": {"medium": {"padding-top":"1.5rem","padding-right":"0rem","padding-bottom":"1.5rem","padding-left":"0rem","border-bottom-width":"0px","background-color":"transparent"}},
+ "navbar collapse": "medium (hamburger at 991 px and below); change applied only at small (767 px and below)"}

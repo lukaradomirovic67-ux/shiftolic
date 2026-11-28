@@ -3,6 +3,23 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: meni na telefonu, manje kartice usluga (predlog A, objavljeno na staging)
+Tvoje „uradi a“ (skica: `notes/skica-meni-2026-11-28/`). Samo Webflow stilovi na širini telefona (767 px i manje, breakpoint small); tablet i desktop nisu menjani. Rezerva: `backup/phone-menu-2026-11-28/` (stilovi pre izmene i snimci menija pre). Biografija autora ostaje kako jeste (tvoja odluka, `notes/nereseno.md`).
+
+| Klasa | Pre (telefon, nasleđeno sa tableta) | Posle (small) |
+|---|---|---|
+| `navbar-dropdown-menu_content` | padding gore/dole 1.5rem | 0.75rem |
+| `navbar-menu-services_grid` | razmak 0.75rem | 0.5rem |
+| `navbar_services-card` | padding 1.25rem, radius 1rem | padding 0.875rem / 1rem, radius 0.75rem |
+| `navbar_services-card-text` | padding desno 3rem, razmak 0.5rem | 2rem, 0.125rem |
+| `navbar_services-card-title` | 1.5rem, line-height 1 | 1.125rem, 1.2 |
+| `navbar_services-card-subtitle` | 1rem, line-height 1.5 | 0.8125rem, 1.35 |
+| `navbar_services-card-arrow` | 2rem, gore/desno 1.25rem | 1.5rem, 0.875rem |
+
+- Ispod ekrana kad se otvori Services: 360 × 740 431 → 203 px; 375 × 667 480 → 258 px; 390 × 844 303 → 64 px; 430 × 932 191 → 0 (sve stane). Isto kao u skici.
+- Provereno posle objave: kartice 71–89 px (bile 98–146), tap na karticu vodi na stranicu usluge, JS grešaka nema; tablet 768 isti kao pre (najveća razlika piksela 3 od 255), desktop padajući meni ima iste vrednosti kao pre (padding 25 px, naslov 32 px, strelica 40 px). Snimak pre i posle: `notes/telefon-meni-posle-2026-11-28/meni-pre-posle.png`.
+- Tekstovi, boje, redosled i linkovi nisu menjani; navbar linkovi i dalje bez hover animacije.
+
 ## 28.11.2026: Google dokument za lansiranje sređen po tvojim odlukama; obrisano 10 neiskorišćenih stilova stare forme (objavljeno na staging)
 Tvoje „ajde redom, predstavljaj mi opet problem po problem“: prošli smo sve stavke dokumenta [Nues dan lansiranja, šta je ostalo](https://docs.google.com/document/d/1zFuzRW1ug7bbo05MxnXYgzAZte1kaLr-IO4ikwWYFAY/edit) (45 i 2 nove). Rezerva dokumenta pre izmene: `backup/launch-doc-2026-11-28/google-doc-before.json`.
 
