@@ -39,7 +39,7 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
    self-referencing canonical. Sada nijedna stranica nema canonical.
 3. **Site settings → SEO → Sitemap**: tvoja odluka 20.11. (opcija a): ručni sitemap bez 5 case stranica bez studije (Biotech, Harper, Hypersonix, Intaker, LaSalle).
    - **Auto-generate sitemap**: isključiti.
-   - U polje za sopstveni sitemap nalepiti ceo sadržaj fajla `webflow-assets/seo/sitemap-manual.xml` (42 adrese: 15 stranica, 5 case studija, 22 blog posta), pa Save i Publish.
+   - U polje za sopstveni sitemap nalepiti ceo sadržaj fajla `webflow-assets/seo/sitemap-manual.xml` (43 adrese: 15 stranica, 5 case studija, 23 blog posta; stanje 28.11.2026), pa Save i Publish.
    - Fajl koristi `https://www.nues.agency`, kao i sitemap starog sajta. Ako glavni domen bude bez www, javi mi da zamenim.
    - **Održavanje:** svaki novi blog post ili case studija mora ručno da se doda u sitemap (javi mi i ja dopišem red).
    - **Prvo probati bolje rešenje:** na plaćenom planu Webflow možda dozvoljava isključivanje pojedinačnih CMS stavki iz sitemap-a (20.11. na sadašnjem planu: „Site plan doesn't support sitemap indexing controls“). Ako proradi, ostaje Auto-generate uključen, a ja isključim samo tih 5 stavki. Javi mi kad pređete na plaćeni plan, pa probam.
@@ -53,7 +53,7 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
    | /services/nues-build | /services/webflow-development |
    | /services/nues-plus | /services/growth |
    | /services/nues-seo | /services/seo-aeo |
-   | /integrations | /webflow-integrations ako je ta stranica objavljena pri lansiranju, inače /resources |
+   | /integrations | /resources (tvoja odluka 28.11.2026: sajt se lansira bez integracija; kad se vodiči napišu i stranice objave, menja se na /webflow-integrations) |
 
    **Dodato 27.11.2026, 5 projekata bez studije** (tvoje „uradi 1 i 2“). Sada ih na sajt klijenta šalje skripta u head kodu Our Works Template-a (stranica je noindex, a od 27.11. ima naslov „Harper | Nues“ i opis „Harper, a client website by Nues.“). Pravi 301 je bolji, jer ga prepoznaju i Google i alati za proveru sajta:
    | Stara adresa | Nova adresa |

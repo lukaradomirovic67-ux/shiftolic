@@ -58,6 +58,8 @@ Na blog postu tekst počinje posle oko 2 ekrana: naslov sa slikom, Share, „In 
 - **iClosed** je uklonjen sa Let's talk (0 pominjanja).
 
 ## 4. Šta je ostalo
+
+**Dopuna 28.11. uveče:** spisak je prošao tvoj pregled stavku po stavku i Google dokument za lansiranje je sređen po tim odlukama (CHANGELOG, unos od 28.11.). Važeći spisak je sada taj dokument.
 Ažurirano iz dokumenta „Nues: dan lansiranja, šta je ostalo“ (22.11.), `MANUAL_TASKS.md`, `QUESTIONS.md` i `notes/nereseno.md`, sa proverom na stagingu.
 
 **A. Tvoje odluke i odobrenja (pre lansiranja)**
@@ -115,7 +117,7 @@ Detalji su u `MANUAL_TASKS.md` i u dokumentu za lansiranje.
 **F. Odloženo ili po želji (ne blokira lansiranje)**
 - Slack ili mejl obaveštenja za leadove.
 - Praćenje pravog izvora posete.
-- Brisanje 10 neiskorišćenih stilova stare forme.
+- ~~Brisanje 10 neiskorišćenih stilova stare forme.~~ Urađeno 28.11. (CHANGELOG).
 - GA4 da ne radi na staging adresi.
 - llms.txt (posle konačnog copy-ja).
 

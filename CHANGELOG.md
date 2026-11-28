@@ -3,6 +3,31 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 28.11.2026: Google dokument za lansiranje sređen po tvojim odlukama; obrisano 10 neiskorišćenih stilova stare forme (objavljeno na staging)
+Tvoje „ajde redom, predstavljaj mi opet problem po problem“: prošli smo sve stavke dokumenta [Nues dan lansiranja, šta je ostalo](https://docs.google.com/document/d/1zFuzRW1ug7bbo05MxnXYgzAZte1kaLr-IO4ikwWYFAY/edit) (45 i 2 nove). Rezerva dokumenta pre izmene: `backup/launch-doc-2026-11-28/google-doc-before.json`.
+
+**Stilovi (tvoje „Obriši ih“):** `lt-form_steps`, `lt-form_step`, `lt-form_step-dot`, `lt-form_step-text`, `lt-form_form.is-short`, `lt-form.is-expanded`, `lt-form_cal-empty`, `lt-cal_pick`, `lt-cal_guests-head`, `lt-cal_count`.
+- Pre brisanja provereno: nijedan se ne koristi na 49 objavljenih stranica (klase i skripte na stranici) ni u kodu stranica. Svojstva sačuvana u `backup/unused-form-styles-2026-11-28/styles-before.json`, objavljena Let's talk u `published-before-lets-talk.html`.
+- Posle objave: kartica forme na Let's talk ista piksel po piksel (telefon 390 i desktop 1440), JS grešaka nema, a obrisanih klasa više nema u CSS-u sajta. Osnovne klase `lt-form` i `lt-form_form` i ostale kombinacije su ostale.
+
+**Dokument, šta je izbačeno:**
+- odeljak „Odluke i odobrenja“: glavni domen je odlučen (www.nues.agency, upisano u korak 2 na dan lansiranja), a partner post je objavljen;
+- otkazivanje starog probnog termina (prošao);
+- nedeljne provere u Search Console-u, GA4, tabeli leadova i Cal.com-u;
+- iz odloženog: brisanje stilova (urađeno), bolji logo fajlovi, „Stat 1“ brojke (ostaju prazne dok ih neko ne popuni), datum „Last updated“ (ide sa copy-jem), ponovno ubacivanje snimaka kroz Webflow, Aeonik WOFF2 i licenca, probe „Per page CSS“ i „Asynchronously load JS“.
+
+**Dokument, šta je dopunjeno:**
+- datum 28.11.; odeljci prenumerisani (1–6) i unakrsne reference ispravljene;
+- sitemap 43 adrese; 301 tabela 11 redova (dodati Biotech, Harper, Hypersonix, Intaker, LaSalle sa adresama sajtova klijenata, uz napomenu da se na plaćenom planu proveri da li Webflow prihvata 301 za adresu koja postoji); `/integrations` → `/resources`;
+- „Ostalih 36 adresa“ (Flow Conf i partner post imaju iste adrese);
+- moja provera posle lansiranja: 43 adrese i 11 preusmeravanja;
+- LinkedIn: Flow Conf post samo pogledati, slika ostaje AVIF;
+- integracije: sajt se lansira bez njih, objavljuju se iz drafta kad vodiči budu napisani;
+- FAQ: tim piše odgovore uz novi copy, a podebljano „Kad FAQ budu napisani, obavezno nam javite“ (pa dodajem FAQPage schema);
+- pasus o odlukama da se ne radi, sa svim današnjim odlukama, a GA4 jednom (22.11.) i Geist i Instrument Serif sa našeg servera (25.11.) prebačeni u „već urađeno“.
+- Nisu dodate stavke „PageSpeed na pravom domenu“ i „poruke Book a call forme“ (tvoje „Ne treba“).
+- Provereno: tekst (Drive), stilovi (kod u tabeli ostaje Consolas, podebljan samo FAQ deo) i PDF snimak svih 5 strana.
+
 ## 28.11.2026: veća površina za klik na 6 sitnih linkova, izgled isti (objavljeno na staging)
 Tvoje „da uradimo ovo jedno po jedno“ (stavka 2). Rezerva: `backup/tap-areas-2026-11-28/styles-before.json` (nijedna od ovih klasa ranije nije imala padding ni margin).
 
