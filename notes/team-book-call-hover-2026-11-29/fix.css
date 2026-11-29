@@ -1,0 +1,4 @@
+.team_hire-btn .btn-shift_icon{position:relative;top:auto;right:auto;flex:none;margin:0 0 0 -.72em;translate:calc(.72em - 10px) 0}
+@media (hover:hover){.team_hire-btn[data-shift]:hover .btn-shift_icon{translate:calc(.72em - 2px) 0}}
+.team_hire-btn[data-shift]:focus-visible .btn-shift_icon{translate:calc(.72em - 2px) 0}
+.team_hire .team_hire-btn{transition:background-color .3s,color .3s,transform .25s ease}

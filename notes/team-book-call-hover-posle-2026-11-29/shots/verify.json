@@ -1,0 +1,176 @@
+{
+ "head": {
+  "/": true,
+  "/about": true,
+  "/careers": true,
+  "/lets-talk": true,
+  "/pricing": true,
+  "/blog": true
+ },
+ "hover": {
+  "/about 1440": {
+   "rest": {
+    "btnW": 248,
+    "leftSpace": 76,
+    "rightSpace": 76,
+    "iconOpacity": "0",
+    "bg": "rgb(255, 255, 255)",
+    "transition": "background-color 0.3s, color 0.3s, transform 0.25s"
+   },
+   "bgAt120ms": "rgb(240, 242, 244)",
+   "end": {
+    "gap": 10,
+    "leftSpace": 64,
+    "rightSpace": 64,
+    "iconH": 14,
+    "iconMidVsBtnMid": 0,
+    "bg": "rgb(233, 236, 239)",
+    "iconOpacity": "1"
+   },
+   "errs": []
+  },
+  "/about 1100": {
+   "rest": {
+    "btnW": 182,
+    "leftSpace": 48,
+    "rightSpace": 48,
+    "iconOpacity": "0",
+    "bg": "rgb(255, 255, 255)",
+    "transition": "background-color 0.3s, color 0.3s, transform 0.25s"
+   },
+   "bgAt120ms": "rgb(240, 242, 244)",
+   "end": {
+    "gap": 10,
+    "leftSpace": 36,
+    "rightSpace": 37,
+    "iconH": 13,
+    "iconMidVsBtnMid": 0,
+    "bg": "rgb(233, 236, 239)",
+    "iconOpacity": "1"
+   },
+   "errs": []
+  },
+  "/about 800": {
+   "rest": {
+    "btnW": 298,
+    "leftSpace": 102,
+    "rightSpace": 102,
+    "iconOpacity": "0",
+    "bg": "rgb(255, 255, 255)",
+    "transition": "background-color 0.3s, color 0.3s, transform 0.25s"
+   },
+   "bgAt120ms": "rgb(240, 242, 244)",
+   "end": {
+    "gap": 10,
+    "leftSpace": 90,
+    "rightSpace": 89,
+    "iconH": 14,
+    "iconMidVsBtnMid": 0,
+    "bg": "rgb(233, 236, 239)",
+    "iconOpacity": "1"
+   },
+   "errs": []
+  },
+  "/careers 1440": {
+   "rest": {
+    "btnW": 248,
+    "leftSpace": 76,
+    "rightSpace": 76,
+    "iconOpacity": "0",
+    "bg": "rgb(255, 255, 255)",
+    "transition": "background-color 0.3s, color 0.3s, transform 0.25s"
+   },
+   "bgAt120ms": "rgb(240, 242, 244)",
+   "end": {
+    "gap": 10,
+    "leftSpace": 64,
+    "rightSpace": 64,
+    "iconH": 14,
+    "iconMidVsBtnMid": 0,
+    "bg": "rgb(233, 236, 239)",
+    "iconOpacity": "1"
+   },
+   "errs": []
+  },
+  "/careers 1100": {
+   "rest": {
+    "btnW": 182,
+    "leftSpace": 48,
+    "rightSpace": 48,
+    "iconOpacity": "0",
+    "bg": "rgb(255, 255, 255)",
+    "transition": "background-color 0.3s, color 0.3s, transform 0.25s"
+   },
+   "bgAt120ms": "rgb(240, 242, 244)",
+   "end": {
+    "gap": 10,
+    "leftSpace": 36,
+    "rightSpace": 37,
+    "iconH": 13,
+    "iconMidVsBtnMid": 0,
+    "bg": "rgb(233, 236, 239)",
+    "iconOpacity": "1"
+   },
+   "errs": []
+  },
+  "/careers 800": {
+   "rest": {
+    "btnW": 298,
+    "leftSpace": 102,
+    "rightSpace": 102,
+    "iconOpacity": "0",
+    "bg": "rgb(255, 255, 255)",
+    "transition": "background-color 0.3s, color 0.3s, transform 0.25s"
+   },
+   "bgAt120ms": "rgb(240, 242, 244)",
+   "end": {
+    "gap": 10,
+    "leftSpace": 90,
+    "rightSpace": 89,
+    "iconH": 14,
+    "iconMidVsBtnMid": 0,
+    "bg": "rgb(233, 236, 239)",
+    "iconOpacity": "1"
+   },
+   "errs": []
+  }
+ },
+ "other": [
+  {
+   "cls": "navbar2_button",
+   "pos": "absolute",
+   "right": "11px",
+   "margin": "-5.04px 0px 0px"
+  },
+  {
+   "cls": "navbar2_button",
+   "pos": "absolute",
+   "right": "11px",
+   "margin": "-5.04px 0px 0px"
+  },
+  {
+   "cls": "cta-v2_button",
+   "pos": "absolute",
+   "right": "30px",
+   "margin": "-6.48px 0px 0px"
+  },
+  {
+   "cls": "cta-v2_button",
+   "pos": "absolute",
+   "right": "30px",
+   "margin": "-6.48px 0px 0px"
+  }
+ ],
+ "reduced": {
+  "btn": "transform 0.25s",
+  "icon": "none"
+ },
+ "phone": {
+  "btnW": 138,
+  "btnH": 48,
+  "leftSpace": 28,
+  "rightSpace": 28,
+  "iconOpacity": "0",
+  "errs": []
+ }
+}

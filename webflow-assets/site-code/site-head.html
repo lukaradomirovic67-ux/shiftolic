@@ -324,6 +324,13 @@ html.vmodal-lock,html.vmodal-lock body{overflow:hidden}
 @media (hover:hover){[data-shift]:hover .btn-shift_text{translate:-12px 0;transition:translate .5s var(--btn-out)}[data-shift]:hover .btn-shift_icon{opacity:1;translate:0 0;transition:translate .45s var(--btn-out) .16s,opacity .25s var(--btn-soft) .18s}}
 [data-shift]:focus-visible .btn-shift_text{translate:-12px 0;transition:translate .5s var(--btn-out)}
 [data-shift]:focus-visible .btn-shift_icon{opacity:1;translate:0 0;transition:translate .45s var(--btn-out) .16s,opacity .25s var(--btn-soft) .18s}
+/* Team "Book a Call" (About, Careers) is full width with the label centred: the arrow comes in right after the label,
+   10px from it like on every other button, instead of at the far edge. The arrow is in the flow with a negative margin, so the
+   label stays centred at rest. The background fades like on the other buttons (the Team embed's transition only had transform). */
+.team_hire-btn .btn-shift_icon{position:relative;top:auto;right:auto;flex:none;margin:0 0 0 -.72em;translate:calc(.72em - 10px) 0}
+@media (hover:hover){.team_hire-btn[data-shift]:hover .btn-shift_icon{translate:calc(.72em - 2px) 0}}
+.team_hire-btn[data-shift]:focus-visible .btn-shift_icon{translate:calc(.72em - 2px) 0}
+@media (prefers-reduced-motion:no-preference){.team_hire .team_hire-btn{transition:background-color .3s,color .3s,transform .25s ease}}
 /* Hero pills that are links (Our Work, service pages): the border lights up */
 a.hero_pill,a.svc-hero_pill{transition:border-color .3s ease}
 @media (hover:hover){a.hero_pill:hover,a.svc-hero_pill:hover{border-color:rgba(255,255,255,.35)}}

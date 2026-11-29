@@ -3,6 +3,14 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: „Book a Call“ u Team sekciji (About, Careers), hover popravljen (objavljeno na staging)
+Tvoje „popravi hover ovog button-a u team sekciji“ i „Primeni“ posle pregleda `notes/team-book-call-hover-2026-11-29/book-a-call-hover-pregled.jpg`. Rezerva: `backup/team-book-call-hover-2026-11-29/` (site head pre, čitljiv i minifikovan, i objavljena About stranica pre).
+
+- Pre: dugme je široko koliko kartice, tekst na sredini; na hover se strelica pojavljivala uz desnu ivicu, 62 px od teksta (1440) ili 4 px od ivice (1100), a pozadina je menjala boju naglo (Team embed `transition: transform .25s` je poništavao prelaz boje iz Webflow klase).
+- Posle: strelica dolazi odmah posle teksta, 10 px od njega kao kod svih ostalih dugmadi; tekst i strelica zajedno ostaju na sredini; pozadina prelazi glatko (0,3 s). Podizanje 2 px na hover ostaje. U mirovanju dugme izgleda isto kao pre.
+- Kod: Site settings → Custom code → Head (`site-head.min.html`, čitljivo `site-head.html`), u bloku za dugmad „Shift“ 4 pravila samo za `.team_hire-btn` (strelica u toku teksta sa negativnom marginom, pa tekst ostaje na sredini; prelaz boje samo kad „smanji animacije“ nije uključeno). Ostala dugmad nisu dirana; Team embed nije menjan. Minify alat nije dostupan bez esbuild-a, pa su ista pravila ručno dodata i u `site-head.min.html`.
+- Provereno na objavljenom stagingu: head znak po znak isti kao `site-head.min.html` (6 stranica); About i Careers na 1440, 1100 i 800: razmak 10 px, tekst i strelica na sredini (64/64, 36/37, 90/89 px), strelica vertikalno na sredini, boja na 0,12 s između bele i #E9ECEF; ostala Shift dugmad (meni, CTA) i dalje imaju strelicu uz ivicu; uz „smanji animacije“ strelica bez pokreta; telefon bez promene; JS grešaka nema. Snimak: `notes/team-book-call-hover-posle-2026-11-29/book-a-call-pre-posle.jpg`.
+
 ## 29.11.2026: Home „Four ways“ na telefonu, bela strelica u dugmetu „Explore the Service“ (objavljeno na staging)
 Tvoje „ovo mi se ne sviđa na telefonu“ (tamna strelica na obojenoj kartici) i izbor **A** iz skice `notes/skica-strelica-2026-11-29/strelica-opcije.jpg`. Samo telefon (767 px i manje); tablet i desktop nisu menjani. Rezerva: `backup/home-ways-arrow-2026-11-29/` (skripta 1.1.0).
 
