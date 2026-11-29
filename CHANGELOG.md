@@ -3,6 +3,29 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: Our Work slider, novi Shiftolic video (objavljeno na staging)
+Tvoj novi video (Drive, ubačen kroz draft stranicu „Slider videos“). Rezerva: `backup/shiftolic-slider-video-2026-11-29/cms-before.json`.
+
+- **Web verzija:** `webflow-assets/video/slider-2026-11-29/` (README).
+  - Original je 28,6 MB, 4K HEVC, 21,3 s; web verzija ima 2,17 MB, u istom formatu kao ostala 3 videa (H.264, 2140×1280, 60 fps, bez zvuka).
+  - 18 zamrznutih sličica usred kretanja zamenjeno je izračunatim sličicama, kao 19.11.
+- **Upload:** preko Webflow Assets API-ja, `6b0c922b1e9f42d5202088b6_shiftolic-slider-2026-11-29.mp4`. Fajl na CDN-u je bajt po bajt isti kao u repou.
+- **CMS:** Our Works → Shiftolic (`6aba6bc07d6279b4b561798b`), polje „Slider video“ (`slider-video-2`): `…/6b00840ca865e7a6541ee7b4_shiftolic-slider-smooth.mp4` → `…/6b0c922b1e9f42d5202088b6_shiftolic-slider-2026-11-29.mp4`.
+- **Obrisana 2 videa koja se više ne koriste** (tvoje „slobodno obriši one video snimke koje ne koristimo“):
+  - `shiftolic-slider-smooth.mp4` (stari; kopija ostaje u `webflow-assets/video/slider-smooth-2026-11-19/`);
+  - `Shiftolic-copy(2).mp4` (4K original; ostaje na Drive-u).
+  - Pre brisanja provereno da objavljeni sajt (44 adrese) koristi tačno 4 videa: TrakPro, Sustain, Ballerine i novi Shiftolic. U Assets-ima su ostala samo ta 4.
+- **Provereno na stagingu** (`notes/shiftolic-slider-video-2026-11-29/`):
+  - desktop: slider pušta novi video (2140×1280, 21,3 s), a posle kraja prelazi na Ballerine;
+  - telefon: video se pušta kad se slider skroluje na ekran, kao i ostali;
+  - JS grešaka nema.
+- **Napomene:**
+  - Shiftolic slajd sada traje 21,3 s (ostali 13–15 s), jer slider ide dalje kad se video završi.
+  - Poster (slika pre pokretanja) je i dalje Shiftolic slika za deljenje, kao kod ostalih projekata.
+- **Draft stranica „Slider videos“** ima 8 Background Video elemenata.
+  - Webflow API ne pokazuje koji element drži koji video, a snimak elementa iz Designer-a nije uspeo dva puta. Zato elementi nisu dirani.
+  - Fajlovi koje sajt koristi ne zavise od tih elemenata, jer su linkovi u CMS-u.
+
 ## 29.11.2026: Pricing na telefonu, razmaci u tri donje sekcije vraćeni (objavljeno na staging)
 Nađeno u auditu 29.11. (`notes/qa-2026-11-29/README.md`). Današnja izmena Pricing hero-a (`pr-container` razmak 64 → 40 px na telefonu) promenila je i tri donje sekcije, jer koriste istu klasu, a to nije bilo u skici. Rezerva: `backup/pricing-gap-2026-11-29/styles-before.json`.
 

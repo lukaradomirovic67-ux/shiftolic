@@ -1,0 +1,36 @@
+{
+ "390": {
+  "idx": 2,
+  "st": {
+   "src": "https://cdn.prod.website-files.com/6aba6bc07d6279b4b561771f/6b0c922b1e9f42d5202088b6_shiftolic-slider-2026-11-29.mp4",
+   "w": 2140,
+   "h": 1280,
+   "dur": 21.3,
+   "t": 0,
+   "paused": true,
+   "active": true
+  },
+  "after": {
+   "activeIndex": 2,
+   "shiftolicIndex": 2
+  },
+  "errs": []
+ },
+ "1440": {
+  "idx": 2,
+  "st": {
+   "src": "https://cdn.prod.website-files.com/6aba6bc07d6279b4b561771f/6b0c922b1e9f42d5202088b6_shiftolic-slider-2026-11-29.mp4",
+   "w": 2140,
+   "h": 1280,
+   "dur": 21.3,
+   "t": 5.935888,
+   "paused": false,
+   "active": true
+  },
+  "after": {
+   "activeIndex": 3,
+   "shiftolicIndex": 2
+  },
+  "errs": []
+ }
+}
