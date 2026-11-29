@@ -22,9 +22,10 @@ Tvoj novi video (Drive, ubačen kroz draft stranicu „Slider videos“). Rezerv
 - **Napomene:**
   - Shiftolic slajd sada traje 21,3 s (ostali 13–15 s), jer slider ide dalje kad se video završi.
   - Poster (slika pre pokretanja) je i dalje Shiftolic slika za deljenje, kao kod ostalih projekata.
-- **Draft stranica „Slider videos“** ima 8 Background Video elemenata.
-  - Webflow API ne pokazuje koji element drži koji video, a snimak elementa iz Designer-a nije uspeo dva puta. Zato elementi nisu dirani.
-  - Fajlovi koje sajt koristi ne zavise od tih elemenata, jer su linkovi u CMS-u.
+- **Draft stranica „Slider videos“:** obrisano svih 8 Background Video elemenata (tvoje „obriši svih 8 pa mi daj ta 4 koja koristimo da ubacim ponovo“).
+  - 5 je bilo prazno; Webflow API ne pokazuje koji element drži koji video.
+  - Sva 4 videa koje sajt koristi ostala su u Assets-ima i CDN ih i dalje šalje (provereno posle brisanja). Linkovi su u CMS-u, pa ne zavise od elemenata.
+  - Ta 4 fajla su ti poslata da ih ponovo ubaciš na draft stranicu. Ako Webflow napravi nove asset-e, prebacujem CMS linkove na njih i brišem stare duplikate.
 
 ## 29.11.2026: Pricing na telefonu, razmaci u tri donje sekcije vraćeni (objavljeno na staging)
 Nađeno u auditu 29.11. (`notes/qa-2026-11-29/README.md`). Današnja izmena Pricing hero-a (`pr-container` razmak 64 → 40 px na telefonu) promenila je i tri donje sekcije, jer koriste istu klasu, a to nije bilo u skici. Rezerva: `backup/pricing-gap-2026-11-29/styles-before.json`.
