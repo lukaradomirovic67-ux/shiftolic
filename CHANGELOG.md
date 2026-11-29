@@ -3,6 +3,14 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: Home „Four ways“ na telefonu, tekst se kreće zajedno sa karticama (objavljeno na staging)
+Tvoje „neka se i tekst kreće sa karticama, a ne samo da se prikazuje i sakriva uz fade“. Samo telefon; desktop i tablet zadržavaju dosadašnju animaciju.
+
+- Pre: pri promeni usluge kartice su se premeštale, a tekst je nestajao i pojavljivao se na mestu (fade, red po red).
+- Posle: stari tekst ide unazad zajedno sa svojom karticom (isti pomeraj i nagib kao kartica) i nestaje pre nego što ga nova kartica prekrije; novi tekst uleće sa desne strane zajedno sa novom karticom i spušta se na nju (isto trajanje 1,1 s i isto ubrzanje kao let kartice).
+- Kod: registrovana skripta `NuesHomeWaysPhone` 1.0.0 → 1.1.0 (samo Home, header), kopija `webflow-assets/site-code/nues-home-ways-phone.js` (hostovani fajl isti kao u repou, provereno). Skripta prati koji je tekst aktivan i pomera ga Web Animations API-jem; postojeći kod stranice nije menjan. Uz „smanji animacije“ u sistemu ništa se ne pomera.
+- Provereno na objavljenom stagingu: kadrovi 0–1.300 ms; posle brzih uzastopnih dodira i posle automatske smene vidi se tačno jedan tekst, na mestu; desktop bez promene; JS grešaka nema. Kadrovi: `notes/telefon-sekcije-2-posle-2026-11-29/four-ways-animacija-pre-posle.jpg`, video: `four-ways-animacija-telefon.mp4`.
+
 ## 29.11.2026: Home „Four ways“ na telefonu, kartica i tekst kao jedna celina (objavljeno na staging)
 Tvoje „uradi da vidim kako će da izgleda“ (skica `notes/skica-4-sekcije-2026-11-29/4-four-ways-v2.jpg`). Samo telefon (767 px i manje); tablet i desktop nisu menjani. Rezerva: `backup/home-ways-phone-2026-11-29/` (stilovi pre, Home head kod i objavljena stranica pre, izračunate vrednosti pre i posle).
 
