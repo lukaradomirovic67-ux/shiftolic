@@ -3,6 +3,14 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: Home „Four ways“ na telefonu, bela strelica u dugmetu „Explore the Service“ (objavljeno na staging)
+Tvoje „ovo mi se ne sviđa na telefonu“ (tamna strelica na obojenoj kartici) i izbor **A** iz skice `notes/skica-strelica-2026-11-29/strelica-opcije.jpg`. Samo telefon (767 px i manje); tablet i desktop nisu menjani. Rezerva: `backup/home-ways-arrow-2026-11-29/` (skripta 1.1.0).
+
+- Pre: strelica tamna (#0D1928) u svetlom krugu (bela 50 %).
+- Posle: strelica bela, krug isti (bela 50 %). Na sve četiri usluge.
+- Kod: registrovana skripta `NuesHomeWaysPhone` 1.1.0 → 1.2.0 (samo Home, header), u postojeće pravilo za krug dodato `color:#fff`; kopija `webflow-assets/site-code/nues-home-ways-phone.js` (hostovani fajl isti kao u repou, provereno). Zajednička klasa `arrow-link_icon` nije menjana.
+- Provereno na objavljenom stagingu: 390 i 360 bela strelica na sve 4 usluge, tačno jedan vidljiv tekst; 768 i 1440 kao pre (tamna strelica, na desktopu hover i dalje pun tamni krug sa belom strelicom); JS grešaka nema. Snimak: `notes/strelica-posle-2026-11-29/strelica-pre-posle.jpg`.
+
 ## 29.11.2026: Home „Four ways“ na telefonu, tekst se kreće zajedno sa karticama (objavljeno na staging)
 Tvoje „neka se i tekst kreće sa karticama, a ne samo da se prikazuje i sakriva uz fade“. Samo telefon; desktop i tablet zadržavaju dosadašnju animaciju.
 

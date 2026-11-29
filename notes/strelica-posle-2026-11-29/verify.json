@@ -1,0 +1,142 @@
+{
+ "360": {
+  "script": "nueshomewaysphone-1.2.0.js",
+  "tabs": [
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  ],
+  "errs": []
+ },
+ "390": {
+  "script": "nueshomewaysphone-1.2.0.js",
+  "tabs": [
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(255, 255, 255)",
+    "pathFill": "rgb(255, 255, 255)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  ],
+  "errs": []
+ },
+ "768": {
+  "script": "nueshomewaysphone-1.2.0.js",
+  "tabs": [
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  ],
+  "errs": []
+ },
+ "1440": {
+  "script": "nueshomewaysphone-1.2.0.js",
+  "tabs": [
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "visible": 1,
+    "color": "rgb(13, 25, 40)",
+    "pathFill": "rgb(13, 25, 40)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "bg": "rgba(0, 0, 0, 0)"
+   }
+  ],
+  "hover": {
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(19, 26, 38)"
+  },
+  "errs": []
+ }
+}
