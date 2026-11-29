@@ -1,0 +1,8 @@
+tab 1 {"active":true,"title":"Webflow Development","gliderOnTab":true}
+tab 2 {"active":true,"title":"SEO & AEO","gliderOnTab":true}
+tab 3 {"active":true,"title":"Growth","gliderOnTab":true}
+tab 0 {"active":true,"title":"Design & Development","gliderOnTab":true}
+pills 4
+timeline {"title":"Nues became a real agency.","textBottom":720,"teamBottom":780,"vh":844,"textVisible":true,"teamVisible":true}
+pricing tabs 4 {"heroClass":"pr-hero is-build","h":1571}
+errors []
