@@ -9,8 +9,8 @@ Tvoj novi video (Drive, ubačen kroz draft stranicu „Slider videos“). Rezerv
 - **Web verzija:** `webflow-assets/video/slider-2026-11-29/` (README).
   - Original je 28,6 MB, 4K HEVC, 21,3 s; web verzija ima 2,17 MB, u istom formatu kao ostala 3 videa (H.264, 2140×1280, 60 fps, bez zvuka).
   - 18 zamrznutih sličica usred kretanja zamenjeno je izračunatim sličicama, kao 19.11.
-- **Upload:** preko Webflow Assets API-ja, `6b0c922b1e9f42d5202088b6_shiftolic-slider-2026-11-29.mp4`. Fajl na CDN-u je bajt po bajt isti kao u repou.
-- **CMS:** Our Works → Shiftolic (`6aba6bc07d6279b4b561798b`), polje „Slider video“ (`slider-video-2`): `…/6b00840ca865e7a6541ee7b4_shiftolic-slider-smooth.mp4` → `…/6b0c922b1e9f42d5202088b6_shiftolic-slider-2026-11-29.mp4`.
+- **Upload:** prvo preko Webflow Assets API-ja (`6b0c922b…`), a zatim, posle tvog ponovnog ubacivanja, sajt koristi `6b0c94d3405d5ae595ab809b_shiftolic-slider-2026-11-29.mp4` (vidi niže). Oba su bajt po bajt ista kao fajl u repou.
+- **CMS:** Our Works → Shiftolic (`6aba6bc07d6279b4b561798b`), polje „Slider video“ (`slider-video-2`): `…/6b00840ca865e7a6541ee7b4_shiftolic-slider-smooth.mp4` → `…/6b0c94d3405d5ae595ab809b_shiftolic-slider-2026-11-29.mp4`.
 - **Obrisana 2 videa koja se više ne koriste** (tvoje „slobodno obriši one video snimke koje ne koristimo“):
   - `shiftolic-slider-smooth.mp4` (stari; kopija ostaje u `webflow-assets/video/slider-smooth-2026-11-19/`);
   - `Shiftolic-copy(2).mp4` (4K original; ostaje na Drive-u).
@@ -25,7 +25,10 @@ Tvoj novi video (Drive, ubačen kroz draft stranicu „Slider videos“). Rezerv
 - **Draft stranica „Slider videos“:** obrisano svih 8 Background Video elemenata (tvoje „obriši svih 8 pa mi daj ta 4 koja koristimo da ubacim ponovo“).
   - 5 je bilo prazno; Webflow API ne pokazuje koji element drži koji video.
   - Sva 4 videa koje sajt koristi ostala su u Assets-ima i CDN ih i dalje šalje (provereno posle brisanja). Linkovi su u CMS-u, pa ne zavise od elemenata.
-  - Ta 4 fajla su ti poslata da ih ponovo ubaciš na draft stranicu. Ako Webflow napravi nove asset-e, prebacujem CMS linkove na njih i brišem stare duplikate.
+  - Ta 4 fajla su ti poslata, a ti si ih ponovo ubacio na draft stranicu u 4 elementa sa klasama `slider-videos_item` + `is-trakpro` / `is-sustain` / `is-shiftolic` / `is-ballerine`.
+  - TrakPro, Sustain i Ballerine je Webflow prepoznao kao iste fajlove i zadržao postojeće asset-e (isti ID).
+  - Za Shiftolic je napravljen novi asset `6b0c94d3405d5ae595ab809b`, bajt po bajt isti fajl. CMS link je prebačen na njega, staging je objavljen i proveren (slider ga pušta, JS grešaka nema), a duplikat koji sam ja otpremio (`6b0c922b1e9f42d5202088b6`) je obrisan.
+  - Na sajtu i u Assets-ima su sada tačno 4 videa, i svaki ima svoj element na draft stranici.
 
 ## 29.11.2026: Pricing na telefonu, razmaci u tri donje sekcije vraćeni (objavljeno na staging)
 Nađeno u auditu 29.11. (`notes/qa-2026-11-29/README.md`). Današnja izmena Pricing hero-a (`pr-container` razmak 64 → 40 px na telefonu) promenila je i tri donje sekcije, jer koriste istu klasu, a to nije bilo u skici. Rezerva: `backup/pricing-gap-2026-11-29/styles-before.json`.
