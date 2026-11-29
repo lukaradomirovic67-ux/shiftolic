@@ -1,0 +1,354 @@
+[
+{
+"n": 1,
+"file": "01.jpg",
+"name": "Home hero",
+"where": "Home",
+"h": 1052,
+"key": "home__00"
+},
+{
+"n": 2,
+"file": "02.jpg",
+"name": "Trusted (logoi i Intaker video)",
+"where": "Home, Services, 4 servisne",
+"h": 1282,
+"key": "home__01"
+},
+{
+"n": 3,
+"file": "03.jpg",
+"name": "Every project, measured by its results",
+"where": "Home",
+"h": 1474,
+"key": "home__02"
+},
+{
+"n": 4,
+"file": "04.jpg",
+"name": "Four ways we move your website forward",
+"where": "Home",
+"h": 1516,
+"key": "home__03"
+},
+{
+"n": 5,
+"file": "05.jpg",
+"name": "Same brief. Higher altitude.",
+"where": "Home",
+"h": 1163,
+"key": "home__04"
+},
+{
+"n": 6,
+"file": "06.jpg",
+"name": "Video recenzije",
+"where": "Home, Pricing, Our Work, 4 servisne",
+"h": 1117,
+"key": "home__06"
+},
+{
+"n": 7,
+"file": "07.jpg",
+"name": "Turning websites into growth engines",
+"where": "Home",
+"h": 1573,
+"key": "home__07"
+},
+{
+"n": 8,
+"file": "08.jpg",
+"name": "Verified reviews, real stories",
+"where": "Home, About, Services, 4 servisne",
+"h": 857,
+"key": "home__08"
+},
+{
+"n": 9,
+"file": "09.jpg",
+"name": "About: priča",
+"where": "About",
+"h": 1135,
+"key": "about__01"
+},
+{
+"n": 10,
+"file": "10.jpg",
+"name": "Tim",
+"where": "About, Careers",
+"h": 1145,
+"key": "about__02"
+},
+{
+"n": 11,
+"file": "11.jpg",
+"name": "Timeline (godine)",
+"where": "About",
+"h": 956,
+"key": "about__03"
+},
+{
+"n": 12,
+"file": "12.jpg",
+"name": "Fotografije",
+"where": "About",
+"h": 1460,
+"key": "about__05"
+},
+{
+"n": 13,
+"file": "13.jpg",
+"name": "Services: tabovi usluga",
+"where": "Services",
+"h": 1284,
+"key": "services__02"
+},
+{
+"n": 14,
+"file": "14.jpg",
+"name": "Services: poređenje",
+"where": "Services",
+"h": 1052,
+"key": "services__03"
+},
+{
+"n": 15,
+"file": "15.jpg",
+"name": "Services: Ask",
+"where": "Services",
+"h": 1133,
+"key": "services__04"
+},
+{
+"n": 16,
+"file": "16.jpg",
+"name": "Brojke „Measured after launch“",
+"where": "Services, 4 servisne, Our Work",
+"h": 1939,
+"key": "services__05"
+},
+{
+"n": 17,
+"file": "17.jpg",
+"name": "Poslednja tamna sekcija",
+"where": "Services, 4 servisne",
+"h": 903,
+"key": "services__07"
+},
+{
+"n": 18,
+"file": "18.jpg",
+"name": "Hero servisne stranice",
+"where": "4 servisne",
+"h": 860,
+"key": "services_design-development__00"
+},
+{
+"n": 19,
+"file": "19.jpg",
+"name": "Servisna: prva tamna sekcija",
+"where": "4 servisne",
+"h": 1139,
+"key": "services_design-development__02"
+},
+{
+"n": 20,
+"file": "20.jpg",
+"name": "Servisna: druga tamna sekcija",
+"where": "4 servisne",
+"h": 1425,
+"key": "services_design-development__03"
+},
+{
+"n": 21,
+"file": "21.jpg",
+"name": "Pricing hero sa paketom",
+"where": "Pricing",
+"h": 1759,
+"key": "pricing__00"
+},
+{
+"n": 22,
+"file": "22.jpg",
+"name": "How we compare",
+"where": "Pricing",
+"h": 2031,
+"key": "pricing__01"
+},
+{
+"n": 23,
+"file": "23.jpg",
+"name": "Pricing: tamna sekcija 1",
+"where": "Pricing",
+"h": 1327,
+"key": "pricing__02"
+},
+{
+"n": 24,
+"file": "24.jpg",
+"name": "Pricing: tamna sekcija 2",
+"where": "Pricing",
+"h": 954,
+"key": "pricing__03"
+},
+{
+"n": 25,
+"file": "25.jpg",
+"name": "Pricing FAQ",
+"where": "Pricing",
+"h": 944,
+"key": "pricing__05"
+},
+{
+"n": 26,
+"file": "26.jpg",
+"name": "Our Work hero (slajder)",
+"where": "Our Work",
+"h": 1352,
+"key": "our-work__00"
+},
+{
+"n": 27,
+"file": "27.jpg",
+"name": "What they had. What we shipped.",
+"where": "Our Work",
+"h": 1043,
+"key": "our-work__01"
+},
+{
+"n": 28,
+"file": "28.jpg",
+"name": "Lista projekata",
+"where": "Our Work",
+"h": 3745,
+"key": "our-work__02"
+},
+{
+"n": 29,
+"file": "29.jpg",
+"name": "Case hero",
+"where": "5 case studija",
+"h": 1043,
+"key": "our-work_ballerine__00"
+},
+{
+"n": 30,
+"file": "30.jpg",
+"name": "Case tekst (Ballerine)",
+"where": "5 case studija, 4.416–7.128 px",
+"h": 4799,
+"key": "our-work_ballerine__01"
+},
+{
+"n": 31,
+"file": "31.jpg",
+"name": "Sledeći projekat",
+"where": "5 case studija",
+"h": 871,
+"key": "our-work_ballerine__03"
+},
+{
+"n": 32,
+"file": "32.jpg",
+"name": "Resources: Notes",
+"where": "Resources",
+"h": 1430,
+"key": "resources__01"
+},
+{
+"n": 33,
+"file": "33.jpg",
+"name": "Resources: case studije",
+"where": "Resources",
+"h": 1013,
+"key": "resources__02"
+},
+{
+"n": 34,
+"file": "34.jpg",
+"name": "Blog hero",
+"where": "Blog",
+"h": 975,
+"key": "blog__00"
+},
+{
+"n": 35,
+"file": "35.jpg",
+"name": "Blog lista postova",
+"where": "Blog",
+"h": 3778,
+"key": "blog__01"
+},
+{
+"n": 36,
+"file": "36.jpg",
+"name": "Naslov blog posta",
+"where": "10 od 23 posta",
+"h": 906,
+"key": "bp-hero"
+},
+{
+"n": 37,
+"file": "37.jpg",
+"name": "Tekst blog posta (partner post)",
+"where": "23 posta, 5.943–19.290 px",
+"h": 5943,
+"key": "blog_nues-is-officialy-certified-webflow-partner__01"
+},
+{
+"n": 38,
+"file": "38.jpg",
+"name": "More insights",
+"where": "23 posta",
+"h": 1340,
+"key": "blog_nues-is-officialy-certified-webflow-partner__02"
+},
+{
+"n": 39,
+"file": "39.jpg",
+"name": "Careers hero",
+"where": "Careers",
+"h": 894,
+"key": "careers__00"
+},
+{
+"n": 40,
+"file": "40.jpg",
+"name": "Vrednosti „What we hold on to“",
+"where": "Careers",
+"h": 853,
+"key": "careers__01"
+},
+{
+"n": 41,
+"file": "41.jpg",
+"name": "Careers: benefiti",
+"where": "Careers",
+"h": 871,
+"key": "careers__02"
+},
+{
+"n": 42,
+"file": "42.jpg",
+"name": "Let's talk hero sa formom",
+"where": "Let's talk",
+"h": 1533,
+"key": "lets-talk__00"
+},
+{
+"n": 43,
+"file": "43.jpg",
+"name": "Privacy i Terms tekst",
+"where": "Privacy 3.256 px, Terms 4.304 px",
+"h": 4304,
+"key": "terms-of-service__01"
+},
+{
+"n": 44,
+"file": "44.jpg",
+"name": "Footer",
+"where": "svaka stranica",
+"h": 1303,
+"key": "footer__10"
+}
+]
