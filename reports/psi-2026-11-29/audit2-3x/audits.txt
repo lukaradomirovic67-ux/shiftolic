@@ -1,0 +1,32 @@
+===== mobile: failing checks (pages of 43)
+ 43 performance    network-dependency-tree-insight        Network dependency tree | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 43 performance    render-blocking-insight                Render-blocking requests | e.g. lets-talk Est savings of 2,740 ms; privacy-policy Est savings of 2,440 ms; terms-of-service Est savings of 2,100 ms
+ 43 performance    unused-javascript                      Reduce unused JavaScript | total ~6051 KB | e.g. blog__best-15-webflow-apps-f Est savings of 140 KiB; blog Est savings of 140 KiB; blog__aeo-for-marketing-team Est savings of 140 KiB
+ 43 best-practices valid-source-maps                      Missing source maps for large first-party JavaScript | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 43 performance    unused-css-rules                       Reduce unused CSS | total ~3261 KB | e.g. pricing Est savings of 76 KiB; blog Est savings of 78 KiB; blog__three-webflow-features Est savings of 77 KiB
+ 43 seo            is-crawlable                           Page is blocked from indexing | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 42 performance    unsized-images                         Image elements do not have explicit `width` and `height` | e.g. about ; blog__aeo-for-marketing-team ; blog__aeo-tools-in-2026-what 
+ 42 performance    cache-insight                          Use efficient cache lifetimes | e.g. blog Est savings of 78 KiB; blog__from-guests-to-sponsor Est savings of 81 KiB; blog__nues-is-officialy-cert Est savings of 23 KiB
+ 41 performance    image-delivery-insight                 Improve image delivery | e.g. blog__nues-is-officialy-cert Est savings of 48 KiB; blog__sanity-vs-webflow-cms- Est savings of 43 KiB; blog__source-by-webflow-what Est savings of 73 KiB
+ 13 accessibility  color-contrast                         Background and foreground colors do not have a sufficient contrast rat | e.g. lets-talk ; our-work ; our-work__ballerine 
+  8 performance    forced-reflow-insight                  Forced reflow | e.g. blog__webflow-vs-wordpress-f ; lets-talk ; our-work 
+  3 accessibility  td-has-header                          `<td>` elements in a large `<table>` do not have table headers. | e.g. blog__aeo-vs-seo-in-2026-wha ; blog__b2b-saas-seo-in-2026-a ; blog__is-webflow-good-for-ec 
+  1 performance    total-byte-weight                      Avoid enormous network payloads | e.g. our-work Total size was 4,129 KiB
+  1 performance    unminified-javascript                  Minify JavaScript | total ~2 KB | e.g. services Est savings of 2 KiB
+===== desktop: failing checks (pages of 43)
+ 43 performance    network-dependency-tree-insight        Network dependency tree | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 43 best-practices valid-source-maps                      Missing source maps for large first-party JavaScript | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 43 performance    unsized-images                         Image elements do not have explicit `width` and `height` | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 43 seo            is-crawlable                           Page is blocked from indexing | e.g. about ; blog ; blog__aeo-for-marketing-team 
+ 43 performance    render-blocking-insight                Render-blocking requests | e.g. privacy-policy Est savings of 460 ms; about Est savings of 280 ms; blog__aeo-for-marketing-team Est savings of 280 ms
+ 43 performance    unused-javascript                      Reduce unused JavaScript | total ~6049 KB | e.g. blog__three-webflow-features Est savings of 140 KiB; blog__webflow-for-b2b-lead-g Est savings of 140 KiB; home Est savings of 139 KiB
+ 43 performance    unused-css-rules                       Reduce unused CSS | total ~3305 KB | e.g. blog Est savings of 78 KiB; blog__best-15-webflow-apps-f Est savings of 77 KiB; blog__b2b-saas-seo-in-2026-a Est savings of 77 KiB
+ 41 performance    cache-insight                          Use efficient cache lifetimes | e.g. blog Est savings of 145 KiB; blog__webflow-vs-framer-in-2 Est savings of 18 KiB; home Est savings of 485 KiB
+ 39 performance    image-delivery-insight                 Improve image delivery | e.g. blog__webflow-vs-framer-in-2 Est savings of 42 KiB; blog Est savings of 466 KiB; blog__aeo-tools-in-2026-what Est savings of 42 KiB
+ 12 performance    forced-reflow-insight                  Forced reflow | e.g. blog__aeo-for-marketing-team ; blog__from-guests-to-sponsor ; blog__webflow-vs-framer-in-2 
+  9 accessibility  color-contrast                         Background and foreground colors do not have a sufficient contrast rat | e.g. careers ; lets-talk ; our-work__ballerine 
+  3 accessibility  td-has-header                          `<td>` elements in a large `<table>` do not have table headers. | e.g. blog__aeo-vs-seo-in-2026-wha ; blog__b2b-saas-seo-in-2026-a ; blog__is-webflow-good-for-ec 
+  1 performance    total-byte-weight                      Avoid enormous network payloads | e.g. our-work Total size was 5,018 KiB
+  1 performance    layout-shifts                          Avoid large layout shifts | e.g. resources 3 layout shifts found
+  1 performance    cls-culprits-insight                   Layout shift culprits | e.g. resources 
+  1 performance    unminified-javascript                  Minify JavaScript | total ~2 KB | e.g. services Est savings of 2 KiB
