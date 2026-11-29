@@ -3,6 +3,30 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: telefon, tri sekcije niže (Timeline, Services tabovi, Pricing hero; objavljeno na staging)
+Pregled „jedna po jedna“ (`notes/telefon-sekcije-jedna-po-jedna-2026-11-29/`) i skice (`notes/skica-4-sekcije-2026-11-29/`): tvoje „A: niža slika“ za 11, „Radi tako“ za 13 i 21. Samo Webflow stilovi na širini telefona (767 px i manje); tablet i desktop nisu menjani. Rezerva: `backup/phone-sections-2-2026-11-29/` (stilovi pre, izračunate vrednosti pre i posle, snimci pre).
+
+| Sekcija | Klasa (small) | Pre → posle |
+|---|---|---|
+| 11. About Timeline (956 → 764 px) | `about-timeline_inner` | razmak 40 → 24 px; margin gore/dole 0 → −24 px (sekcija 64 → 40 px odozgo i odozdo, bez diranja zajedničke klase `padding-section-large`) |
+| | `about-timeline_step-photo` | visina slike 219 → 130 px (isečena, `object-fit: cover`), razmak ispod 22 → 16 px |
+| | `about-timeline_step-text` | razmak iznad 18 → 10 px |
+| | `about-timeline_team` | margin i padding iznad 28 → 16 px |
+| 13. Services tabovi (1.284 → 1.124 px) | `services-tabs_menu` | dugmad za izbor usluge na vrh (`order: -1`), razmak iznad 24 px, ispod 32 → 0 px |
+| | `services-tabs_inner` | padding 64/40 → 28/32 px |
+| | `services-tabs_panel` | razmak 36 → 24 px |
+| | `services-tabs_item` | redovi sa kvačicama: padding 15 → 9 px |
+| | `services-tabs_shape` | ukrasni lukovi spušteni 90 px (`bottom: -90px`) |
+| 21. Pricing hero (1.759 → 1.571 px) | `pr-hero` | prostor ispod 330 → 190 px |
+| | `pr-hero_shape` | krugovi 440 → 290 px širine |
+| | `pr-container` | razmak 64 → 40 px |
+| | `pr-hero_top` | razmak 40 → 28 px |
+
+- Provereno posle objave (390 i 360): visine tačno kao u skicama; tabovi se menjaju na dodir i klizač ide za izabranim; posle dodira na godinu (2025) naslov, tekst i broj ljudi staju na isti ekran ispod menija; Pricing tabovi rade. Tablet 768 i desktop 1440: sve izračunate vrednosti iste kao pre. JS grešaka nema.
+- Snimak pre i posle: `notes/telefon-sekcije-2-posle-2026-11-29/pre-posle-11-13-21.jpg`.
+- Sekcija 4 (Home „Four ways“): skica se ne sviđa; tvoje „kartice i tekst ispod spojiti u jedno“, nova skica sledi.
+- Za copy tim (`notes/nereseno.md`): rok za Design & Development je 3–5 nedelja na Pricing, a 6–8 na Services.
+
 ## 28.11.2026: meni na telefonu, manje kartice usluga (predlog A, objavljeno na staging)
 Tvoje „uradi a“ (skica: `notes/skica-meni-2026-11-28/`). Samo Webflow stilovi na širini telefona (767 px i manje, breakpoint small); tablet i desktop nisu menjani. Rezerva: `backup/phone-menu-2026-11-28/` (stilovi pre izmene i snimci menija pre). Biografija autora ostaje kako jeste (tvoja odluka, `notes/nereseno.md`).
 

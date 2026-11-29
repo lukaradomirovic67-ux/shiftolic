@@ -12,3 +12,9 @@ Iz pregleda „jedna po jedna“ (`notes/telefon-sekcije-jedna-po-jedna-2026-11-
 - Tekstovi, boje i linkovi se ne menjaju; desktop i tablet ostaju isti.
 - Ako se odobri: native Webflow stilovi na širini telefona (small), osim gde postojeći kod stranice već upravlja rasporedom (to proveravam pri izmeni).
 - Skripte: `notes/qa-2026-11-28-2/sketch4.js` i `sketch4-sheets.py`; visine: `heights.json`.
+
+## Odluke posle skica (29.11.2026)
+- 4: ne sviđa se; nova skica: kartice i tekst ispod spojiti u jedno (manje mesta).
+- 11: predlog A (niža slika).
+- 13: radi tako.
+- 21: radi tako.
