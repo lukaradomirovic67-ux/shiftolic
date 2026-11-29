@@ -2,6 +2,9 @@
 
 Stvari koje su namerno ostavljene kakve jesu, da se reše kasnije. Novije na vrhu.
 
+## Za copy tim: rok za Design & Development nije isti na Pricing i Services (29.11.2026)
+Nađeno pri pregledu sekcija na telefonu: Pricing (hero, tab Design & Development) kaže „3 to 5 weeks“, a Services (tabovi „Four services, one senior crew“ i „Side by side“) „6 to 8 weeks“. Copy nije finalan, pa ne diram; neka tim izabere jedan rok.
+
 ## Slike na case stranicama i Our Work ostaju kakve jesu (28.11.2026)
 Tvoja odluka: „nemoj dirati ovo, zaboravi“. Ne radi se:
 - kartice „sledeći projekat“ na dnu case stranica (Our Works Template) i dalje na telefonu skidaju snimak od 1200 px (na Ballerine oko 1,1 MB; sa poljem od 640 px bilo bi oko 0,4 MB);
