@@ -3,6 +3,17 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: Pricing na telefonu, razmaci u tri donje sekcije vraćeni (objavljeno na staging)
+Nađeno u auditu 29.11. (`notes/qa-2026-11-29/README.md`). Današnja izmena Pricing hero-a (`pr-container` razmak 64 → 40 px na telefonu) promenila je i tri donje sekcije, jer koriste istu klasu, a to nije bilo u skici. Rezerva: `backup/pricing-gap-2026-11-29/styles-before.json`.
+
+- `pr-container` (small): razmak 40 → 64 px, kao pre današnje izmene.
+- `pr-panels` (small, klasa postoji samo u Pricing hero-u): margin-top −24 px, pa razmak između naslova i paketa u hero-u ostaje 40 px, kako je odobreno.
+- Provereno na objavljenom stagingu (`notes/pricing-razmak-2026-11-29/verify.js`):
+  - „How we compare“, kalkulator i FAQ opet imaju iste visine kao 28.11. na 360, 390 i 430 (na 390: 2.031, 954 i 944 px);
+  - hero je 1.571 px;
+  - tablet (80 px) i desktop (100 px) bez promene;
+  - JS grešaka nema.
+
 ## 29.11.2026: „Book a Call“ u Team sekciji (About, Careers), hover popravljen (objavljeno na staging)
 Tvoje „popravi hover ovog button-a u team sekciji“ i „Primeni“ posle pregleda `notes/team-book-call-hover-2026-11-29/book-a-call-hover-pregled.jpg`. Rezerva: `backup/team-book-call-hover-2026-11-29/` (site head pre, čitljiv i minifikovan, i objavljena About stranica pre).
 

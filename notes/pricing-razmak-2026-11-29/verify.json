@@ -1,0 +1,82 @@
+{
+ "360": {
+  "sections": [
+   "pr-hero 1571",
+   "pr-section.is-light 2052",
+   "pr-section.is-dark 1327",
+   "pr-section.is-dark 981",
+   "pr-section.is-faq 978"
+  ],
+  "gaps": [
+   "40",
+   "64",
+   "64/64",
+   "64/64"
+  ],
+  "errs": []
+ },
+ "390": {
+  "sections": [
+   "pr-hero 1571",
+   "pr-section.is-light 2031",
+   "pr-section.is-dark 1327",
+   "pr-section.is-dark 954",
+   "pr-section.is-faq 944"
+  ],
+  "gaps": [
+   "40",
+   "64",
+   "64/64",
+   "64/64"
+  ],
+  "errs": []
+ },
+ "430": {
+  "sections": [
+   "pr-hero 1571",
+   "pr-section.is-light 2031",
+   "pr-section.is-dark 1327",
+   "pr-section.is-dark 954",
+   "pr-section.is-faq 938"
+  ],
+  "gaps": [
+   "40",
+   "64",
+   "64/64",
+   "64/64"
+  ],
+  "errs": []
+ },
+ "768": {
+  "sections": [
+   "pr-hero 1676",
+   "pr-section.is-light 1062",
+   "pr-section.is-dark 1679",
+   "pr-section.is-dark 1033",
+   "pr-section.is-faq 1056"
+  ],
+  "gaps": [
+   "80",
+   "80",
+   "80/80",
+   "80/80"
+  ],
+  "errs": []
+ },
+ "1440": {
+  "sections": [
+   "pr-hero 1495",
+   "pr-section.is-light 1001",
+   "pr-section.is-dark 1248",
+   "pr-section.is-dark 1168",
+   "pr-section.is-faq 1162"
+  ],
+  "gaps": [
+   "100",
+   "100",
+   "100/100",
+   "100/100"
+  ],
+  "errs": []
+ }
+}

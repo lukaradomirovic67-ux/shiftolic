@@ -1,0 +1,145 @@
+pages: 44 | loads per width: {'p390': 44, 'p360': 44, 'p430': 44, 't768': 44, 'd1440': 44}
+JS errors / failed loads: 0
+
+Horizontal overflow (px):
+
+Tall sections on phone 390 (>= 2 screens), now vs QA 28.11. (noć):
+  /services                                               section.svc-section-dark.nr-on              1939 px (2.3 ekr.)  prije 1939
+  /services/design-development                            section.svc-section-dark.nr-on              1939 px (2.3 ekr.)  prije 1939
+  /services/webflow-development                           section.svc-section-dark.w-variant-bb13aff  1939 px (2.3 ekr.)  prije 1939
+  /pricing                                                section.pr-section.is-light                 2007 px (2.38 ekr.)  prije 2031
+  /services/seo-aeo                                       section.svc-section-dark.w-variant-8304371  1939 px (2.3 ekr.)  prije 1939
+  /services/growth                                        section.svc-section-dark.w-variant-2f8a7dd  1939 px (2.3 ekr.)  prije 1939
+  /blog                                                   section.ins-list                            3778 px (4.48 ekr.)  prije 3778
+  /our-work                                               section.ow-work                             3745 px (4.44 ekr.)  prije 3745
+  /our-work                                               section.ow-numbers.nr-on                    1939 px (2.3 ekr.)  prije 1939
+  /privacy-policy                                         section.section_content28                   3256 px (3.86 ekr.)  prije 3256
+  /terms-of-service                                       section.section_content28                   4304 px (5.1 ekr.)  prije 4304
+  /our-work/ballerine                                     section.cs-body                             4799 px (5.69 ekr.)  prije 4799
+  /our-work/shiftolic                                     section.cs-body                             4416 px (5.23 ekr.)  prije 4416
+  /our-work/sustain-commercial-solar                      section.cs-body                             4506 px (5.34 ekr.)  prije 4506
+  /our-work/trak-pro                                      section.cs-body                             4994 px (5.92 ekr.)  prije 4994
+  /our-work/veyor-digital                                 section.cs-body                             7128 px (8.45 ekr.)  prije 7128
+  /blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer section.bp-main                            13224 px (15.67 ekr.)  prije 13224
+  /blog/aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search section.bp-main                            11771 px (13.95 ekr.)  prije 11771
+  /blog/aeo-vs-seo-in-2026-whats-the-difference-and-why-it-matters section.bp-main                            13739 px (16.28 ekr.)  prije 13739
+  /blog/b2b-saas-seo-in-2026-a-strategy-guide-for-marketing-leaders section.bp-main                            13495 px (15.99 ekr.)  prije 13495
+  /blog/from-guests-to-sponsors-notes-from-flow-conf-2026 section.bp-main                             7474 px (8.86 ekr.)  prije 7474
+  /blog/best-15-webflow-apps-for-marketing-teams-in-2026  section.bp-main                            15915 px (18.86 ekr.)  prije 15915
+  /blog/how-to-delete-a-cms-collection-page-in-webflow-without-breaking-your-site section.bp-main                             8511 px (10.08 ekr.)  prije 8511
+  /blog/how-to-improve-your-website-conversion-rate-in-2026 section.bp-main                            12273 px (14.54 ekr.)  prije 12273
+  /blog/is-webflow-good-for-ecommerce-an-honest-answer-for-2026 section.bp-main                            10944 px (12.97 ekr.)  prije 10944
+  /blog/sanity-vs-webflow-cms-which-one-your-team-actually-needs section.bp-main                             8587 px (10.17 ekr.)  prije 8587
+  /blog/saas-content-marketing-in-2026-a-strategy-guide   section.bp-main                            12937 px (15.33 ekr.)  prije 12937
+  /blog/source-by-webflow-what-it-is-and-what-it-means-for-teams-on-webflow section.bp-main                             8301 px (9.84 ekr.)  prije 8301
+  /blog/the-website-redesign-process-a-step-by-step-guide section.bp-main                             6567 px (7.78 ekr.)  prije 6567
+  /blog/the-signs-your-current-webflow-site-is-holding-your-business-back section.bp-main                             7820 px (9.27 ekr.)  prije 7820
+  /blog/three-webflow-features-from-2026-worth-paying-attention-to-and-one-to-skip section.bp-main                             7720 px (9.15 ekr.)  prije 7720
+  /blog/webflow-for-b2b-lead-generation-how-to-turn-your-site-into-a-pipeline-engine section.bp-main                            10853 px (12.86 ekr.)  prije 10853
+  /blog/webflow-templates-how-to-choose-one-and-when-to-go-custom section.bp-main                             8102 px (9.6 ekr.)  prije 8102
+  /blog/webflow-forms-in-2026-how-to-turn-them-into-a-lead-engine section.bp-main                            14630 px (17.33 ekr.)  prije 14630
+  /blog/webflow-vs-framer-in-2026-which-one-is-right-for-your-site section.bp-main                            14298 px (16.94 ekr.)  prije 14298
+  /blog/webflow-vs-squarespace-in-2026-when-each-one-makes-sense section.bp-main                            15898 px (18.84 ekr.)  prije 15898
+  /blog/nues-is-officialy-certified-webflow-partner       section.bp-main                             5943 px (7.04 ekr.)  prije 5943
+  /blog/webflow-vs-wix-in-2026-which-one-is-right-for-your-site section.bp-main                            15412 px (18.26 ekr.)  prije 15412
+  /blog/webflow-vs-wordpress-for-b2b-saas-in-2026-whats-changed-and-when-each-one-wins section.bp-main                            19290 px (22.86 ekr.)  prije 19290
+
+Changed section heights on phone 390 (more than 100 px vs QA 28.11. (noć)):
+  /about                                        section.about-timeline                   956 -> 764
+  /services                                     section.services-tabs                    1284 -> 1124
+  /                                             section.section_home-ways                1516 -> 1109
+  /services/design-development                  section.svc-section-dark                 903 -> 1139
+  /services/design-development                  section.svc-section-dark                 903 -> 1425
+  /pricing                                      header.pr-hero                           1759 -> 1571
+  /pricing                                      section.pr-section.is-dark               954 -> 1327
+
+clipped: 66 distinct
+  [10] p.bp-author_bio "Daris leads marketing at Nues. He writes" 291/291w 162/81h  e.g. p390/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [10] p.bp-author_bio "Daris leads marketing at Nues. He writes" 391/391w 216/108h  e.g. d1440/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [9] p.bp-author_bio "Aleksandar is the lead developer at Nues" 291/291w 135/81h  e.g. p390/blog/aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search
+  [9] p.bp-author_bio "Aleksandar is the lead developer at Nues" 391/391w 180/108h  e.g. d1440/blog/aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search
+  [4] span.text-reveal_sr "How nues rebuilt compliance into a site " 620/1w 23/1h  e.g. p390/services/design-development
+  [4] span.text-reveal_sr "From first call to a live healthcare bra" 488/1w 23/1h  e.g. p390/services/design-development
+  [4] span.text-reveal_sr "How nues rebuilt compliance into a site " 744/1w 27/1h  e.g. d1440/services/design-development
+  [4] span.text-reveal_sr "From first call to a live healthcare bra" 586/1w 27/1h  e.g. d1440/services/design-development
+  [4] p.bp-author_bio "Danilo is the founder and CEO of Nues. H" 291/291w 162/81h  e.g. p390/blog/from-guests-to-sponsors-notes-from-flow-conf-2026
+  [4] p.bp-author_bio "Danilo is the founder and CEO of Nues. H" 391/391w 216/108h  e.g. d1440/blog/from-guests-to-sponsors-notes-from-flow-conf-2026
+  [2] label.lt-form_label.is-hidden "Email*" 45/1w 20/1h  e.g. d1440/lets-talk
+  [2] label.lt-form_label.is-hidden "Name*" 49/1w 20/1h  e.g. d1440/lets-talk
+
+smallText: 2 distinct
+  [2] span.lt-form_preview-dow 11px "Sun"  e.g. d1440/lets-talk
+  [1] p.ow-hs_metric-label 11px "Perfect SEO score"  e.g. p390/our-work
+
+smallTap: 25 distinct
+  [42] a.footer-v2_link.is-legal 90×23 "Privacy Policy"  e.g. p390/
+  [23] a.bp-crumbs_link 62×24 "Resources"  e.g. p390/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [2] a 39×21 "CMS"  e.g. p390/blog/is-webflow-good-for-ecommerce-an-honest-answer-for-2026
+  [1] button.about-timeline_bubble.is-2023.is-reached.is-on 22×22 "Show 2023"  e.g. p390/about
+  [1] div.ow-hs_bar.w-dyn-item 77×4 "Show project: TrakPro"  e.g. p390/our-work
+  [1] div.ow-hs_bar.w-dyn-item 264×4 "Show project: TrakPro"  e.g. d1440/our-work
+  [1] a.lt-form_legal-link 77×15 "Privacy Policy"  e.g. d1440/lets-talk
+  [1] a.footer-v2_link.is-legal.w--current 90×23 "Privacy Policy"  e.g. p390/privacy-policy
+  [1] a.footer-v2_link.is-legal 111×23 "Terms of service"  e.g. p390/privacy-policy
+  [1] a.footer-v2_link.is-legal.w--current 111×23 "Terms of service"  e.g. p390/terms-of-service
+  [1] a 125×21 "structured data"  e.g. p390/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [1] a 191×21 "Google Search Console"  e.g. p390/blog/aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search
+
+images: 132 distinct
+  [43] {"src": "6ad1220c06766dfa63541d4f_footer-v2-office-raw-4.avif", "rw": 418, "rh": 185, "nw": 516, "fit": "cover", "distort": 0, "soft": 1.23}  e.g. d1440/
+  [40] {"src": "6aee0d024349838b0dfbcc9c_footer-cta-bg-3247w-p-800.webp", "rw": 390, "rh": 494, "nw": 390, "fit": "cover", "distort": 0, "soft": 1}  e.g. p390/
+  [40] {"src": "6aee0d024349838b0dfbcc9c_footer-cta-bg-3247w-p-1600.webp", "rw": 1440, "rh": 559, "nw": 1440, "fit": "cover", "distort": 0, "soft": 1}  e.g. d1440/
+  [17] {"src": "6ad233f9dacde0d3b78c0ec9_insights-hero-bg-p-1600.avif", "rw": 1440, "rh": 1067, "nw": 1440, "fit": "cover", "distort": 0, "soft": 1}  e.g. d1440/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [10] {"src": "6ae37f8d9ed1d7c1b32a87da_daris-p-800.avif", "rw": 351, "rh": 340, "nw": 390, "fit": "cover", "distort": 0, "soft": 1.11}  e.g. p390/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [9] {"src": "6ae37f3005d1e4dfe3693320_aleksandar-p-800.avif", "rw": 351, "rh": 340, "nw": 390, "fit": "cover", "distort": 0, "soft": 1.11}  e.g. p390/blog/aeo-tools-in-2026-what-you-actually-need-to-optimize-for-ai-search
+  [9] {"src": "6ad233f9dacde0d3b78c0ec9_insights-hero-bg-p-800.avif", "rw": 390, "rh": 640, "nw": 390, "fit": "cover", "distort": 0, "soft": 1}  e.g. p390/blog/aeo-vs-seo-in-2026-whats-the-difference-and-why-it-matters
+  [8] {"src": "6ad233f9dacde0d3b78c0ec9_insights-hero-bg-p-800.avif", "rw": 390, "rh": 678, "nw": 390, "fit": "cover", "distort": 0, "soft": 1}  e.g. p390/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [7] {"src": "6aea1a2f9c27089934d5afb7_video-thumb-intaker-joseph-hq-p-800", "rw": 329, "rh": 206, "nw": 390, "fit": "cover", "distort": 0, "soft": 1.19}  e.g. p390/
+  [7] {"src": "6b0a005b5b621e9e853d4b48_video-thumb-ballerine-or-2026-11-27", "rw": 329, "rh": 206, "nw": 390, "fit": "cover", "distort": 0, "soft": 1.19}  e.g. p390/
+  [5] {"src": "6aba6bc07d6279b4b561794f_gfds-p-800.webp", "rw": 351, "rh": 220, "nw": 390, "fit": "cover", "distort": 0, "soft": 1.11}  e.g. p390/blog
+  [5] {"src": "6aba6bc07d6279b4b561794e_lkfk-p-800.webp", "rw": 351, "rh": 220, "nw": 390, "fit": "cover", "distort": 0, "soft": 1.11}  e.g. p390/blog
+
+unrevealed: 26 distinct
+  [46] div.bp-tk  e.g. d1440/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [23] aside.bp-side  e.g. p390/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [12] div.trusted_header  e.g. d1440/
+  [12] div.trusted_video  e.g. d1440/
+  [12] div.trusted_grid.w-dyn-items  e.g. d1440/
+  [10] h2.heading-style-h2.text-color-white.text-align-center  e.g. d1440/careers
+  [9] div.cs-copy  e.g. d1440/our-work/ballerine
+  [8] h2.heading-style-h2.text-color-dark-navy.text-align-center  e.g. d1440/about
+  [6] div.svc-steps_left.w-tabs.is-paused  e.g. d1440/services/design-development
+  [4] div.cs-gallery_cards  e.g. d1440/our-work/ballerine
+  [4] div.cs-shots  e.g. p390/our-work/shiftolic
+  [2] div.about-story_frame  e.g. d1440/about
+
+hiddenOpacity: 168 distinct
+  [46] h2.heading-style-h4.text-color-dark-navy "Key takeaways"  e.g. d1440/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [30] p.bp-tk_ai-title "Want the full summary?"  e.g. d1440/blog/aeo-for-marketing-teams-what-you-can-do-without-a-developer
+  [10] h2.heading-style-h3 "Trusted by ambitious teams acr"  e.g. d1440/services
+  [10] a.arrow-link_component.w-inline-block.arrow-swap_trigger "See the case studies"  e.g. d1440/services
+  [8] img.trusted_video-image "Joseph Rudolo from Intaker, cl"  e.g. d1440/services/design-development
+  [8] img.trusted_video-logo "Intaker"  e.g. d1440/services/design-development
+  [8] p.trusted_video-stat "+214%"  e.g. d1440/services/design-development
+  [8] p.trusted_video-label "demo requests after relaunch"  e.g. d1440/services/design-development
+  [8] a.bp-ai.w-inline-block ""  e.g. d1440/blog/from-guests-to-sponsors-notes-from-flow-conf-2026
+  [7] h2.heading-style-h3.is-aeonik.text-color-dark-navy "Background"  e.g. d1440/our-work/shiftolic
+  [7] h2.heading-style-h3.is-aeonik.text-color-dark-navy "The challenge"  e.g. d1440/our-work/shiftolic
+  [2] img.image-cover "Two nues team members working "  e.g. d1440/about
+
+placeholders: 2 distinct
+  [2] lorem  e.g. d1440/blog/the-website-redesign-process-a-step-by-step-guide
+  [2] ipsum  e.g. d1440/blog/the-website-redesign-process-a-step-by-step-guide
+
+Head (desktop):
+  duplicate titles: []
+  duplicate descriptions: []
+   /our-work/ballerine robots=index, follow
+   /our-work/shiftolic robots=index, follow
+   /our-work/sustain-commercial-solar robots=index, follow
+   /our-work/trak-pro robots=index, follow
+   /our-work/veyor-digital robots=index, follow
+   /404 no description
+   /404 no og:image
+
+internal link targets: 46
