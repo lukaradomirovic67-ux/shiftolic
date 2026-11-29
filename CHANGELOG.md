@@ -3,6 +3,15 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 29.11.2026: Home „Four ways“ na telefonu, kartica i tekst kao jedna celina (objavljeno na staging)
+Tvoje „uradi da vidim kako će da izgleda“ (skica `notes/skica-4-sekcije-2026-11-29/4-four-ways-v2.jpg`). Samo telefon (767 px i manje); tablet i desktop nisu menjani. Rezerva: `backup/home-ways-phone-2026-11-29/` (stilovi pre, Home head kod i objavljena stranica pre, izračunate vrednosti pre i posle).
+
+- Špil kartica je sada pozadina bloka sa tekstom: `home-ways_deck` absolute preko celog bloka (`home-ways_content` relative, razmak 0, 14 px od tabova), `home-ways_card` zauzima ceo blok (left/top 0, 100 % × 100 %), naslov na kartici sakriven (`home-ways_card-content` display none; isti naslov je već u tekstu ispod).
+- Ilustracija na kartici je u donjih 42 % kartice, 55 % jačine (`home-ways_card-icon` top auto, visina 42 %, opacity 0,55), da ne ide preko teksta.
+- Tekst na kartici belim slovima: `home-ways_panels` padding 28/22/30 px i iznad kartice (z-index 1); `home-ways_panel` boja bela, razmak 28 px; `home-ways_panel-text` 0,78; `home-ways_list` i `home-ways_list-item` bele linije 18 %, stavke 92 % bele, padding 14 px; `home-ways_stat-value` bela; `home-ways_stat-label` 0,7; `home-ways_stat-divider` bela 25 %.
+- Jedino što Webflow ne može da postavi bez diranja zajedničke klase `arrow-link_icon`: svetao krug strelice „Explore the Service“ na kartici. To radi mala registrovana skripta `NuesHomeWaysPhone` 1.0.0, samo na Home stranici (header), kopija `webflow-assets/site-code/nues-home-ways-phone.js`. (Home head kod nije menjan.)
+- Provereno posle objave: sekcija 1.516 → 1.109 px (390) i 1.487 → 1.109 px (360), sve četiri usluge čitljive, kartice se premeštaju pri izboru, JS grešaka nema; tablet 768 i desktop 1440 iste vrednosti kao pre. Snimak: `notes/telefon-sekcije-2-posle-2026-11-29/pre-posle-4-four-ways.jpg`.
+
 ## 29.11.2026: telefon, tri sekcije niže (Timeline, Services tabovi, Pricing hero; objavljeno na staging)
 Pregled „jedna po jedna“ (`notes/telefon-sekcije-jedna-po-jedna-2026-11-29/`) i skice (`notes/skica-4-sekcije-2026-11-29/`): tvoje „A: niža slika“ za 11, „Radi tako“ za 13 i 21. Samo Webflow stilovi na širini telefona (767 px i manje); tablet i desktop nisu menjani. Rezerva: `backup/phone-sections-2-2026-11-29/` (stilovi pre, izračunate vrednosti pre i posle, snimci pre).
 

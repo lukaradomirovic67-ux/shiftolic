@@ -1,0 +1,382 @@
+{
+ "360": {
+  "errs": [],
+  "v": {
+   "section.section_home-ways": {
+    "w": 360,
+    "h": 1109,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgb(251, 250, 247)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_content": {
+    "w": 324,
+    "h": 663,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_deck": {
+    "w": 324,
+    "h": 663,
+    "pos": "absolute",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card": {
+    "w": 324,
+    "h": 663,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(29, 74, 50)",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card-icon": {
+    "w": 322,
+    "h": 278,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "op": "0.55"
+   },
+   ".home-ways_panels": {
+    "w": 324,
+    "h": 663,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "28px 22px 30px",
+    "op": "1"
+   },
+   ".home-ways_panel": {
+    "w": 280,
+    "h": 591,
+    "pos": "static",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_list-item": {
+    "w": 280,
+    "h": 49,
+    "pos": "static",
+    "color": "rgba(255, 255, 255, 0.92)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(255, 255, 255, 0.92)",
+    "pad": "14px 0px",
+    "op": "1"
+   },
+   ".home-ways_panel .arrow-link_icon": {
+    "w": 40,
+    "h": 40,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "pad": "0px",
+    "op": "1"
+   }
+  }
+ },
+ "390": {
+  "errs": [],
+  "v": {
+   "section.section_home-ways": {
+    "w": 390,
+    "h": 1109,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgb(251, 250, 247)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_content": {
+    "w": 351,
+    "h": 663,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_deck": {
+    "w": 351,
+    "h": 663,
+    "pos": "absolute",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card": {
+    "w": 351,
+    "h": 663,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(29, 74, 50)",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card-icon": {
+    "w": 349,
+    "h": 278,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "op": "0.55"
+   },
+   ".home-ways_panels": {
+    "w": 351,
+    "h": 663,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "28px 22px 30px",
+    "op": "1"
+   },
+   ".home-ways_panel": {
+    "w": 307,
+    "h": 565,
+    "pos": "static",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_list-item": {
+    "w": 307,
+    "h": 49,
+    "pos": "static",
+    "color": "rgba(255, 255, 255, 0.92)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(255, 255, 255, 0.92)",
+    "pad": "14px 0px",
+    "op": "1"
+   },
+   ".home-ways_panel .arrow-link_icon": {
+    "w": 40,
+    "h": 40,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(255, 255, 255, 0.5)",
+    "pad": "0px",
+    "op": "1"
+   }
+  }
+ },
+ "768": {
+  "errs": [],
+  "v": {
+   "section.section_home-ways": {
+    "w": 768,
+    "h": 1921,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgb(251, 250, 247)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_content": {
+    "w": 691,
+    "h": 1385,
+    "pos": "static",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_deck": {
+    "w": 560,
+    "h": 597,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card": {
+    "w": 479,
+    "h": 550,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(29, 74, 50)",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card-icon": {
+    "w": 477,
+    "h": 548,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_panels": {
+    "w": 691,
+    "h": 728,
+    "pos": "static",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_panel": {
+    "w": 691,
+    "h": 701,
+    "pos": "static",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_list-item": {
+    "w": 691,
+    "h": 73,
+    "pos": "static",
+    "color": "rgba(13, 25, 40, 0.8)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(13, 25, 40, 0.8)",
+    "pad": "25px 0px",
+    "op": "1"
+   },
+   ".home-ways_panel .arrow-link_icon": {
+    "w": 40,
+    "h": 40,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "pad": "0px",
+    "op": "1"
+   }
+  }
+ },
+ "1440": {
+  "errs": [],
+  "v": {
+   "section.section_home-ways": {
+    "w": 1440,
+    "h": 1328,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgb(251, 250, 247)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_content": {
+    "w": 1340,
+    "h": 760,
+    "pos": "static",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_deck": {
+    "w": 713,
+    "h": 760,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card": {
+    "w": 610,
+    "h": 700,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgb(29, 74, 50)",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_card-icon": {
+    "w": 608,
+    "h": 698,
+    "pos": "absolute",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_panels": {
+    "w": 500,
+    "h": 737,
+    "pos": "static",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_panel": {
+    "w": 500,
+    "h": 737,
+    "pos": "static",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgb(13, 25, 40)",
+    "pad": "0px",
+    "op": "1"
+   },
+   ".home-ways_list-item": {
+    "w": 500,
+    "h": 73,
+    "pos": "static",
+    "color": "rgba(13, 25, 40, 0.8)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(13, 25, 40, 0.8)",
+    "pad": "25px 0px",
+    "op": "1"
+   },
+   ".home-ways_panel .arrow-link_icon": {
+    "w": 40,
+    "h": 40,
+    "pos": "relative",
+    "color": "rgb(13, 25, 40)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "rgba(13, 25, 40, 0.2)",
+    "pad": "0px",
+    "op": "1"
+   }
+  }
+ }
+}

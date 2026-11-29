@@ -21,3 +21,6 @@ Iz pregleda „jedna po jedna“ (`notes/telefon-sekcije-jedna-po-jedna-2026-11-
 
 ## Sekcija 4, nova skica (29.11.2026)
 `4-four-ways-v2.jpg`: špil kartica je pozadina, tekst usluge je na prednjoj kartici (1.516 → 1.109 px). Skripta: `sketch-ways2.js`.
+
+## Sekcija 4 urađena (29.11.2026)
+Tvoje „uradi da vidim kako će da izgleda“: objavljeno na staging, vidi CHANGELOG.
