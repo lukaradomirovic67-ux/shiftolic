@@ -1,0 +1,10 @@
+{"page": "Our Work (6aba6bc07d6279b4b56176fe)", "savedAt": "2026-12-02", "note": "Designer state of section.ow-numbers before it became a component (includes the team's unpublished edits). Read with data_element_tool.",
+ "section": {"id": "cc9c7a54-c198-b610-89f8-cffb128e7d7e", "classes": ["ow-numbers"], "tag": "section", "attributes": {"data-ow-rings": ""}},
+ "heading": {"id": "cc9c7a54-c198-b610-89f8-cffb128e7d66", "classes": ["heading-style-h2", "text-color-white", "text-align-center", "z-index-2"], "text": "What our work <br> made possible"},
+ "images": [{"id": "44d9e626-553b-89f4-7e2c-bc7ddeb3befd", "class": "ow-numbers_ring-m", "assetId": "6ad259d1282421ff9303ecd6"}, {"id": "238893a3-0cbf-b229-e164-f47ec0183c8f", "class": "ow-numbers_ring", "assetId": "6ad253f778181edbb22cb12d"}],
+ "stats": [
+  {"stat": "cc9c7a54-c198-b610-89f8-cffb128e7d6b", "classes": ["ow-stat", "is-s1"], "value_block": "4dcbef35-9f81-1277-2ec2-1abb7dfafcf4", "value": "+214%", "numbercount": {"end": "214", "duration": "1800"}, "label_block": "cc9c7a54-c198-b610-89f8-cffb128e7d6a", "label": "More demo requests"},
+  {"stat": "cc9c7a54-c198-b610-89f8-cffb128e7d70", "classes": ["ow-stat", "is-s2"], "value_block": "947e9fb2-776a-c013-8493-676c9c5a7d1c", "value": "5", "numbercount": {"end": "5", "duration": "1600"}, "label_block": "cc9c7a54-c198-b610-89f8-cffb128e7d6f", "label": "PageSpeed score"},
+  {"stat": "cc9c7a54-c198-b610-89f8-cffb128e7d75", "classes": ["ow-stat", "is-s3"], "value_block": "4b65b65d-01b2-d855-353e-306d76431d4a", "value": "92%", "numbercount": {"end": "16", "duration": "1600"}, "label_block": "cc9c7a54-c198-b610-89f8-cffb128e7d74", "label": "Clients who stay"},
+  {"stat": "cc9c7a54-c198-b610-89f8-cffb128e7d7a", "classes": ["ow-stat", "is-s4"], "value_block": "f3ca81b8-8a7c-dc1c-dd40-9e05e1457723", "value": "14", "numbercount": {"end": "14", "duration": "1200"}, "label_block": "cc9c7a54-c198-b610-89f8-cffb128e7d79", "label": "Days to launch"}],
+ "published_staging_before": "Measured after launch, not before. / +214% More demo requests / 98 PageSpeed score / 92% Clients who stay / 14 Days to launch (see published-our-work-before.html)"}

@@ -1,0 +1,50 @@
+{
+ "390": {
+  "nrOn": true,
+  "heading": "What our work made possible",
+  "headingHTML": "What our work <br>made possible",
+  "native": [
+   "16x | Engagement growth",
+   "$47M | Series A raised",
+   "14 | Days to launch",
+   "5 | Regions on one site"
+  ],
+  "labs": [
+   "16xEngagement growth",
+   "$47MSeries A raised",
+   "14Days to launch",
+   "5Regions on one site"
+  ],
+  "list": [
+   "16x | Engagement growth",
+   "$47M | Series A raised",
+   "14 | Days to launch",
+   "5 | Regions on one site"
+  ],
+  "errs": []
+ },
+ "1440": {
+  "nrOn": true,
+  "heading": "What our work\nmade possible",
+  "headingHTML": "What our work <br>made possible",
+  "native": [
+   "16x | Engagement growth",
+   "$47M | Series A raised",
+   "14 | Days to launch",
+   "5 | Regions on one site"
+  ],
+  "labs": [
+   "16x | Engagement growth",
+   "$47M | Series A raised",
+   "14 | Days to launch",
+   "5 | Regions on one site"
+  ],
+  "list": [
+   "16xEngagement growth",
+   "$47MSeries A raised",
+   "14Days to launch",
+   "5Regions on one site"
+  ],
+  "errs": []
+ }
+}

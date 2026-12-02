@@ -3,6 +3,18 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 02.12.2026: Our Work, sekcija sa brojkama: nov copy (objavljeno na staging)
+Tvoj copy: „16x / Engagement growth“, „$47M / Series A raised“, „14 / Days to launch“, „5 / Regions on one site“. Naslov „What our work made possible“ je timov (Designer). Rezerva: `backup/ow-numbers-component-2026-12-02/` (stanje u Designer-u i objavljena stranica pre).
+
+- Brojke i oznake su upisane u 4 bloka `ow-stat` (vrednosti u `ow-stat_value`, oznake u `ow-stat_label`, iste klase).
+- Stari blokovi vrednosti su imali Finsweet brojač (`fs-numbercount`). Zamenjeni su običnim tekstom, jer prstenove crta skripta stranice: ona čita ceo tekst vrednosti (npr. „$47M“) i sama broji samo broj. Finsweet brojač se tu nije video, jer su ti blokovi sakriveni dok prstenovi rade.
+- Sekcija je na kratko bila pretvorena u komponentu „Our Work Numbers“ sa poljima. Na tvoje „ne pravi je kao komponentu samo izmeni ovaj copy ipak“ vraćena je u obične elemente, a prazna komponenta (0 upotreba) je uklonjena.
+- Provereno na objavljenom stagingu:
+  - desktop: prstenovi pokazuju 16x, $47M, 14 i 5 sa novim oznakama;
+  - telefon: lista ispod prstenova pokazuje iste vrednosti;
+  - JS grešaka nema.
+  - Snimak: `notes/ow-numbers-komponenta-2026-12-02/shots/`.
+
 ## 29.11.2026: Our Work slider, novi Shiftolic video (objavljeno na staging)
 Tvoj novi video (Drive, ubačen kroz draft stranicu „Slider videos“). Rezerva: `backup/shiftolic-slider-video-2026-11-29/cms-before.json`.
 
