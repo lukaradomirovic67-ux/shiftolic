@@ -3,6 +3,28 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 02.12.2026: Hero sekcije na Services i 4 stranice usluga: više nisu komponente (objavljeno na staging)
+Tvoje „hero sekcije na services stranicama pretvori u obične sekcije da ne budu komponente“. Rezerva: `backup/services-hero-unlink-2026-12-02/` (objavljeni HTML 5 stranica, izračunati stilovi pre, sve vrednosti polja i varijanta po stranici, auto klase pre brisanja).
+
+- Pet instanci je odvezano (unlink) i sada su obične sekcije sa istim elementima, tekstom, linkovima i SVG oblicima:
+  - Services (`/services`), ranije „Services Overview Hero“;
+  - Design & Development, Webflow Development, SEO & AEO i Growth, ranije „Service Hero“ sa varijantama Launch/Build/SEO/Plus.
+- Boje varijanti su sada obične combo klase:
+  - Webflow Development: `is-build`;
+  - SEO & AEO: `is-seo`;
+  - Growth: `is-plus`.
+  
+  Klase su na `svc-hero`, `svc-hero_pill`, `svc-btn` i `svc-hero_highlight`. Design & Development ima osnovne boje i `svc-hero_content is-wide` (šira kolona, kao u Launch varijanti).
+- Nove klase: `svc-hero_highlight.is-build` / `.is-plus` / `.is-seo`, sa istim gradijentima kao u varijantama. Ostale `is-*` klase su već postojale.
+- Webflow je pri odvezivanju napravio 80 auto klasa („Build“, „Build 2“ … „Plus 20“, po jednu na element). Svaki element je vraćen na čiste klase, a tih 80 auto klasa je obrisano. Nijedna nije imala hover ni breakpoint stil; spisak je u `auto-combos-before-remove.json`. Plus 12 i 13 nisu u spisku, jer je upit bio skraćen; to su prazne klase na `svc-hero_text` i H1.
+- Komponente „Service Hero“ i „Services Overview Hero“ (0 upotreba) uklonjene su iz liste komponenti. Napravljene su tokom našeg rada, nisu postojale na početku.
+- Provera (`notes/services-hero-unlink-2026-12-02/computed.js`, 5 stranica × 1440/768/390):
+  - izračunati stilovi svih elemenata u hero sekciji (boje, pozadine, veličine, razmaci, SVG putanje, tekst, linkovi) isti su kao pre;
+  - razlikuju se samo imena klasa (`is-*` umesto `w-variant-…`);
+  - JS grešaka nema;
+  - u objavljenom CSS-u nema auto klasa, a u hero sekcijama nema `w-variant`.
+- Za vreme rada tim je u Designer-u promenio podnaslov na Growth: „We keep your site moving as fast as your team.“ → „An embedded team that improves your website every month, so it keeps bringing in results while you focus on the business.“ Zato je taj blok u završnoj proveri viši za jedan red. To nije deo ove izmene i nije dirano.
+
 ## 02.12.2026: Our Work, sekcija sa brojkama: brojke se više ne broje (objavljeno na staging)
 Tvoje „brojevi se i dalje broje, ne želim to u ovoj sekciji“. Rezerva: `backup/ow-numbers-no-count-2026-12-02/our-work-footer-before.html`.
 

@@ -1,0 +1,685 @@
+{
+ "savedAt": "2026-12-02",
+ "note": "Auto combo classes Webflow created when the Service Hero instances were unlinked (one per element, named after the variant). Removed after the elements got their clean classes; none had hover or breakpoint styles.",
+ "styles": [
+  {
+   "name": "Build 11",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e0",
+   "selector": ".hero_pill-text.build-11",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 12",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e1",
+   "selector": ".svc-hero_text.build-12",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 13",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e2",
+   "selector": ".heading-style-h1.text-color-white.text-align-center.build-13",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 14",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e3",
+   "selector": ".text-gradient.build-14",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 15",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e4",
+   "selector": ".svc-hero_highlight.build-15",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-image": "linear-gradient(0deg, #9fb4f2 0%, #ffffff 72%)"
+     }
+    }
+   }
+  },
+  {
+   "name": "Build 16",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e5",
+   "selector": ".svc-hero_sub.build-16",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 17",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e6",
+   "selector": ".svc-hero_btns.build-17",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4d6",
+   "selector": ".svc-hero.build",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-color": "#11152b",
+      "background-image": "repeating-linear-gradient(#0000001a 0 1px, #0000 1px 9px), linear-gradient(175deg, #1f2748 5%, #161c35 26%, #10152a 52%, #0c1020 95%)"
+     }
+    }
+   }
+  },
+  {
+   "name": "Build 18",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e7",
+   "selector": ".svc-btn.build-18",
+   "properties": {
+    "base": {
+     "properties": {
+      "color": "#111927"
+     }
+    }
+   }
+  },
+  {
+   "name": "Build 2",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4d7",
+   "selector": ".svc-hero_shapes.build-2",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 19",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e8",
+   "selector": ".button_icon.build-19",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 3",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4d8",
+   "selector": ".svc-hero_shape.build-3",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 20",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4e9",
+   "selector": ".svc-btn-outline.build-20",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 4",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4d9",
+   "selector": ".svc-hero_shape.build-4",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 5",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4da",
+   "selector": ".svc-hero_shape.build-5",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 6",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4db",
+   "selector": ".padding-global.is-wide.build-6",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 7",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4dc",
+   "selector": ".container-large.build-7",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 8",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4dd",
+   "selector": ".svc-hero_content.build-8",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Build 9",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4de",
+   "selector": ".svc-hero_pill.build-9",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-color": "#0d1928"
+     }
+    }
+   }
+  },
+  {
+   "name": "Build 10",
+   "id": "fd60b458-5d6a-e484-b4c4-ec9eb87aa4df",
+   "selector": ".hero_pill-icon.build-10",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 11",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826ca",
+   "selector": ".hero_pill-text.launch-11",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 12",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826cb",
+   "selector": ".svc-hero_text.launch-12",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 13",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826cc",
+   "selector": ".heading-style-h1.text-color-white.text-align-center.launch-13",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 14",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826cd",
+   "selector": ".text-gradient.launch-14",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 15",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826ce",
+   "selector": ".svc-hero_highlight.launch-15",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 16",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826cf",
+   "selector": ".svc-hero_sub.launch-16",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 17",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826d0",
+   "selector": ".svc-hero_btns.launch-17",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c0",
+   "selector": ".svc-hero.launch",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 18",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826d1",
+   "selector": ".svc-btn.launch-18",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 2",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c1",
+   "selector": ".svc-hero_shapes.launch-2",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 19",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826d2",
+   "selector": ".button_icon.launch-19",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 3",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c2",
+   "selector": ".svc-hero_shape.launch-3",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 20",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826d3",
+   "selector": ".svc-btn-outline.launch-20",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 4",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c3",
+   "selector": ".svc-hero_shape.launch-4",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 5",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c4",
+   "selector": ".svc-hero_shape.launch-5",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 6",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c5",
+   "selector": ".padding-global.is-wide.launch-6",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 7",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c6",
+   "selector": ".container-large.launch-7",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 8",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c7",
+   "selector": ".svc-hero_content.launch-8",
+   "properties": {
+    "base": {
+     "properties": {
+      "max-width": "62.5rem"
+     }
+    }
+   }
+  },
+  {
+   "name": "Launch 9",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c8",
+   "selector": ".svc-hero_pill.launch-9",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Launch 10",
+   "id": "6c34f501-02e2-3327-501f-13b9df7826c9",
+   "selector": ".hero_pill-icon.launch-10",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO",
+   "id": "65caff08-0f89-0890-1629-002f5995d197",
+   "selector": ".svc-hero.seo",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-color": "#3f250c",
+      "background-image": "repeating-linear-gradient(#0000001a 0 1px, #0000 1px 9px), linear-gradient(175deg, #5c3916 5%, #462a0d 26%, #372009 52%, #2f1b08 95%)"
+     }
+    }
+   }
+  },
+  {
+   "name": "SEO 2",
+   "id": "65caff08-0f89-0890-1629-002f5995d198",
+   "selector": ".svc-hero_shapes.seo-2",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 20",
+   "id": "65caff08-0f89-0890-1629-002f5995d1aa",
+   "selector": ".svc-btn-outline.seo-20",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 3",
+   "id": "65caff08-0f89-0890-1629-002f5995d199",
+   "selector": ".svc-hero_shape.seo-3",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 4",
+   "id": "65caff08-0f89-0890-1629-002f5995d19a",
+   "selector": ".svc-hero_shape.seo-4",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 5",
+   "id": "65caff08-0f89-0890-1629-002f5995d19b",
+   "selector": ".svc-hero_shape.seo-5",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 6",
+   "id": "65caff08-0f89-0890-1629-002f5995d19c",
+   "selector": ".padding-global.is-wide.seo-6",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 7",
+   "id": "65caff08-0f89-0890-1629-002f5995d19d",
+   "selector": ".container-large.seo-7",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 8",
+   "id": "65caff08-0f89-0890-1629-002f5995d19e",
+   "selector": ".svc-hero_content.seo-8",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 9",
+   "id": "65caff08-0f89-0890-1629-002f5995d19f",
+   "selector": ".svc-hero_pill.seo-9",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-color": "#321f0d"
+     }
+    }
+   }
+  },
+  {
+   "name": "SEO 10",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a0",
+   "selector": ".hero_pill-icon.seo-10",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 11",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a1",
+   "selector": ".hero_pill-text.seo-11",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 12",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a2",
+   "selector": ".svc-hero_text.seo-12",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 13",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a3",
+   "selector": ".heading-style-h1.text-color-white.text-align-center.seo-13",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 14",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a4",
+   "selector": ".text-gradient.seo-14",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 15",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a5",
+   "selector": ".svc-hero_highlight.seo-15",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-image": "linear-gradient(0deg, #f2c27d 0%, #ffffff 72%)"
+     }
+    }
+   }
+  },
+  {
+   "name": "SEO 16",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a6",
+   "selector": ".svc-hero_sub.seo-16",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 17",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a7",
+   "selector": ".svc-hero_btns.seo-17",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "SEO 18",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a8",
+   "selector": ".svc-btn.seo-18",
+   "properties": {
+    "base": {
+     "properties": {
+      "color": "#321f0d"
+     }
+    }
+   }
+  },
+  {
+   "name": "SEO 19",
+   "id": "65caff08-0f89-0890-1629-002f5995d1a9",
+   "selector": ".button_icon.seo-19",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 14",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2ca",
+   "selector": ".text-gradient.plus-14",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 15",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2cb",
+   "selector": ".svc-hero_highlight.plus-15",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-image": "linear-gradient(0deg, #da2a90 0%, #ffffff 72%)"
+     }
+    }
+   }
+  },
+  {
+   "name": "Plus 16",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2cc",
+   "selector": ".svc-hero_sub.plus-16",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 17",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2cd",
+   "selector": ".svc-hero_btns.plus-17",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2bd",
+   "selector": ".svc-hero.plus",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-color": "#350521",
+      "background-image": "repeating-linear-gradient(#0000001a 0 1px, #0000 1px 9px), linear-gradient(175deg, #511237 5%, #3f0928 26%, #32051f 52%, #280418 95%)"
+     }
+    }
+   }
+  },
+  {
+   "name": "Plus 18",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2ce",
+   "selector": ".svc-btn.plus-18",
+   "properties": {
+    "base": {
+     "properties": {
+      "color": "#66023c"
+     }
+    }
+   }
+  },
+  {
+   "name": "Plus 2",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2be",
+   "selector": ".svc-hero_shapes.plus-2",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 19",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2cf",
+   "selector": ".button_icon.plus-19",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 3",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2bf",
+   "selector": ".svc-hero_shape.plus-3",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 20",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2d0",
+   "selector": ".svc-btn-outline.plus-20",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 4",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c0",
+   "selector": ".svc-hero_shape.plus-4",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 5",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c1",
+   "selector": ".svc-hero_shape.plus-5",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 6",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c2",
+   "selector": ".padding-global.is-wide.plus-6",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 7",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c3",
+   "selector": ".container-large.plus-7",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 8",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c4",
+   "selector": ".svc-hero_content.plus-8",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 9",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c5",
+   "selector": ".svc-hero_pill.plus-9",
+   "properties": {
+    "base": {
+     "properties": {
+      "background-color": "#0d1928"
+     }
+    }
+   }
+  },
+  {
+   "name": "Plus 10",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c6",
+   "selector": ".hero_pill-icon.plus-10",
+   "properties": {
+    "base": {}
+   }
+  },
+  {
+   "name": "Plus 11",
+   "id": "b621ac29-2b00-c806-0b97-c078cac1a2c7",
+   "selector": ".hero_pill-text.plus-11",
+   "properties": {
+    "base": {}
+   }
+  }
+ ]
+}
