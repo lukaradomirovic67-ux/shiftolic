@@ -3,6 +3,15 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 02.12.2026: Our Work, sekcija sa brojkama: brojke se više ne broje (objavljeno na staging)
+Tvoje „brojevi se i dalje broje, ne želim to u ovoj sekciji“. Rezerva: `backup/ow-numbers-no-count-2026-12-02/our-work-footer-before.html`.
+
+- Brojanje (od 0 do vrednosti) radila je skripta za prstenove u footer kodu Our Work stranice, ne Finsweet. U njoj je funkcija `count` sada jedan red: upisuje vrednost kako je napisana u Designer-u (16x, $47M, 14, 5). Uklonjene su i pomoćne funkcije za brojanje (`parse`, `show`).
+- Prstenovi, linije i oznake se i dalje crtaju i pojavljuju pri skrolovanju kao pre; samo broj stoji od početka.
+- U istom kodu ispravljen je komentar „(fs-list + fs-numbercount)“ → „(fs-list)“.
+- Kod: Page settings → Our Work → Custom code → Footer, izvor `webflow-assets/site-code/our-work-page-footer.html`. Upisan footer je znak po znak isti kao fajl.
+- Provereno pre upisa (izmenjen kod samo u pregledaču) i posle objave: tokom skrolovanja kroz sekciju na desktopu i telefonu vide se samo konačne vrednosti, bez međuvrednosti; JS grešaka nema.
+
 ## 02.12.2026: Finsweet brojači uklonjeni (provera)
 Tvoje „ukloni finsweet brojače“.
 
