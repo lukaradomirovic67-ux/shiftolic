@@ -3,6 +3,16 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 02.12.2026: Finsweet brojači uklonjeni (provera)
+Tvoje „ukloni finsweet brojače“.
+
+- Jedini Finsweet brojači (`fs-numbercount`) bili su u Our Work sekciji sa brojkama. Uklonjeni su pri današnjoj izmeni copy-ja (vrednosti su sada običan tekst; prstenove i brojanje radi skripta stranice).
+- Provereno:
+  - objavljeni sajt (44 adrese): 0 elemenata sa `fs-numbercount`;
+  - Designer: Our Work i draft stranice (Webflow Integrations, Style Guide): 0;
+  - na Our Work se modul za brojanje (`@finsweet/attributes` → `numbercount`) više ne učitava, učitava se samo List filter (`fs-list`) za filtere „Every site we shipped“.
+- U footer kodu Our Work ostao je komentar „(fs-list + fs-numbercount)“. To je samo komentar, ne učitava ništa; ispravlja se pri sledećoj izmeni koda te stranice.
+
 ## 02.12.2026: Our Work, sekcija sa brojkama: nov copy (objavljeno na staging)
 Tvoj copy: „16x / Engagement growth“, „$47M / Series A raised“, „14 / Days to launch“, „5 / Regions on one site“. Naslov „What our work made possible“ je timov (Designer). Rezerva: `backup/ow-numbers-component-2026-12-02/` (stanje u Designer-u i objavljena stranica pre).
 
