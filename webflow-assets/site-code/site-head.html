@@ -1,3 +1,21 @@
+<!-- Nues: cookie consent, part 1 of 2 (part 2 is at the end of the site footer code). Runs before the Webflow GA4 integration.
+     Google Consent Mode v2: ad storage is always denied; analytics storage is granted only when the visitor's saved choice
+     (cookie nues_consent, 12 months) allows it. Without a saved choice GA4 stays off until the footer code knows the region:
+     EU/EEA/UK/CH or unknown country → off until "Accept"; elsewhere → on, unless the browser sends Global Privacy Control. -->
+<script>
+(function () {
+  var w = window, ID = 'G-NNTMD9FV5D';
+  w.dataLayer = w.dataLayer || [];
+  w.gtag = w.gtag || function () { w.dataLayer.push(arguments); };
+  var m = /(?:^|;\s*)nues_consent=([^;]*)/.exec(document.cookie);
+  var saved = m ? /^analytics=([01])\|v1\|/.exec(decodeURIComponent(m[1])) : null;
+  var on = !!saved && saved[1] === '1';
+  w.nuesConsent = { saved: !!saved, analytics: on };
+  w.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: on ? 'granted' : 'denied' });
+  if (!on) w['ga-disable-' + ID] = true;
+})();
+</script>
+
 <!-- Nues: pages open and reload at the top. On a fresh visit, or a reload / back visit to a page that was left at the top,
      the browser's scroll restoration and any scroll the page makes on its own while loading are ignored until the visitor scrolls.
      A reload or back visit from further down the page still returns to where the visitor was. Links with a #hash are left alone. -->

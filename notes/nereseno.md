@@ -24,7 +24,7 @@ Tvoja odluka: „to sve posle copy-ja i launcha može, ove tri tačke“.
 
 1. **llms.txt:** predlog je u `notes/llms-txt-predlog-2026-11-18.txt`. Postavlja se posle konačnog copy-ja.
 2. **FAQPage schema na 6 stranica** (Services, 4 servisne, Pricing): čeka da tim potvrdi 4 FAQ odgovora (vidi niže, „FAQ odgovori su i dalje nacrt“).
-3. **Datum „Last updated“ na Privacy i Terms:** na stranicama piše Oct 19, 2026, a Privacy je posle toga menjan (Cookies sekcija, Cal.com 22.11.). Novi datum ide u tekst i u schema (`dateModified`) pri lansiranju.
+3. **Datum „Last updated“ na Privacy i Terms:** na stranicama piše Oct 19, 2026, a Privacy je posle toga menjan (Cookies sekcija, Cal.com 22.11., link ka Cookie Policy 04.12.). Novi datum ide u tekst i u schema (`dateModified`) pri lansiranju.
 
 ## Case hero: snimci ostaju sa fade-in animacijom (23.11.2026)
 Tvoja odluka: „Ostavi fade“. Na Ballerine-u i Shiftolic-u LCP je srednji snimak, koji Chrome računa tek na kraju fade-a: ~3,0 s na telefonu. Bez fade-a bi bilo 1,8–2,0 s. Naslov u hero-u je od 23.11. bez fade-a (samo klizanje), po tvom izboru.
@@ -48,6 +48,6 @@ Tvoja odluka: „neka ostane tako pa ćemo to menjati“.
 
 ## Preskočeno 20.11.2026 (tvoja odluka)
 - ~~**Dupli GA4**~~: rešeno 22.11. (tvoje „Da, ukloni“). GA4 se učitava jednom, preko Webflow integracije; kod u Head je uklonjen.
-- **Cookie banner i Consent Mode**: GA4 i Google fontovi se učitavaju pre pristanka (firma u EU). Nema bannera.
+- ~~**Cookie banner i Consent Mode**~~: urađeno 04.12. na stagingu (tvoje „sve sto ti predlazes primenjuj“): banner po regionu, „Cookie settings“ na svim stranicama, Google Consent Mode v2 i stranica Cookie Policy. Google fontovi su sa našeg servera od 25.11. Tekstovi čekaju tvoje odobrenje i pravni pregled; detalji u CHANGELOG-u 04.12.
 - **Pricing, tabela „How we compare“**: u koloni Nues, red „What you pay“, piše „A team shared across clients“ (tekst iz kolone za agenciju). Ostaje, uz kalkulator preporuke i „Change orders $0“ („nemoj to dirati“).
 - **Geist sa našeg servera**: ne radi se (odluka od 13.11., potvrđeno 20.11.).

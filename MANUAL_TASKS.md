@@ -4,6 +4,16 @@ Ažurirano: 10.11.2026 (faza 0). Webflow API na ovom planu ne može: 301 preusme
 greška `not_enterprise_plan_site`), sitemap kontrole po stranici (403) i podešavanja sajta (global canonical, auto sitemap).
 Putanje u meniju proverite u trenutnom Webflow interfejsu. Nazivi se ponekad menjaju.
 
+## Cookie banner i Cookie settings (04.12.2026)
+Napravljeno na stagingu. Detalji u CHANGELOG-u 04.12.
+- **Tekst na odobrenje, pa pravni pregled pre lansiranja**: banner (EU i SAD), prozor „Cookie settings“, stranica Cookie Policy i rečenica u Privacy Policy. Copy nije finalan.
+- **Izgled (Pajo)**: banner i prozor su na dnu komponente Footer (`cookie-banner_component`, `cookie-modal_component`), pa važe na svim stranicama.
+  - Obe klase imaju `display: none`, a kod ih prikazuje. Da bi ih video u Designer-u, privremeno stavi `display: block` (banner) ili `flex` (prozor), pa vrati na `none` pre objave.
+  - Ne brisati i ne menjati atribute `data-cookie` i `data-cookie-region` na elementima. Po njima radi kod.
+  - Dugmad su `<button>` elementi; klase `cookie-button` i `cookie-button is-primary` mogu da se menjaju slobodno.
+- **Posle prelaska na pravi domen**: jednom proveriti banner iz EU i iz SAD (Claude može Playwright-om). Prepoznavanje zemlje (`/cdn-cgi/trace`) već radi i na www.nues.agency.
+- **Novi alat koji postavlja kolačiće** (Hotjar, LinkedIn ili Meta piksel, chat…): mora da ide kroz pristanak i u Cookie Policy. GA4 ostaje u Webflow integraciji; ako se ikad prebaci na Google Tag Manager, kod za pristanak treba prilagoditi.
+
 ## Lead tabela za Let's talk formu (proba, 21.11.2026)
 Na luka@nues.agency nalogu, jednom (oko 5 minuta). Ceo kod je u `webflow-assets/lead-capture/leads-apps-script.gs`.
 1. Otvoriti novu Google tabelu (sheets.new), nazvati je „Nues Leads (test)“.

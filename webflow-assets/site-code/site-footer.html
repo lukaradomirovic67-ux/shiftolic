@@ -793,3 +793,156 @@ document.addEventListener('DOMContentLoaded', function () {
 /* Deployed (minified) as a11y-fixes.min.js; readable source a11y-fixes.js. */
 (function(){var D=matchMedia('(min-width: 992px) and (hover: hover)'),R=['aria-haspopup','aria-controls','aria-expanded'],g=(e,k)=>e.getAttribute(k),s=(e,k,v)=>{if(g(e,k)!==v)e.setAttribute(k,v);},x=(e,k)=>e.removeAttribute(k);function N(){document.querySelectorAll('.navbar2_dropdwn-toggle.w-dropdown-toggle').forEach((t)=>{var a=t.querySelector('.navbar2_toggle-link');if(!a)return;t._c=t._c||g(t,'aria-controls');function P(){var o=t.classList.contains('w--open')?'true':'false';if(D.matches){x(t,'role');s(t,'tabindex','-1');R.forEach((k)=>x(t,k));x(a,'role');if(!a.hasAttribute('href')&&a.dataset.nh)s(a,'href',a.dataset.nh);x(a,'tabindex');s(a,'aria-haspopup','menu');if(t._c)s(a,'aria-controls',t._c);s(a,'aria-expanded',o);}else{s(t,'role','button');s(t,'tabindex','0');s(t,'aria-haspopup','menu');if(t._c)s(t,'aria-controls',t._c);s(t,'aria-expanded',o);R.forEach((k)=>x(a,k));if(a.hasAttribute('href')){a.dataset.nh=g(a,'href');x(a,'href');}s(a,'role','none');x(a,'tabindex');}}P();if(!t._a){t._a=1;new MutationObserver(P).observe(t,{attributes:true,attributeFilter:['role','tabindex','class'].concat(R)});t.addEventListener('focus',()=>{if(D.matches)a.focus({preventScroll:true});});}});}function G(){document.querySelectorAll('[data-project-gallery] .home-projects_screen-frame[role="button"]').forEach((f)=>['role','tabindex','aria-label'].forEach((k)=>x(f,k)));}function U(){N();G();}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(U,0));else setTimeout(U,0);addEventListener('load',U);if(D.addEventListener)D.addEventListener('change',U);})();
 </script>
+
+<!-- Nues: cookie consent, part 2 of 2 (part 1 is at the top of the site head code). Shows the banner by region, runs the
+     "Cookie settings" window and saves the choice for 12 months (cookie nues_consent). Elements are in the Footer component,
+     marked with data-cookie="…" (banner, modal, dialog, open-settings, accept, decline, ok, save, close, toggle-analytics)
+     and data-cookie-region="eu|us" for the text and buttons that only one banner shows.
+     Region: Cloudflare /cdn-cgi/trace on our own domain. EU/EEA/UK/CH, unknown country or no answer → "eu" banner
+     (Accept / Decline / Settings), GA4 off until Accept. Elsewhere → "us" notice (OK / Settings), shown once, GA4 on unless the
+     browser sends Global Privacy Control. Turning analytics off deletes the Google Analytics cookies. -->
+<script>
+(function () {
+  var w = window, d = document, ID = 'G-NNTMD9FV5D';
+  var EU = ' AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH ';
+  var state = w.nuesConsent || { saved: false, analytics: false };
+  var gaOn = state.analytics, pending = false, lastFocus = null, bodyOverflow = '';
+  var banner, modal, dialog, toggle;
+  function gtag() { (w.dataLayer = w.dataLayer || []).push(arguments); }
+
+  function save(on) {
+    var v = 'analytics=' + (on ? 1 : 0) + '|v1|' + new Date().toISOString().slice(0, 10);
+    d.cookie = 'nues_consent=' + encodeURIComponent(v) + '; path=/; max-age=31536000; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
+    state.saved = true;
+  }
+  function clearGa() {
+    var host = location.hostname.split('.');
+    d.cookie.split(/;\s*/).forEach(function (c) {
+      var n = c.split('=')[0];
+      if (n !== '_ga' && n.indexOf('_ga_') !== 0 && n !== '_gid' && n.indexOf('_gat') !== 0) return;
+      d.cookie = n + '=; path=/; max-age=0';
+      for (var i = 0; i < host.length - 1; i++) d.cookie = n + '=; path=/; max-age=0; domain=.' + host.slice(i).join('.');
+    });
+  }
+  function enable() {
+    if (gaOn) return;
+    gaOn = true;
+    w['ga-disable-' + ID] = false;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    // If gtag.js already ran the integration's config while GA4 was off, that page view was dropped: send it now.
+    if (w.google_tag_manager && w.google_tag_manager[ID]) gtag('event', 'page_view');
+  }
+  function disable() {
+    if (gaOn) gtag('consent', 'update', { analytics_storage: 'denied' });
+    gaOn = false;
+    w['ga-disable-' + ID] = true;
+    clearGa();
+  }
+
+  // Region from Cloudflare, kept for the browser session. No answer within 3 s → "eu" (not kept).
+  function region(done) {
+    var r = null, finished = false;
+    try { r = sessionStorage.getItem('nues-region'); } catch (e) {}
+    if (r === 'eu' || r === 'us') return done(r);
+    function finish(value, keep) {
+      if (finished) return;
+      finished = true;
+      if (keep) try { sessionStorage.setItem('nues-region', value); } catch (e) {}
+      done(value);
+    }
+    setTimeout(function () { finish('eu'); }, 3000);
+    if (!w.fetch) return finish('eu');
+    fetch('/cdn-cgi/trace', { cache: 'no-store', credentials: 'omit' })
+      .then(function (res) { return res.ok ? res.text() : ''; })
+      .then(function (t) {
+        var m = /(?:^|\n)loc=([A-Z]{2})\b/.exec(t);
+        if (!m || m[1] === 'XX' || m[1] === 'T1') return finish('eu', !!m);
+        finish(EU.indexOf(' ' + m[1] + ' ') > -1 ? 'eu' : 'us', true);
+      })
+      .catch(function () { finish('eu'); });
+  }
+
+  function showBanner(r) {
+    if (!banner) return;
+    banner.querySelectorAll('[data-cookie-region]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-cookie-region') === r ? '' : 'none';
+    });
+    banner.style.display = 'block';
+  }
+  function hideBanner() { if (banner) banner.style.display = 'none'; }
+
+  function setToggle(on) {
+    pending = on;
+    if (!toggle) return;
+    toggle.setAttribute('aria-checked', on ? 'true' : 'false');
+    toggle.classList.toggle('is-on', on);
+    if (toggle.firstElementChild) toggle.firstElementChild.classList.toggle('is-on', on);
+  }
+  function openModal() {
+    if (!modal || modal.style.display === 'flex') return;
+    lastFocus = d.activeElement;
+    setToggle(gaOn);
+    modal.style.display = 'flex';
+    bodyOverflow = d.body.style.overflow;
+    d.body.style.overflow = 'hidden';
+    (dialog || modal).focus();
+  }
+  function closeModal() {
+    if (!modal || modal.style.display !== 'flex') return;
+    modal.style.display = 'none';
+    d.body.style.overflow = bodyOverflow;
+    if (lastFocus && lastFocus.focus && lastFocus.offsetParent !== null) lastFocus.focus();
+  }
+  function choose(on) {
+    if (on) enable(); else disable();
+    save(on);
+    hideBanner();
+    closeModal();
+  }
+
+  function init() {
+    banner = d.querySelector('[data-cookie="banner"]');
+    modal = d.querySelector('[data-cookie="modal"]');
+    dialog = modal && modal.querySelector('[data-cookie="dialog"]');
+    toggle = modal && modal.querySelector('[data-cookie="toggle-analytics"]');
+    d.querySelectorAll('button[data-cookie]').forEach(function (b) { b.type = 'button'; });
+    if (dialog) dialog.setAttribute('tabindex', '-1');
+
+    d.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('button[data-cookie], a[data-cookie]');
+      if (!b) return;
+      var a = b.getAttribute('data-cookie');
+      if (a === 'open-settings') { e.preventDefault(); openModal(); }
+      else if (a === 'toggle-analytics') setToggle(!pending);
+      else if (a === 'close') closeModal();
+      else if (a === 'accept') choose(true);
+      else if (a === 'decline') choose(false);
+      else if (a === 'save') choose(pending);
+      else if (a === 'ok') choose(gaOn);
+    });
+    if (modal) {
+      modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+      modal.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
+        if (e.key !== 'Tab') return;
+        var f = [].filter.call(modal.querySelectorAll('a[href], button'), function (el) { return el.offsetParent !== null; });
+        if (!f.length) return;
+        var first = f[0], last = f[f.length - 1], at = d.activeElement;
+        if (e.shiftKey && (at === first || at === dialog)) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && at === last) { e.preventDefault(); first.focus(); }
+      });
+    }
+
+    if (state.saved) return;
+    region(function (r) {
+      if (state.saved) return; // the visitor chose in Cookie settings while we waited
+      if (r === 'us') {
+        if (!navigator.globalPrivacyControl) enable();
+        if (banner) save(gaOn); // the notice is shown once: the default is kept, OK or Settings can change it
+      }
+      showBanner(r);
+    });
+  }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
