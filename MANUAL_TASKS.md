@@ -46,8 +46,7 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
 ## Pri lansiranju (domen se sada NE povezuje)
 1. ~~**Plaćeni site plan.**~~ **Kupljen 04.12.2026.** Provereno na stagingu: sitemap.xml postoji, bedža „Made in Webflow“ nema, robots.txt na webflow.io je i dalje `Disallow: /`.
    - **Forme (Site settings → Forms):** od 04.12. prijave sa svih formi idu na hello@nues.agency (podesio Luka). Ostaje: jedna probna prijava da se vidi da mejl stiže (Webflow upozorava da filteri ponekad blokiraju adrese tipa info@ i hello@) i podatak koji je plan kupljen, zbog mesečnog limita prijava.
-2. **Site settings → SEO → Global canonical tag URL**: upisati izabrani domen (QUESTIONS 7). Tek tada svaka stranica dobija
-   self-referencing canonical. Sada nijedna stranica nema canonical.
+2. ~~**Site settings → SEO → Global canonical tag URL**~~ **Urađeno 04.12.2026** (upisao Luka): `https://www.nues.agency`. Posle objave stagingu svih 44 stranica iz sitemap-a ima tačno jedan canonical, `https://www.nues.agency` + putanja.
 3. **Site settings → SEO → Sitemap**: ~~ručni sitemap~~ **rešeno 04.12.2026 na plaćenom planu**: Auto-generate sitemap ostaje **uključen**, ništa se ne lepi.
    - Ja sam kroz API isključio iz sitemap-a 5 case stranica bez studije (Biotech, Harper, Hypersonix, Intaker, LaSalle). Automatski sitemap na stagingu sada ima 44 adrese, iste kao `webflow-assets/seo/sitemap-manual.xml` (fajl ostaje samo kao rezerva).
    - Na pravom domenu Webflow sam upisuje adrese sa www.nues.agency.

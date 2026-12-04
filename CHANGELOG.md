@@ -3,6 +3,18 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Global canonical (objavljeno na staging)
+Tvoje „ajmo korak 3“. Luka je u Site settings → SEO → Global canonical URL upisao `https://www.nues.agency`; ja sam objavio staging i proverio. Webflow za ovo nema API.
+
+- Pre ovoga nijedna stranica nije imala canonical. Posle objave svih 44 stranica iz sitemap-a ima tačno jedan `<link rel="canonical">`, `https://www.nues.agency` + putanja (Home: `https://www.nues.agency`).
+- Canonical se vidi i na webflow.io, pa je provereno pre lansiranja.
+- Ostalo je provereno, nije menjano:
+  - 5 case stranica bez studije takođe imaju canonical na www i ostaju noindex;
+  - na Harper-u su dva robots meta taga (`noindex` i `noindex, follow`), oba noindex, kao i ranije;
+  - stranica 404 ima canonical na /404, što je Webflow podrazumevano.
+- robots.txt na stagingu je i dalje `Disallow: /`.
+- U dokumentu za lansiranje korak 3 je označen kao urađen.
+
 ## 04.12.2026: Plaćeni plan; sitemap bez 5 case stranica bez studije (objavljeno na staging)
 Tvoje „kupljen je plan ajde redom da pripremamo sajt za lansiranje“ i odluka od 20.11. (u sitemap-u ne idu case stranice bez studije; ako Webflow na plaćenom planu dozvoli, automatski sitemap ostaje). Rezerva: `backup/launch-prep-2026-12-04/` (status sitemap-a za Our Works pre izmene, sitemap.xml i robots.txt sa stagingu, Home HTML).
 
