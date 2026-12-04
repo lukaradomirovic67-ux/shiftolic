@@ -3,6 +3,13 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Uputstvo za Danila spojeno u dokument za lansiranje
+Tvoje „ajde update-uj dokument, i spoj ova dva u jedan“. Samo Google dokumenti, sajt nije diran. Kopije oba dokumenta pre izmene su u `backup/launch-doc-merge-2026-12-04/`.
+- Dokument za lansiranje („Nues dan lansiranja, šta je ostalo“) ima novi odeljak „7. Za Danila: Cal.com događaj na nalogu firme“ sa celim sadržajem Uputstva: nalog i događaj od 30 minuta (sa podešavanjima koja forma traži), Google Calendar i Meet po želji, tabela leadova ostaje kod Luke, šta da pošalje. Tekst je prilagođen da stoji kao odeljak, sadržaj i podešavanja su isti.
+- Stavka „Cal.com nalog firme“ u odeljku 1 sada vodi na odeljak 7 u istom dokumentu, umesto na poseban dokument.
+- Ažurirano posle današnjih koraka: uvod (plan kupljen, canonical, sitemap i 301 urađeni, šta je ostalo), napomena o redosledu odeljaka, uvod odeljka 2 (koraci 1, 3, 4 i 6 urađeni; na dan ostaju 2, 5 i 8) i korak 7 (prijave idu na hello@nues.agency, ostaje probna prijava).
+- Stari dokument „Uputstvo“ nije menjan ni obrisan.
+
 ## 04.12.2026: 11 preusmeravanja 301 (objavljeno na staging)
 Tvoje „ajde daj mi jedan po jedan da kopiram i ubacujem“. Luka je u Site settings → Publishing → 301 redirects upisao 11 redova iz `notes/301-mapa-2026-11-17.md` i MANUAL_TASKS. Pre toga sajt nije imao nijedno preusmeravanje. Ja sam objavio staging i proverio. Webflow za ovo nema API van Enterprise plana.
 
