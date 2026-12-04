@@ -3,6 +3,24 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Obrisana 2 neiskorišćena asseta iz footera; dokument za lansiranje ažuriran
+Tvoje „azuriraj dokument, obrisi iz footer-a sta je visak“.
+
+**Assets (Webflow)**
+- Obrisana su dva asseta koja su ostala posle zamene slike na kartici Estonia (unos „Footer, kartica Estonia“ niže):
+  - `6ad1220c06766dfa63541d4f`: stara slika Estonia, `footer-v2-office-raw-4.avif`;
+  - `6b121b527fed6a26db26ba57`: prvi isečak, `footer-office-tallinn.webp`.
+- Pre brisanja je provereno da ih nema ni na jednoj od 50 objavljenih stranica ni u kodu sajta.
+- Rezerva oba fajla: `backup/footer-estonia-image-2026-12-04/` (`estonia-before.avif`, `first-crop-footer-office-tallinn.webp`).
+- Nova slika (`6b121c9bb7e7b7e0cc3637b4`) nije dirana.
+
+**Google dokument „Nues dan lansiranja, šta je ostalo“** (rezerva pre izmene: `backup/launch-doc-2026-12-04/google-doc-before.json`)
+- Datum je Dec 4, 2026. Odeljak 1 se sada zove „Pre dana lansiranja“.
+- Uvod i odeljak 1: na nalog firme prelazi samo Cal.com. Danilo pravi događaj po dokumentu „Uputstvo“ (link u stavci) i šalje link, a ja menjam `data-cal-link`. Tabela leadova ostaje na luka@nues.agency, pa je stavka „Google tabela leadova na nalogu firme“ uklonjena.
+- Nova stavka u odeljku 1: odobrenje teksta cookie bannera i stranice Cookie Policy, pa pravni pregled.
+- Sitemap ima 44 adrese, umesto 43, na dva mesta (korak 4 i „Moja provera“). „Moja provera“ sada uključuje i cookie banner: iz EU i iz SAD.
+- Odeljak 5: cookie banner je skinut sa spiska „ne rade se“ i dodat u „Već urađeno“ (staging, od 04.12.).
+
 ## 04.12.2026: Cookie banner, Cookie settings i Cookie Policy (objavljeno na staging)
 Tvoje „sve sto ti predlazes primenjuj“ (Aco: besplatno, po regionu, samo GA4, settings svuda, posebna stranica). Rezerva: `backup/cookie-consent-2026-12-04/` (kod sajta pre izmene i objavljeni HTML za Home, Privacy, Terms i Let's talk). Tekstovi su nacrt na engleskom i čekaju odobrenje; copy nije finalan.
 
@@ -65,7 +83,7 @@ Tvoje „zameni ovu sliku ovde sa ovom novom, samo je cropuj i dodaj joj neki le
 - Izvoz: WebP 880×442, 34,6 KB, novi asset `6b121c9bb7e7b7e0cc3637b4` (`footer-office-tallinn-v2.webp`). Skripta je `notes/footer-estonia-image-2026-12-04/tools/make.py`.
 - Slika je zamenjena u komponenti Footer (element `83bd8c9b-6b8f-8341-258a-333ae625b340`), pa važi na svim stranicama. Alt tekst je isti: „Glass office towers in a city centre“. Klase, overlay i tekst kartice nisu dirani.
 - Provera na stagingu: nova slika je na 10/10 proverenih stranica, JS grešaka nema. Snimci footera: `posle-desktop.png` (1440) i `posle-phone.png` (390).
-- Dva asseta sada nisu nigde u upotrebi i nisu obrisana:
+- Dva asseta posle zamene nisu bila nigde u upotrebi; obrisana su istog dana, uz tvoje odobrenje (unos iznad):
   - stari `footer-v2-office-raw-4.avif`;
   - prvi isečak `footer-office-tallinn.webp` (`6b121b527fed6a26db26ba57`), u kom se na računaru videlo „…CKMANN“.
 
