@@ -3,6 +3,25 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Plaćeni plan; sitemap bez 5 case stranica bez studije (objavljeno na staging)
+Tvoje „kupljen je plan ajde redom da pripremamo sajt za lansiranje“ i odluka od 20.11. (u sitemap-u ne idu case stranice bez studije; ako Webflow na plaćenom planu dozvoli, automatski sitemap ostaje). Rezerva: `backup/launch-prep-2026-12-04/` (status sitemap-a za Our Works pre izmene, sitemap.xml i robots.txt sa stagingu, Home HTML).
+
+- Na plaćenom planu radi isključivanje pojedinačnih CMS stavki iz sitemap-a. Na starom planu to je vraćalo 403.
+- U kolekciji Our Works (`6aba6bc07d6279b4b561771c`) je isključeno „include in sitemap“ za 5 stavki:
+  - Biotech Innovations `6adbbe39ef50e14dcb9e70b3`;
+  - LaSalle Agri `6adbbe39ef50e14dcb9e70b1`;
+  - Hypersonix `6ace66976b237ad91feb51a0`;
+  - Harper `6ace6668eefb4c00ebea1f2f`;
+  - Intaker `6ace660facdd65a7260ff9f7`.
+  Ostalih 6 stavki se ne menja.
+- Sitemap na stagingu je pre izmene imao 49 adresa, a posle objave 44. Putanje su iste kao u `webflow-assets/seo/sitemap-manual.xml`.
+- Na dan lansiranja ništa se ne lepi: Auto-generate sitemap ostaje uključen.
+- Stranice tih 5 projekata i dalje rade (200), a skripta i noindex ih vode na sajt klijenta. Ništa drugo nije menjano.
+- Google dokument za lansiranje (rezerva: `backup/launch-prep-2026-12-04/google-doc-before.json`): korak 1 (plan) i korak 4 (sitemap) označeni kao urađeni; u odeljku 4 je „Ručni sitemap“ zamenjen napomenom o automatskom sitemap-u; iz uvoda odeljka 2 izbačen je sitemap sa spiska onoga što API ne može.
+- Ostale provere na stagingu posle kupovine plana:
+  - bedža „Made in Webflow“ nema (Home, Services, Blog);
+  - robots.txt je i dalje `Disallow: /`.
+
 ## 04.12.2026: Obrisana 2 neiskorišćena asseta iz footera; dokument za lansiranje ažuriran
 Tvoje „azuriraj dokument, obrisi iz footer-a sta je visak“.
 

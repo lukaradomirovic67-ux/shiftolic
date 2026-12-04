@@ -44,15 +44,14 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
   - Ostali (Resources, case stranice, Our Work): Biotech `…/6af6691dc581cc6d569fa7ed_biotech-home-full-hq-1200.webp`, LaSalle `…/6af745d7ccc5ab40a4283096_lasalle-home-full-hq-1200.webp`, Hypersonix `…/6af6691dc581cc6d569fa7fe_hypersonix-home-full-hq-1200.webp`, Harper `…/6af6691dc581cc6d569fa7e7_harper-home-full-hq-1200.webp`, Intaker `…/6af66943c046d8a6b4d8b157_intaker-home-full-v2-1200.webp`, TrakPro `…/6af6691dc581cc6d569fa7f9_trakpro-home-full-v2-1200.webp`, Veyor `…/6af6691ec581cc6d569fa824_veyor-home-full-v2-1200.avif`, Sustain `…/6af6691dc581cc6d569fa7ea_sustain-home-full-hq-1200.webp` (`…` = `https://cdn.prod.website-files.com/6aba6bc07d6279b4b5617719`)
   - Isto važi za 2 slike blog postova na Resources (polje glavne slike): `sanity-vs-webflow-share.webp` i `source-by-webflow-share.webp`.
 ## Pri lansiranju (domen se sada NE povezuje)
-1. **Plaćeni site plan.** Bez njega nema custom domena, sitemap-a ni uklanjanja „Made in Webflow“ bedža.
+1. ~~**Plaćeni site plan.**~~ **Kupljen 04.12.2026.** Provereno na stagingu: sitemap.xml postoji, bedža „Made in Webflow“ nema, robots.txt na webflow.io je i dalje `Disallow: /`.
 2. **Site settings → SEO → Global canonical tag URL**: upisati izabrani domen (QUESTIONS 7). Tek tada svaka stranica dobija
    self-referencing canonical. Sada nijedna stranica nema canonical.
-3. **Site settings → SEO → Sitemap**: tvoja odluka 20.11. (opcija a): ručni sitemap bez 5 case stranica bez studije (Biotech, Harper, Hypersonix, Intaker, LaSalle).
-   - **Auto-generate sitemap**: isključiti.
-   - U polje za sopstveni sitemap nalepiti ceo sadržaj fajla `webflow-assets/seo/sitemap-manual.xml` (43 adrese: 15 stranica, 5 case studija, 23 blog posta; stanje 28.11.2026), pa Save i Publish.
-   - Fajl koristi `https://www.nues.agency`, kao i sitemap starog sajta. Ako glavni domen bude bez www, javi mi da zamenim.
-   - **Održavanje:** svaki novi blog post ili case studija mora ručno da se doda u sitemap (javi mi i ja dopišem red).
-   - **Prvo probati bolje rešenje:** na plaćenom planu Webflow možda dozvoljava isključivanje pojedinačnih CMS stavki iz sitemap-a (20.11. na sadašnjem planu: „Site plan doesn't support sitemap indexing controls“). Ako proradi, ostaje Auto-generate uključen, a ja isključim samo tih 5 stavki. Javi mi kad pređete na plaćeni plan, pa probam.
+3. **Site settings → SEO → Sitemap**: ~~ručni sitemap~~ **rešeno 04.12.2026 na plaćenom planu**: Auto-generate sitemap ostaje **uključen**, ništa se ne lepi.
+   - Ja sam kroz API isključio iz sitemap-a 5 case stranica bez studije (Biotech, Harper, Hypersonix, Intaker, LaSalle). Automatski sitemap na stagingu sada ima 44 adrese, iste kao `webflow-assets/seo/sitemap-manual.xml` (fajl ostaje samo kao rezerva).
+   - Na pravom domenu Webflow sam upisuje adrese sa www.nues.agency.
+   - **Održavanje:** novi blog post ili case sa studijom ulazi u sitemap sam. Kad jedan od tih 5 projekata dobije studiju, javi mi: vraćam ga u sitemap i brišem njegov 301 (tačka 5).
+   - Novi projekat u Our Works **bez** studije (samo kartica) takođe sam ulazi u sitemap: javi mi da ga isključim, kao ovih 5.
 4. **Site settings → SEO → Indexing**: na webflow.io subdomenu ostaviti zabranu indeksiranja (sada `Disallow: /`, ispravno).
    Za produkciju: robots.txt koji dozvoljava indeksiranje i navodi sitemap.
 5. **Site settings → Publishing → 301 redirects**, dodati:
