@@ -45,6 +45,7 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
   - Isto važi za 2 slike blog postova na Resources (polje glavne slike): `sanity-vs-webflow-share.webp` i `source-by-webflow-share.webp`.
 ## Pri lansiranju (domen se sada NE povezuje)
 1. ~~**Plaćeni site plan.**~~ **Kupljen 04.12.2026.** Provereno na stagingu: sitemap.xml postoji, bedža „Made in Webflow“ nema, robots.txt na webflow.io je i dalje `Disallow: /`.
+   - **Forme (Site settings → Forms):** od 04.12. prijave sa svih formi idu na hello@nues.agency (podesio Luka). Ostaje: jedna probna prijava da se vidi da mejl stiže (Webflow upozorava da filteri ponekad blokiraju adrese tipa info@ i hello@) i podatak koji je plan kupljen, zbog mesečnog limita prijava.
 2. **Site settings → SEO → Global canonical tag URL**: upisati izabrani domen (QUESTIONS 7). Tek tada svaka stranica dobija
    self-referencing canonical. Sada nijedna stranica nema canonical.
 3. **Site settings → SEO → Sitemap**: ~~ručni sitemap~~ **rešeno 04.12.2026 na plaćenom planu**: Auto-generate sitemap ostaje **uključen**, ništa se ne lepi.

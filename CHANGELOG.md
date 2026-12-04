@@ -18,6 +18,7 @@ Tvoje „kupljen je plan ajde redom da pripremamo sajt za lansiranje“ i odluka
 - Na dan lansiranja ništa se ne lepi: Auto-generate sitemap ostaje uključen.
 - Stranice tih 5 projekata i dalje rade (200), a skripta i noindex ih vode na sajt klijenta. Ništa drugo nije menjano.
 - Google dokument za lansiranje (rezerva: `backup/launch-prep-2026-12-04/google-doc-before.json`): korak 1 (plan) i korak 4 (sitemap) označeni kao urađeni; u odeljku 4 je „Ručni sitemap“ zamenjen napomenom o automatskom sitemap-u; iz uvoda odeljka 2 izbačen je sitemap sa spiska onoga što API ne može.
+- Site settings → Forms (podesio Luka, ne ja): prijave sa svih formi idu na hello@nues.agency. U dokumentu za lansiranje je stavka „Webflow → Forms“ ažurirana; ostaju probna prijava i podatak o planu.
 - Ostale provere na stagingu posle kupovine plana:
   - bedža „Made in Webflow“ nema (Home, Services, Blog);
   - robots.txt je i dalje `Disallow: /`.
