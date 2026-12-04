@@ -3,6 +3,28 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: 11 preusmeravanja 301 (objavljeno na staging)
+Tvoje „ajde daj mi jedan po jedan da kopiram i ubacujem“. Luka je u Site settings → Publishing → 301 redirects upisao 11 redova iz `notes/301-mapa-2026-11-17.md` i MANUAL_TASKS. Pre toga sajt nije imao nijedno preusmeravanje. Ja sam objavio staging i proverio. Webflow za ovo nema API van Enterprise plana.
+
+| Stara adresa | Nova adresa | Na stagingu |
+|---|---|---|
+| /services/main | /services | 301 → 200 |
+| /services/nues-launch | /services/design-development | 301 → 200 |
+| /services/nues-build | /services/webflow-development | 301 → 200 |
+| /services/nues-plus | /services/growth | 301 → 200 |
+| /services/nues-seo | /services/seo-aeo | 301 → 200 |
+| /integrations | /resources | 301 → 200 |
+| /our-work/biotech-innovations | https://www.biotechinnovationsag.com/ | 301, tačna adresa |
+| /our-work/harper | https://harperinsure.com/ | 301, tačna adresa |
+| /our-work/hypersonix | https://hypersonix.com.au/ | 301, tačna adresa |
+| /our-work/intaker | https://intaker.com/ | 301, tačna adresa |
+| /our-work/lasalle-agri | https://www.lasalleagri.com/ | 301, tačna adresa |
+
+- Webflow je prihvatio 301 i za 5 case stranica koje postoje u CMS-u. Server sada preusmerava pre nego što se stranica učita. Skripta u head-u Our Works Template-a i noindex ostaju kao rezerva (nisu dirani).
+- Sajtove klijenata ova mašina ne može da otvori (mrežna pravila), pa je za njih proverena samo adresa u 301 odgovoru.
+- Ostalo radi kao pre: /our-work, Ballerine, TrakPro, /services i /resources vraćaju 200. Kartice na Our Work i dalje vode na tih 5 adresa, a odatle 301 na sajt klijenta.
+- U dokumentu za lansiranje korak 6 je označen kao urađen. Napomena ispod tabele i „Moja provera“ više ne pominju skriptu kao zamenu.
+
 ## 04.12.2026: Global canonical (objavljeno na staging)
 Tvoje „ajmo korak 3“. Luka je u Site settings → SEO → Global canonical URL upisao `https://www.nues.agency`; ja sam objavio staging i proverio. Webflow za ovo nema API.
 

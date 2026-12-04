@@ -54,7 +54,7 @@ Uz „Full page screenshot“ (1200 px) popuni i **Full page screenshot (mobile)
    - Novi projekat u Our Works **bez** studije (samo kartica) takođe sam ulazi u sitemap: javi mi da ga isključim, kao ovih 5.
 4. **Site settings → SEO → Indexing**: na webflow.io subdomenu ostaviti zabranu indeksiranja (sada `Disallow: /`, ispravno).
    Za produkciju: robots.txt koji dozvoljava indeksiranje i navodi sitemap.
-5. **Site settings → Publishing → 301 redirects**, dodati:
+5. ~~**Site settings → Publishing → 301 redirects**~~ **Urađeno 04.12.2026** (upisao Luka, svih 11 iz tabela ispod; Webflow je prihvatio i 5 adresa koje postoje na sajtu). Na stagingu svaki vraća 301 na tačnu adresu. Skripta u Our Works Template-u ostaje kao rezerva. Kad projekat dobije studiju, briše se njegov red i ovde i u Webflow-u. Spisak:
    | Stara adresa | Nova adresa |
    |---|---|
    | /services/main | /services |
