@@ -3,6 +3,18 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: LANSIRANO, www.nues.agency je na novom sajtu
+Luka je skinuo domen sa starog Webflow sajta, dodao ga na novi (glavni www.nues.agency), Danilo je zamenio vrednost TXT `_webflow` kod registra, i sajt je objavljen. Pre toga Luka je u Site settings → SEO upisao robots.txt. A i CNAME zapisi nisu menjani (već su pokazivali na Webflow, 198.202.211.1).
+Moja provera posle prelaska (skripta `postlaunch.py`, plus Playwright na Let's talk):
+- Svih 44 stranica iz sitemap-a: odgovor 200, tačno jedan canonical na www.nues.agency + putanja, bez noindex, schema postoji, služi ih novi sajt (6aba6bc07d6279b4b561771f). Problema: 0.
+- sitemap.xml: 44 adrese, sve na www.nues.agency, iste kao očekivani spisak.
+- 11 preusmeravanja: svih 11 vraća 301 na tačnu adresu.
+- nues.agency → 301 na www, http → 301 na https; nepostojeća adresa vraća 404.
+- Svih 40 adresa starog sajta vraća 200 ili 301 (nijedna 404).
+- Staging (webflow.io) i dalje ima `Disallow: /`.
+- Let's talk: slobodni termini se učitavaju sa pravog domena (api.cal.com 200). Cookie banner je na stranici.
+- robots.txt na pravom domenu: Webflow sam dodaje red `Sitemap:` kad je automatski sitemap uključen, pa se taj red sada pojavljuje dva puta (jednom iz polja, jednom automatski). Ne smeta; čistije je obrisati red `Sitemap:` iz polja pri sledećoj objavi. Moja ranija tvrdnja da bez polja sajt ne bi imao robots.txt nije bila tačna.
+
 ## 04.12.2026: Dokument za lansiranje skraćen na ono što je ostalo
 Tvoje „samo ovo što je ostalo neka piše“. Samo Google dokument, sajt nije diran. Kopija pre izmene: `backup/launch-doc-trim-2026-12-04/launch-doc-before.json` (i istorija verzija u Google Docs-u). Dokument je sada oko 8.900 znakova; pre spajanja je bio oko 9.800, a Uputstvo je bilo poseban dokument.
 - Izbačeno urađeno: koraci 1, 3, 4 i 6 iz odeljka 2 (plan, canonical, sitemap, 301), tabela 11 preusmeravanja sa napomenom ispod (ostaje u `notes/301-mapa-2026-11-17.md` i ovde u CHANGELOG-u), korak 7 iz odeljka 2 (isti je kao stavka u odeljku 1) i rečenica „Već urađeno“ u odeljku 5.
