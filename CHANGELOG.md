@@ -3,6 +3,57 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Cookie banner, Cookie settings i Cookie Policy (objavljeno na staging)
+Tvoje „sve sto ti predlazes primenjuj“ (Aco: besplatno, po regionu, samo GA4, settings svuda, posebna stranica). Rezerva: `backup/cookie-consent-2026-12-04/` (kod sajta pre izmene i objavljeni HTML za Home, Privacy, Terms i Let's talk). Tekstovi su nacrt na engleskom i čekaju odobrenje; copy nije finalan.
+
+**Kako radi**
+
+| Gde je posetilac | Šta vidi | Google Analytics 4 |
+|---|---|---|
+| EU, EEA, Velika Britanija, Švajcarska, ili zemlja nije prepoznata | banner: Settings / Decline / Accept | ne šalje ništa i ne postavlja kolačiće dok posetilac ne klikne Accept |
+| ostale zemlje (SAD, Srbija, Kanada…) | obaveštenje: Settings / OK, prikaže se jednom | radi odmah; isključuje se u Settings, a sam od sebe ako pregledač šalje Global Privacy Control |
+
+- „Cookie settings“ u footeru, na svim stranicama, i dugme Settings u banneru otvaraju isti prozor: Necessary (uvek uključeno) i Analytics (prekidač), pa Save settings ili Accept all.
+- Izbor se pamti 12 meseci u kolačiću `nues_consent` (`analytics=1|v1|datum`). Kad se Analytics isključi, brišu se `_ga` i `_ga_NNTMD9FV5D`.
+- Zemlja: Cloudflare `/cdn-cgi/trace` na našem domenu (kao polje za telefon na Let's talk), pamti se do zatvaranja taba (`nues-region` u session storage). Ako ne odgovori za 3 s → EU banner.
+- GA4 ostaje u Webflow integraciji, tamo se ništa ne menja. Kod na vrhu head-a (pre integracije) postavlja Google Consent Mode v2: reklamni kolačići uvek odbijeni, analytics po izboru. Bez sačuvanog izbora GA4 je isključen (`ga-disable`) dok se ne zna zemlja.
+- Biblioteka GA4 (gtag.js) i dalje se preuzima sa Google-a na svakoj stranici, kao i pre; pre pristanka ne šalje podatke i ne postavlja kolačiće.
+
+**Webflow**
+- Nova stranica **Cookie Policy** (`/cookie-policy`, `6b1227df5af1c2f6a8ebedd4`): isti izgled i head kod kao Privacy; title „Cookie Policy | Nues“, opis, schema WebPage; u sitemap-u (Webflow i `webflow-assets/seo/sitemap-manual.xml`, sada 44 adrese).
+- **Privacy Policy**, sekcija 6: nova rečenica posle drugog pasusa: „Our Cookie Policy lists each cookie we use and explains how to change your choice.“ (link na novu stranicu). Ostatak teksta nije diran.
+- U spisku kolačića na Cookie Policy je i `_cfuvid`. Postavlja ga Cloudflare preko Webflow hostinga, i na stagingu i na sadašnjem www.nues.agency (proverio sam zaglavlja odgovora). Sigurnosni je, briše se kad se zatvori pregledač i nije za praćenje. Zato je pod Necessary, a pristanak se za njega ne traži.
+- **Footer komponenta** (`a84f52e6-89fa-5c5d-f18b-cf1f598b378d`):
+  - u `footer-v2_legal-links`: link „Cookie Policy“ i dugme „Cookie settings“ (`<button>`, klase `footer-v2_link is-legal is-button`);
+  - na dnu komponente: banner (`cookie-banner_component`) i prozor (`cookie-modal_component`). Elementi imaju `data-cookie="…"`, a tekst i dugmad samo za jedan region `data-cookie-region="eu|us"`.
+- Nove klase: `cookie-banner_*` (component, title, text, link, actions), `cookie-button` + `is-primary`, `cookie-modal_*` (component, dialog, header, title, close, text, list, item, item-content, item-title, item-text, status, toggle + `is-on`, toggle-knob + `is-on`, actions) i combo `footer-v2_link.is-legal.is-button`. Izgled je jednostavan (fontovi i boje sajta); Pajo ga menja u Designer-u.
+- **Site custom code**: head dobija blok „cookie consent, part 1“ na vrhu (496 znakova), footer blok „part 2“ na kraju (3.856 znakova). Head je sada 44.812, footer 39.051 znakova (limit 50.000). Izvor: `webflow-assets/site-code/site-head.html` i `site-footer.html` (+ `.min`).
+
+**Pristupačnost**
+- Banner je `role="region"` sa `aria-label`; prozor je `role="dialog"`, `aria-modal`, naslov kao `aria-labelledby`.
+- Prekidač je `<button role="switch" aria-checked>`; radi mišem, Space i Enter.
+- U prozoru Tab ostaje unutra, Esc i klik van prozora ga zatvaraju, fokus se vraća na dugme koje ga je otvorilo; stranica ispod se ne skroluje dok je prozor otvoren.
+
+**Provera na objavljenom stagingu** (`notes/cookie-consent-2026-12-04/tools/`, Cloudflare odgovor zamenjen u testu da bi se izabrala zemlja)
+
+| Slučaj | Banner | GA4 posle 5 s | Kolačić `nues_consent` |
+|---|---|---|---|
+| Nemačka (EU) | EU | ništa poslato, 0 kolačića | nema dok se ne izabere |
+| SAD | SAD | 1 page_view, `_ga` + `_ga_…` | `analytics=1` (obaveštenje prikazano jednom) |
+| SAD, Cloudflare kasni 1,5 s | SAD | 1 page_view | `analytics=1` |
+| Srbija (ostale zemlje) | SAD | 1 page_view | `analytics=1` |
+| zemlja XX (nepoznata) | EU | ništa | nema |
+| Cloudflare ne odgovori | EU | ništa | nema |
+| SAD + Global Privacy Control | SAD | ništa | `analytics=0` |
+
+- Za kašnjenje Cloudflare-a od 0 do 2,5 s: uvek tačno jedan page_view, nikad dva. Automatsko praćenje (scroll) radi i kad se GA4 uključi kasnije.
+- EU, Accept: page_view i kolačići odmah; na sledećoj stranici banner se ne prikazuje. Zatim Cookie settings → Analytics isključen → Save: `_ga` kolačići obrisani, posle toga 0 slanja.
+- EU, Decline: ništa poslato, 0 kolačića, local storage prazan (Google `_gcl_ls` se ne upisuje).
+- Tastatura: Tab kruži unutar prozora (×, Cookie Policy, prekidač, Save settings, Accept all), Shift+Tab unazad, Esc zatvara i vraća fokus na Settings, Space menja prekidač. Klik van prozora ga zatvara.
+- Svih 43 adrese (42 iz audita + `/cookie-policy`): kod se učitava, banner je tu, „Cookie settings“ u footeru otvara prozor, Esc ga zatvara, JS grešaka nema, GA4 ništa ne šalje. Stranica 404 nema footer, pa ni banner (GA4 tamo za EU ostaje isključen).
+- Raspored: banner dole levo (20 px od ivice) na 1440, preko cele širine sa 12 px margine na 390; nema horizontalnog skrola. Snimci: `notes/cookie-consent-2026-12-04/`.
+- Kod u Webflow-u je znak po znak isti kao `site-head.min.html` i `site-footer.min.html` (provereno čitanjem nazad).
+
 ## 04.12.2026: Footer, kartica Estonia: nova fotografija Talina (objavljeno na staging)
 Tvoje „zameni ovu sliku ovde sa ovom novom, samo je cropuj i dodaj joj neki lep filter“. Rezerva: `backup/footer-estonia-image-2026-12-04/estonia-before.avif` (stara slika, asset `6ad1220c06766dfa63541d4f`, `footer-v2-office-raw-4.avif`).
 
