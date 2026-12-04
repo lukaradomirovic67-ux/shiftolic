@@ -24,7 +24,7 @@ const psi = [
         opis: "Mirna i nežna kuca koja obožava maženje. Dobro se slaže sa drugim psima, pa čak i sa mačkama."
     },
     {
-        id: 3, ime: "Žuća", pol: "Muški", starost: 6, velicina: "srednji",
+        id: 3, ime: "Žuća", pol: "Muški", starost: 8, velicina: "srednji",
         rasa: "Mešanac", energija: "mirna", deca: true,
         vakcinisan: true, sterilisan: true, slika: "img/psi/zuca.jpg",
         opis: "Stariji gospodin koji najviše voli da drema na suncu. Idealan je za mirnu kuću ili za stariju osobu."
@@ -37,9 +37,9 @@ const psi = [
     },
     {
         id: 5, ime: "Medo", pol: "Muški", starost: 4, velicina: "veliki",
-        rasa: "Mešanac šarplaninca", energija: "mirna", deca: false,
+        rasa: "Mešanac retrivera", energija: "mirna", deca: false,
         vakcinisan: true, sterilisan: true, slika: "img/psi/medo.jpg",
-        opis: "Veliki i snažan, ali veoma blag. Potrebno mu je dvorište i udomitelj koji već ima iskustva sa velikim psima."
+        opis: "Veliki i snažan, ali veoma blag. Najviše voli da leži u hladovini i da ga neko češka iza ušiju. Potrebno mu je dvorište i udomitelj koji ima iskustva sa velikim psima."
     },
     {
         id: 6, ime: "Nera", pol: "Ženski", starost: 5, velicina: "srednji",
@@ -72,10 +72,10 @@ const psi = [
         opis: "Pronađena je u kartonskoj kutiji ispred kapije azila. Danas je vesela i radoznala kuca koja voli decu."
     },
     {
-        id: 11, ime: "Džeki", pol: "Muški", starost: 2, velicina: "srednji",
-        rasa: "Mešanac border kolija", energija: "visoka", deca: true,
+        id: 11, ime: "Džeki", pol: "Muški", starost: 2, velicina: "veliki",
+        rasa: "Mešanac bernskog planinskog psa", energija: "visoka", deca: true,
         vakcinisan: true, sterilisan: true, slika: "img/psi/dzeki.jpg",
-        opis: "Pametan i poslušan, zna da sedne, legne i da da šapu. Najbolje bi mu bilo u aktivnoj porodici."
+        opis: "Pametan i poslušan, zna da sedne, legne i da da šapu. Obožava da trči po livadi, pa bi mu najbolje bilo u aktivnoj porodici sa dvorištem."
     },
     {
         id: 12, ime: "Maza", pol: "Ženski", starost: 7, velicina: "srednji",
