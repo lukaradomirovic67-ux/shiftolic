@@ -3,6 +3,13 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Dokument za lansiranje skraćen na ono što je ostalo
+Tvoje „samo ovo što je ostalo neka piše“. Samo Google dokument, sajt nije diran. Kopija pre izmene: `backup/launch-doc-trim-2026-12-04/launch-doc-before.json` (i istorija verzija u Google Docs-u). Dokument je sada oko 8.900 znakova; pre spajanja je bio oko 9.800, a Uputstvo je bilo poseban dokument.
+- Izbačeno urađeno: koraci 1, 3, 4 i 6 iz odeljka 2 (plan, canonical, sitemap, 301), tabela 11 preusmeravanja sa napomenom ispod (ostaje u `notes/301-mapa-2026-11-17.md` i ovde u CHANGELOG-u), korak 7 iz odeljka 2 (isti je kao stavka u odeljku 1) i rečenica „Već urađeno“ u odeljku 5.
+- Izbačeno ono što nije zadatak: tri uvodne napomene (plan od 20.11., redosled odeljaka, repo), uvod odeljka 1 o tabeli leadova, spisak „Po tvojoj odluci se ne rade“ u odeljku 5 (ostaje u `notes/nereseno.md`) i pododeljak „Tabela leadova ostaje kod Luke“ u odeljku 7 (to već kaže uvod odeljka 7).
+- Skraćeno: uvod, stavka o formama u odeljku 1, uvod odeljka 2 i poslednji pasus odeljka 7. Koraci na dan lansiranja su prenumerisani: 1. Domen, 2. Indeksiranje, 3. Objava.
+- Ostalo je nepromenjeno: provere posle prelaska, napomene posle lansiranja, tabela odloženih stvari, polja u CMS-u za tim i uputstvo za Danila.
+
 ## 04.12.2026: Uputstvo za Danila spojeno u dokument za lansiranje
 Tvoje „ajde update-uj dokument, i spoj ova dva u jedan“. Samo Google dokumenti, sajt nije diran. Kopije oba dokumenta pre izmene su u `backup/launch-doc-merge-2026-12-04/`.
 - Dokument za lansiranje („Nues dan lansiranja, šta je ostalo“) ima novi odeljak „7. Za Danila: Cal.com događaj na nalogu firme“ sa celim sadržajem Uputstva: nalog i događaj od 30 minuta (sa podešavanjima koja forma traži), Google Calendar i Meet po želji, tabela leadova ostaje kod Luke, šta da pošalje. Tekst je prilagođen da stoji kao odeljak, sadržaj i podešavanja su isti.
