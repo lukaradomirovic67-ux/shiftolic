@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Šapica - Azil za pse | Udomi psa i pokloni mu dom</title>
+    <meta name="description" content="Šapica je azil za napuštene pse. Upoznaj pse koji traže dom, uradi kviz koji pas ti odgovara i pošalji zahtev za udomljavanje online.">
+    <meta name="keywords" content="azil za pse, udomljavanje pasa, udomi psa, napušteni psi, azil Šapica, psi za udomljavanje Beograd">
+    <meta name="author" content="Ime Prezime">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Šapica - Azil za pse">
+    <meta property="og:description" content="Upoznaj pse koji traže dom i pošalji zahtev za udomljavanje.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/naslovna.jpg">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="zaglavlje">
+        <div class="kontejner header-red">
+            <a href="#pocetna" class="logo">
+                <img src="img/favicon.svg" alt="Šapica logo">
+                <span>Šapica</span>
+            </a>
+            <button id="hamburger" class="hamburger" aria-label="Otvori meni">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul id="meni" class="meni"></ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="pocetna" class="naslovna">
+            <div class="kontejner naslovna-tekst">
+                <p class="mali-naslov">Azil za pse Šapica</p>
+                <h1>Svaki pas zaslužuje drugi dom</h1>
+                <p>U našem azilu trenutno <span id="brojUAzilu">12</span> pasa čeka nekoga ko će ih voleti. Upoznaj ih, uradi kratak kviz i pronađi svog novog najboljeg prijatelja.</p>
+                <div class="naslovna-dugmici">
+                    <a href="#psi" class="dugme">Upoznaj pse</a>
+                    <a href="#udomi" class="dugme dugme-providno">Pošalji zahtev</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="onama" class="sekcija">
+            <div class="kontejner">
+                <div class="onama-red">
+                    <div class="onama-tekst">
+                        <h2 class="naslov-sekcije levo">O nama</h2>
+                        <p>Azil Šapica radi od 2015. godine na obodu Beograda. Brinemo o napuštenim i povređenim psima, lečimo ih, vakcinišemo i sterilišemo, a zatim im tražimo odgovorne udomitelje.</p>
+                        <p>Azil se finansira iz donacija i rada volontera. Svaki pas koji ode u novi dom oslobađa mesto za novog štićenika koga smo pronašli na ulici.</p>
+                        <p>Udomljavanje je besplatno. Psi se predaju zdravi, čipovani i sa pasošem, a mi ostajemo u kontaktu sa udomiteljima i posle udomljavanja.</p>
+                    </div>
+                    <div class="onama-slika">
+                        <img src="img/onama.jpg" alt="Volonterka azila šeta psa">
+                    </div>
+                </div>
+
+                <div class="statistika" id="statistika">
+                    <div class="stat">
+                        <span class="broj" data-broj="640">0</span>
+                        <p>udomljenih pasa</p>
+                    </div>
+                    <div class="stat">
+                        <span class="broj" id="statPsi" data-broj="12">0</span>
+                        <p>pasa trenutno čeka dom</p>
+                    </div>
+                    <div class="stat">
+                        <span class="broj" data-broj="35">0</span>
+                        <p>aktivnih volontera</p>
+                    </div>
+                    <div class="stat">
+                        <span class="broj" data-broj="11">0</span>
+                        <p>godina rada</p>
+                    </div>
+                </div>
+
+                <h3 class="podnaslov-koraci">Kako izgleda udomljavanje?</h3>
+                <div class="koraci">
+                    <div class="korak">
+                        <span class="korak-broj">1</span>
+                        <h4>Izaberi psa</h4>
+                        <p>Pogledaj pse u azilu ili uradi kviz koji će ti preporučiti psa po tvom načinu života.</p>
+                    </div>
+                    <div class="korak">
+                        <span class="korak-broj">2</span>
+                        <h4>Pošalji zahtev</h4>
+                        <p>Popuni formu na sajtu. Volonter će te pozvati u roku od dva radna dana.</p>
+                    </div>
+                    <div class="korak">
+                        <span class="korak-broj">3</span>
+                        <h4>Poseti azil</h4>
+                        <p>Dođi u izabranom terminu, upoznaj psa i prošetaj ga sa nekim od volontera.</p>
+                    </div>
+                    <div class="korak">
+                        <span class="korak-broj">4</span>
+                        <h4>Vodi ga kući</h4>
+                        <p>Potpisuješ ugovor o udomljavanju i dobijaš pasoš psa. Ostaje samo da ga voliš.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="psi" class="sekcija sekcija-svetla">
+            <div class="kontejner">
+                <h2 class="naslov-sekcije">Psi koji traže dom</h2>
+                <p class="podnaslov">Klikni na srce da sačuvaš psa u omiljene, a na dugme da vidiš sve informacije o njemu.</p>
+
+                <div class="filteri">
+                    <div class="filter">
+                        <label for="pretraga">Pretraga po imenu</label>
+                        <input type="text" id="pretraga" placeholder="npr. Reks">
+                    </div>
+                    <div class="filter">
+                        <label for="filterVelicina">Veličina</label>
+                        <select id="filterVelicina">
+                            <option value="svi">Sve veličine</option>
+                            <option value="mali">Mali</option>
+                            <option value="srednji">Srednji</option>
+                            <option value="veliki">Veliki</option>
+                        </select>
+                    </div>
+                    <div class="filter">
+                        <label for="filterPol">Pol</label>
+                        <select id="filterPol">
+                            <option value="svi">Svi</option>
+                            <option value="Muški">Muški</option>
+                            <option value="Ženski">Ženski</option>
+                        </select>
+                    </div>
+                    <div class="filter">
+                        <label for="sortiranje">Sortiraj</label>
+                        <select id="sortiranje">
+                            <option value="ime">Po imenu (A-Ž)</option>
+                            <option value="mladji">Najmlađi prvo</option>
+                            <option value="stariji">Najstariji prvo</option>
+                        </select>
+                    </div>
+                    <div class="filter filter-cek">
+                        <label><input type="checkbox" id="samoOmiljeni"> <span>Samo omiljeni (<span id="brojOmiljenih">0</span>)</span></label>
+                    </div>
+                </div>
+
+                <p class="broj-rezultata" id="brojPasa"></p>
+                <div class="lista-pasa" id="listaPasa"></div>
+            </div>
+        </section>
+
+        <section id="kviz" class="sekcija">
+            <div class="kontejner">
+                <h2 class="naslov-sekcije">Koji pas je za tebe?</h2>
+                <p class="podnaslov">Odgovori na četiri pitanja i pokazaćemo ti koji psi iz azila najviše odgovaraju tvom načinu života.</p>
+
+                <form id="kvizForma" class="kviz-forma">
+                    <div id="kvizPitanja"></div>
+                    <p class="greska kviz-greska" id="kvizGreska"></p>
+                    <button type="submit" class="dugme">Prikaži rezultat</button>
+                </form>
+
+                <div id="kvizRezultat" class="kviz-rezultat"></div>
+            </div>
+        </section>
+
+        <section id="price" class="sekcija sekcija-zelena">
+            <div class="kontejner">
+                <h2 class="naslov-sekcije">Srećni krajevi</h2>
+                <p class="podnaslov">Šta kažu ljudi koji su udomili psa iz našeg azila.</p>
+
+                <div class="slajder">
+                    <button class="slajder-strelica" id="prethodna" aria-label="Prethodna priča">&#10094;</button>
+                    <div class="slajdovi" id="slajdovi"></div>
+                    <button class="slajder-strelica" id="sledeca" aria-label="Sledeća priča">&#10095;</button>
+                </div>
+                <div class="tackice" id="tackice"></div>
+            </div>
+        </section>
+
+        <section id="pitanja" class="sekcija">
+            <div class="kontejner kontejner-usko">
+                <h2 class="naslov-sekcije">Česta pitanja</h2>
+                <p class="podnaslov">Ako ovde ne nađeš odgovor, pozovi nas ili pošalji zahtev preko forme.</p>
+                <div id="listaPitanja"></div>
+            </div>
+        </section>
+
+        <section id="udomi" class="sekcija sekcija-svetla">
+            <div class="kontejner kontejner-usko">
+                <h2 class="naslov-sekcije">Zahtev za udomljavanje</h2>
+                <p class="podnaslov">Popuni formu i volonter azila će te kontaktirati. Polja označena zvezdicom (*) su obavezna.</p>
+
+                <form id="forma" class="forma" novalidate>
+                    <div class="forma-red">
+                        <div class="polje">
+                            <label for="imePrezime">Ime i prezime *</label>
+                            <input type="text" id="imePrezime" placeholder="npr. Marko Marković">
+                            <span class="greska" id="greskaIme"></span>
+                        </div>
+                        <div class="polje">
+                            <label for="email">E-mail adresa *</label>
+                            <input type="text" id="email" placeholder="npr. marko@gmail.com">
+                            <span class="greska" id="greskaEmail"></span>
+                        </div>
+                    </div>
+
+                    <div class="forma-red">
+                        <div class="polje">
+                            <label for="telefon">Broj telefona *</label>
+                            <input type="text" id="telefon" placeholder="npr. 064 123 4567">
+                            <span class="greska" id="greskaTelefon"></span>
+                        </div>
+                        <div class="polje">
+                            <label for="grad">Grad *</label>
+                            <input type="text" id="grad" placeholder="npr. Beograd">
+                            <span class="greska" id="greskaGrad"></span>
+                        </div>
+                    </div>
+
+                    <div class="forma-red">
+                        <div class="polje">
+                            <label for="izborPsa">Pas kog želiš da udomiš *</label>
+                            <select id="izborPsa">
+                                <option value="0">-- Izaberi psa --</option>
+                            </select>
+                            <span class="greska" id="greskaPas"></span>
+                        </div>
+                        <div class="polje">
+                            <label for="datumPosete">Datum posete azilu *</label>
+                            <input type="date" id="datumPosete">
+                            <span class="greska" id="greskaDatum"></span>
+                        </div>
+                    </div>
+
+                    <div class="polje">
+                        <p class="labela">Gde živiš? *</p>
+                        <div class="radio-grupa">
+                            <label><input type="radio" name="stanovanje" value="u stanu"> Stan</label>
+                            <label><input type="radio" name="stanovanje" value="u kući sa dvorištem"> Kuća sa dvorištem</label>
+                            <label><input type="radio" name="stanovanje" value="u kući bez dvorišta"> Kuća bez dvorišta</label>
+                        </div>
+                        <span class="greska" id="greskaStanovanje"></span>
+                    </div>
+
+                    <div class="polje">
+                        <label for="poruka">Zašto želiš da udomiš psa? *</label>
+                        <textarea id="poruka" rows="5" maxlength="300" placeholder="Napiši nešto o sebi i svom domu (najmanje 20 karaktera)"></textarea>
+                        <span class="brojac" id="brojacZnakova">0/300</span>
+                        <span class="greska" id="greskaPoruka"></span>
+                    </div>
+
+                    <div class="polje">
+                        <label class="cek"><input type="checkbox" id="iskustvo"> Već sam imao/la psa</label>
+                        <label class="cek"><input type="checkbox" id="saglasnost"> Slažem se da volonter azila poseti moj dom pre udomljavanja *</label>
+                        <span class="greska" id="greskaSaglasnost"></span>
+                    </div>
+
+                    <button type="submit" class="dugme dugme-sirok">Pošalji zahtev</button>
+                </form>
+
+                <div id="uspeh" class="uspeh"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="kontejner futer-red">
+            <div class="futer-kolona">
+                <a href="#pocetna" class="logo logo-futer">
+                    <img src="img/favicon.svg" alt="Šapica logo">
+                    <span>Šapica</span>
+                </a>
+                <p>Azil za napuštene pse. Lečimo, čuvamo i tražimo dom za pse sa ulice od 2015. godine.</p>
+            </div>
+            <div class="futer-kolona">
+                <h4>Kontakt</h4>
+                <p>Ulica Lipa 15, Beograd</p>
+                <p>Telefon: 011 123 4567</p>
+                <p>E-mail: kontakt@sapica.rs</p>
+            </div>
+            <div class="futer-kolona">
+                <h4>Radno vreme</h4>
+                <ul id="radnoVreme" class="radno-vreme"></ul>
+            </div>
+            <div class="futer-kolona">
+                <h4>Linkovi</h4>
+                <ul class="futer-linkovi">
+                    <li><a href="dokumentacija.pdf" target="_blank">Dokumentacija</a></li>
+                    <li><a href="autor.html">O autoru</a></li>
+                    <li><a href="sitemap.xml">Mapa sajta</a></li>
+                    <li><a href="sapica.zip" download>Preuzmi sajt (ZIP)</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="kopirajt">&copy; <span id="godina">2026</span> Azil Šapica. Sva prava zadržana.</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-sadrzaj">
+            <button id="zatvoriModal" class="zatvori" aria-label="Zatvori">&times;</button>
+            <div id="modalTelo" class="modal-telo"></div>
+        </div>
+    </div>
+
+    <button id="naVrh" class="na-vrh" aria-label="Na vrh stranice">&#8679;</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

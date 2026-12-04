@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O autoru | Šapica - Azil za pse</title>
+    <meta name="description" content="Podaci o autoru sajta Šapica, projekta iz predmeta Web programiranje 1.">
+    <meta name="keywords" content="autor, Šapica, azil za pse, web programiranje">
+    <meta name="author" content="Ime Prezime">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="strana-autor">
+
+    <header id="zaglavlje">
+        <div class="kontejner header-red">
+            <a href="index.html" class="logo">
+                <img src="img/favicon.svg" alt="Šapica logo">
+                <span>Šapica</span>
+            </a>
+            <button id="hamburger" class="hamburger" aria-label="Otvori meni">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul id="meni" class="meni"></ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="autor">
+        <div class="kontejner autor-red">
+            <div class="autor-slika">
+                <img src="img/autor.jpg" alt="Fotografija autora sajta">
+            </div>
+            <div class="autor-tekst">
+                <p class="mali-naslov">Autor sajta</p>
+                <h1>Ime Prezime</h1>
+                <table class="autor-podaci">
+                    <tr>
+                        <th>Broj indeksa</th>
+                        <td>00/25</td>
+                    </tr>
+                    <tr>
+                        <th>Škola</th>
+                        <td>Akademija tehničko-umetničkih strukovnih studija Beograd, odsek Visoka ICT škola</td>
+                    </tr>
+                    <tr>
+                        <th>Predmet</th>
+                        <td>Web programiranje 1</td>
+                    </tr>
+                    <tr>
+                        <th>Tema sajta</th>
+                        <td>Azil za pse sa katalogom pasa, kvizom i formom za udomljavanje</td>
+                    </tr>
+                </table>
+                <p>Tekst o autoru.</p>
+                <a href="index.html" class="dugme">Nazad na početnu</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="kontejner futer-red">
+            <div class="futer-kolona">
+                <a href="index.html" class="logo logo-futer">
+                    <img src="img/favicon.svg" alt="Šapica logo">
+                    <span>Šapica</span>
+                </a>
+                <p>Azil za napuštene pse. Lečimo, čuvamo i tražimo dom za pse sa ulice od 2015. godine.</p>
+            </div>
+            <div class="futer-kolona">
+                <h4>Kontakt</h4>
+                <p>Ulica Lipa 15, Beograd</p>
+                <p>Telefon: 011 123 4567</p>
+                <p>E-mail: kontakt@sapica.rs</p>
+            </div>
+            <div class="futer-kolona">
+                <h4>Radno vreme</h4>
+                <ul id="radnoVreme" class="radno-vreme"></ul>
+            </div>
+            <div class="futer-kolona">
+                <h4>Linkovi</h4>
+                <ul class="futer-linkovi">
+                    <li><a href="dokumentacija.pdf" target="_blank">Dokumentacija</a></li>
+                    <li><a href="autor.html">O autoru</a></li>
+                    <li><a href="sitemap.xml">Mapa sajta</a></li>
+                    <li><a href="sapica.zip" download>Preuzmi sajt (ZIP)</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="kopirajt">&copy; <span id="godina">2026</span> Azil Šapica. Sva prava zadržana.</p>
+    </footer>
+
+    <button id="naVrh" class="na-vrh" aria-label="Na vrh stranice">&#8679;</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
