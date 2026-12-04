@@ -3,6 +3,21 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 04.12.2026: Footer, kartica Estonia: nova fotografija Talina (objavljeno na staging)
+Tvoje „zameni ovu sliku ovde sa ovom novom, samo je cropuj i dodaj joj neki lep filter“. Rezerva: `backup/footer-estonia-image-2026-12-04/estonia-before.avif` (stara slika, asset `6ad1220c06766dfa63541d4f`, `footer-v2-office-raw-4.avif`).
+
+- Fotografija koju si poslao (1200×630) isečena je na nebodere: x 215–1095, y 8–450. Drveće na dnu i natpis Stockmann levo ostali su van kadra.
+- Filter, da slika stoji uz tamnoplavi footer i karticu Serbia:
+  - zasićenost 0,55;
+  - kontrast 1,08;
+  - hladna plava nijansa 35 %.
+- Izvoz: WebP 880×442, 34,6 KB, novi asset `6b121c9bb7e7b7e0cc3637b4` (`footer-office-tallinn-v2.webp`). Skripta je `notes/footer-estonia-image-2026-12-04/tools/make.py`.
+- Slika je zamenjena u komponenti Footer (element `83bd8c9b-6b8f-8341-258a-333ae625b340`), pa važi na svim stranicama. Alt tekst je isti: „Glass office towers in a city centre“. Klase, overlay i tekst kartice nisu dirani.
+- Provera na stagingu: nova slika je na 10/10 proverenih stranica, JS grešaka nema. Snimci footera: `posle-desktop.png` (1440) i `posle-phone.png` (390).
+- Dva asseta sada nisu nigde u upotrebi i nisu obrisana:
+  - stari `footer-v2-office-raw-4.avif`;
+  - prvi isečak `footer-office-tallinn.webp` (`6b121b527fed6a26db26ba57`), u kom se na računaru videlo „…CKMANN“.
+
 ## 02.12.2026: Hero sekcije na Services i 4 stranice usluga: više nisu komponente (objavljeno na staging)
 Tvoje „hero sekcije na services stranicama pretvori u obične sekcije da ne budu komponente“. Rezerva: `backup/services-hero-unlink-2026-12-02/` (objavljeni HTML 5 stranica, izračunati stilovi pre, sve vrednosti polja i varijanta po stranici, auto klase pre brisanja).
 
