@@ -22,8 +22,8 @@ Početna i servisne stranice kreću od procesa (Audit, Plan, Build, Launch, Grow
 
 6. Testimonijali: 8 od 15 citata nema ime, ulogu ili firmu. Dopuniti gde klijent dozvoljava. Korisno bi bilo dodati i jedan citat koji kaže čega se klijent plašio (loša agencija, rok, migracija) i kako smo to rešili.
 
-7. Case studije: na sajtu stoji „+214% demo requests after relaunch“ (Intaker), a studije nema. Na Our Work je oko 10 kartica „Launching soon“. Prioritet su studije za projekte sa brojkama: problem, šta smo uradili, rezultat sa brojem. Za Biotech, Harper, Hypersonix, Intaker i LaSalle u CMS-u već postoje polja.
+7. Case studije: na sajtu stoji „+214% demo requests after relaunch“ (Intaker), a studije nema. Na Our Work je oko 10 kartica „Launching soon“. Prioritet su studije za projekte sa brojkama (prvo Intaker): problem, šta smo uradili, rezultat sa brojem.
 
 8. Kraj stranica: /about, /our-work, case studije, blog i resources se završavaju bez poziva na razgovor. Treba tekst za završnu sekciju (može isti za sve), a ja je ubacujem kad tekst bude gotov.
 
-Kad pišeš novi copy, javi Luki; meta naslove, schema i tehnički deo usklađujem ja.
+Kad napišeš novi tekst, javi mi, pa ćemo uz njega uskladiti meta naslove i tehnički deo.
