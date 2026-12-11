@@ -1,0 +1,4 @@
+# presigned upload signatures (expire after 1h, not useful to keep)
+build/uploads/
+# original PDFs are large; they are re-downloadable from the live site
+source/**/*.pdf

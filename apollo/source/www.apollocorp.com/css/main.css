@@ -1,0 +1,1770 @@
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+
+button#download {
+  display: none !important;
+}
+
+@font-face {
+    font-family: 'CenturyGothic';
+    src: url('../fonts/CenturyGothic.eot');
+    src: url('../fonts/CenturyGothic.eot') format('embedded-opentype'),
+         url('../fonts/CenturyGothic.woff2') format('woff2'),
+         url('../fonts/CenturyGothic.woff') format('woff'),
+         url('../fonts/CenturyGothic.ttf') format('truetype'),
+         url('../fonts/CenturyGothic.svg#CenturyGothic') format('svg');
+}
+
+@font-face {
+    font-family: 'CenturyGothicItalic';
+    src: url('../fonts/CenturyGothicItalic.eot');
+    src: url('../fonts/CenturyGothicItalic.eot') format('embedded-opentype'),
+         url('../fonts/CenturyGothicItalic.woff2') format('woff2'),
+         url('../fonts/CenturyGothicItalic.woff') format('woff'),
+         url('../fonts/CenturyGothicItalic.ttf') format('truetype'),
+         url('../fonts/CenturyGothicItalic.svg#CenturyGothicItalic') format('svg');
+}
+
+@font-face {
+    font-family: 'CenturyGothicBold';
+    src: url('../fonts/CenturyGothicBold.eot');
+    src: url('../fonts/CenturyGothicBold.eot') format('embedded-opentype'),
+         url('../fonts/CenturyGothicBold.woff2') format('woff2'),
+         url('../fonts/CenturyGothicBold.woff') format('woff'),
+         url('../fonts/CenturyGothicBold.ttf') format('truetype'),
+         url('../fonts/CenturyGothicBold.svg#CenturyGothicBold') format('svg');
+}
+
+@font-face {
+    font-family: 'CenturyGothicBoldItalic';
+    src: url('../fonts/CenturyGothicBoldItalic.eot');
+    src: url('../fonts/CenturyGothicBoldItalic.eot') format('embedded-opentype'),
+         url('../fonts/CenturyGothicBoldItalic.woff2') format('woff2'),
+         url('../fonts/CenturyGothicBoldItalic.woff') format('woff'),
+         url('../fonts/CenturyGothicBoldItalic.ttf') format('truetype'),
+         url('../fonts/CenturyGothicBoldItalic.svg#CenturyGothicBoldItalic') format('svg');
+}
+
+.bold {
+  font-family: 'CenturyGothicBold';
+}
+
+.container {
+  width: 1120px;
+  position: relative;
+  margin: 0 auto !important;
+  margin-left: -15px;
+  margin-right: -15px;
+  padding: 0px 15px;
+}
+
+.rm {
+  color: #004c8f !important;
+}
+
+
+a, a:link, a:active, a:visited, a:hover, a:focus {
+  text-decoration: none;
+  outline: 0;
+  color: inherit;
+}
+
+.logo {
+	width: 189px;
+	height: 52px;
+	display: block;
+	float: left;
+}
+
+.full-width {
+	width: 100%;
+	background-color: rgba(239,242,245,0.85);
+}
+
+header#main {
+	height: 100px;
+	padding: 20px 0px;
+}
+
+ul.menu-links, ul.sub-nav-links {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+
+ul.menu-links li {
+	float: left;
+	margin-right: 25px;
+	font-family: 'CenturyGothic';
+	font-size: 14px;
+  position: relative;
+}
+
+ul.menu-links li > a {
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+
+@media (min-width: 769px) {
+  ul.menu-links li:hover > a {
+    color: #004c8f;
+    border-bottom: 3px solid #004c8f;
+    padding-bottom: 22px;
+  }
+
+  ul.menu-links li:last-child, ul.sub-nav-links li:last-child {
+    margin-right: 0px;
+  }
+
+  ul.menu-links > li.active {
+    font-family: 'CenturyGothicBold';
+    color: #004c8f;
+    border-bottom: 3px solid #004c8f;
+    padding-bottom: 18px;
+  }
+
+
+  ul.menu-links li {
+    height: 42px;
+  }
+
+  ul.sub-menu {
+    position: absolute;
+    top: 43px;
+    left: 0;
+    margin: 0;
+    padding: 20px;
+    list-style-type: none;
+    display: none;
+    background-color: #004c8f;
+    z-index: 9999;
+    opacity: 0;
+
+  }
+
+  ul.sub-menu li {
+    float: left;
+    height: 35px;
+    color: #ffffff;
+    min-width: 180px;
+  }
+
+  ul.sub-menu li a {
+    color: #ffffff !important;
+    padding: 10px !important;
+    border: none !important;
+  }
+
+  ul.sub-menu li a:hover {
+    color: #ffffff !important;
+    padding: 0;
+    text-decoration: underline;
+  }
+
+  ul.menu-links li:hover ul.sub-menu {
+    display: block;
+    opacity: 1;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+
+}
+
+.career-cta {
+    color: #004c8f !important;
+}
+
+.career-cta:hover {
+  text-decoration: underline;
+}
+
+/* -- Target Chrome & Safari Engines -- */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  ul.menu-links li:hover a {
+  padding-bottom: 19px;
+  }
+
+  ul.sub-menu {
+    top: 40px;
+  }
+
+  nav#main {
+    margin-top: 10px !important;
+  }
+}
+
+ul.sub-nav-links li {
+	float: left;
+	margin-right: 15px;
+	font-family: 'CenturyGothic';
+	font-size: 12px;
+}
+
+ul.sub-nav-links li:hover a {
+	color: #004c8f;
+
+}
+
+ul.sub-nav-links li::after {
+	content: "|";
+	margin-left: 15px;
+}
+
+ul.sub-nav-links li:last-child::after {
+	content: "";
+	margin-left: 0px;
+}
+
+nav#main {
+	margin-top: 11px;
+}
+
+nav#sub-nav, nav#main {
+	float: right;
+}
+
+nav#sub-nav {
+	margin-bottom: 8px;
+}
+
+.resp {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+section#sec-01, section#sec-05, section#default {
+	background: rgb(255,255,255); /* Old browsers */
+	/* IE9 SVG, needs conditional override of 'filter' to 'none' */
+	background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPHJhZGlhbEdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY3g9IjUwJSIgY3k9IjUwJSIgcj0iNzUlIj4KICAgIDxzdG9wIG9mZnNldD0iNTAlIiBzdG9wLWNvbG9yPSIjZmZmZmZmIiBzdG9wLW9wYWNpdHk9IjEiLz4KICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2RiZGJkYiIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgPC9yYWRpYWxHcmFkaWVudD4KICA8cmVjdCB4PSItNTAiIHk9Ii01MCIgd2lkdGg9IjEwMSIgaGVpZ2h0PSIxMDEiIGZpbGw9InVybCgjZ3JhZC11Y2dnLWdlbmVyYXRlZCkiIC8+Cjwvc3ZnPg==);
+	background: -moz-radial-gradient(center, ellipse cover,  rgba(255,255,255,1) 50%, rgba(219,219,219,1) 100%); /* FF3.6+ */
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(50%,rgba(255,255,255,1)), color-stop(100%,rgba(219,219,219,1))); /* Chrome,Safari4+ */
+	background: -webkit-radial-gradient(center, ellipse cover,  rgba(255,255,255,1) 50%,rgba(219,219,219,1) 100%); /* Chrome10+,Safari5.1+ */
+	background: -o-radial-gradient(center, ellipse cover,  rgba(255,255,255,1) 50%,rgba(219,219,219,1) 100%); /* Opera 12+ */
+	background: -ms-radial-gradient(center, ellipse cover,  rgba(255,255,255,1) 50%,rgba(219,219,219,1) 100%); /* IE10+ */
+	background: radial-gradient(ellipse at center,  rgba(255,255,255,1) 50%,rgba(219,219,219,1) 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#dbdbdb',GradientType=1 ); /* IE6-8 fallback on horizontal gradient */
+}
+
+
+section#sec-01, section#sec-02, section#sec-03, section#sec-04, section#serv-01 {
+	min-height: 450px;
+}
+
+@media (min-width: 769px) {
+  section, .full-width, .container, footer {
+    min-width: 1120px;
+  }
+
+  .copy-float-right {
+    max-width: 250px;
+    float: right;
+    margin-left: 20px;
+  }
+  
+}
+
+section {
+  padding: 60px 0px;
+}
+
+footer#main {
+  width: 100%;
+  height: 480px;
+  padding: 60px 0px;
+}
+
+.ft-links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ft-links li {
+  font-family: 'CenturyGothic';
+  font-size: 14px;
+  line-height: 25px;
+  color: #555555;
+}
+
+.ft-links li a {
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s; 
+}
+
+.ft-links li a:hover {
+  color: #004c8f;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;  
+}
+
+.ft-links li.cat {
+  font-family: 'CenturyGothicBold';
+  color: #004c8f;
+}
+.fw-sep {
+  width: 100%;
+  height: 1px;
+  border: none;
+  background-color: #cccccc;
+  margin: 30px 0px;
+}
+
+p.legal {
+  font-size: 12px;
+  font-family: 'CenturyGothic';
+  float: left;
+}
+
+ul.ft-sub-links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  float: right;
+  margin-top: 10px;
+}
+
+ul.ft-sub-links li {
+  float: left;
+  margin-right: 10px;
+  font-family: 'CenturyGothic';
+  font-size: 12px;
+}
+
+ul.ft-sub-links li:hover a {
+  color: #004c8f;
+}
+
+a.login {
+  color: #c62127;
+}
+
+ul.ft-sub-links li::after {
+  content: "|";
+  margin-left: 15px;
+}
+
+ul.ft-sub-links li:last-child::after {
+  content: "";
+  margin-left: 0px;
+}
+
+
+.logo-footer {
+  width: 139px;
+  height: 38px;
+}
+
+.sec-title {
+	font-family: 'CenturyGothic';
+	color: #004c8f;
+	font-size: 38px;
+	line-height: 52px;
+	font-weight: normal;
+}
+
+.page-title {
+  font-family: 'CenturyGothic';
+  color: #004c8f;
+  font-size: 38px;
+  line-height: 52px;
+  font-weight: normal;
+  margin: 0;
+}
+
+
+.lm-link {
+	font-family: 'CenturyGothic';
+	color: #c62127;
+	font-size: 24px;
+	font-weight: normal;
+}
+
+.lm-link:hover {
+	cursor: pointer;
+}
+
+.slick-01 {
+	margin-top: 60px;
+}
+
+.slick-quote {
+	font-size: 42px;
+	line-height: 52px;
+	color: #ffffff;
+	text-align: center;
+	border-top: 2px solid #ffffff;
+	border-bottom: 2px solid #ffffff;
+	padding: 30px 0px;
+  font-family: Georgia, Times New Roman, sans-serif;
+}
+
+.mb {
+  margin-bottom: 40px;
+}
+
+.mt {
+  margin-top: 20px;
+}
+
+.am {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 200px;
+}
+
+.linkedin-blue {
+  color: #004c8f !important;
+  font-size: 21px;
+  line-height: 0px;
+}
+
+.sec-sub-title {
+  font-family: 'CenturyGothicBold';
+  font-size: 21px;
+  line-height: 28px;
+  color: #333333;
+}
+
+.about-header {
+  font-family: 'CenturyGothicBold';
+  font-size: 32px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: normal;
+  color: #004c8f;
+}
+
+
+.about-title {
+  font-family: 'CenturyGothicBold';
+  font-weight: normal;
+  display: inline;
+}
+
+p.body {
+  font-family: 'CenturyGothic';
+  line-height: 1.425em;
+}
+
+.news-info li {
+  font-family: 'CenturyGothic';
+  line-height: 1.425em;
+  margin-bottom: 10px;
+}
+
+.sec-sep {
+  border: none;
+  height: 1px;
+  background-color: #cccccc;
+  width: 100%;
+  margin: 20px 0px;
+  display: block;
+}
+
+.tab-content {
+  background-color: #004c8f;
+  width: 100%;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  padding: 15px;
+  min-height: 300px;
+}
+
+.tab-content:hover {
+  background-color: #00315c;
+}
+
+.tab-title {
+  color: #fff;
+  font-family: 'CenturyGothicBold';
+  font-weight: normal;
+}
+
+.tab-copy {
+  color: #fff;
+  font-size: 14px;
+}
+
+.sidebar-title {
+  font-family: 'CenturyGothic';
+  color: #004c8f;
+  font-size: 38px;
+  line-height: 52px;
+  font-weight: normal;
+  margin: 0;
+}
+
+ul.pro-line {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul.pro-line li {
+  font-size: 18px;
+  line-height: 32px;
+  border-bottom: 1px solid #cccccc;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+ul.pro-line li.active {
+  color: #004c8f;
+}
+
+ul.pro-line li i.fa-caret-right {
+  color: #004c8f;
+  margin-right: 10px;
+}
+
+ul.pro-line li a:hover {
+  color: #004c8f;
+}
+
+ul.pro-line li:last-child {
+  border: none;
+}
+
+ol.om-list {
+  margin: 0;
+}
+
+ol.om-list li {
+  font-size: 16px;
+  line-height: 26px;
+  font-family: 'CenturyGothic';
+  margin-bottom: 20px;
+}
+
+.serv-title {
+  font-family: 'CenturyGothicBold';
+  color: #ffffff;
+  font-weight: normal;
+  border-bottom: 1px solid #ffffff;
+  padding-bottom: 10px;
+}
+
+.serv-copy {
+  font-family: 'CenturyGothic';
+  color: #ffffff;
+}
+
+.serv-title-blue {
+  font-family: 'CenturyGothicBold';
+  color: #004c8f;
+  font-weight: normal;
+  padding-bottom: 10px;
+}
+
+.serv-copy-blue {
+  font-family: 'CenturyGothic';
+  color: #333333;
+  font-weight: normal;
+  padding-bottom: 10px;
+}
+
+a.underline {
+  text-decoration: underline;
+}
+
+.serv-mt {
+  margin-top: 40px;
+}
+
+.news-entry {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #cccccc;
+}
+
+.news-entry:last-child {
+  border: none;
+}
+
+.news-title {
+  font-family: 'CenturyGothic';
+  color: #004c8f;
+  font-weight: normal;
+  font-size: 21px;
+}
+
+.ne-rule {
+  border-left: 3px solid #004c8f;
+  padding-left: 20px;
+}
+
+.news-date {
+  font-family: 'CenturyGothicBold';
+  color: #999999;
+}
+
+.location-title {
+  font-family: 'CenturyGothicBold';
+  font-weight: normal;
+}
+
+.location-copy {
+  font-family: 'CenturyGothicBold';
+  font-weight: normal;
+}
+
+ul.address {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+ul.address li {
+  font-family: 'CenturyGothic';
+}
+
+table.location {
+  font-family: 'CenturyGothic';
+}
+
+table.location td {
+  line-height: 28px;
+}
+
+.google-maps {
+    position: relative;
+    padding-bottom: 75%; // This is the aspect ratio
+    height: 0;
+    overflow: hidden;
+}
+.google-maps iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.body-co {
+  color: #ffffff;
+  font-family: Georgia;
+  font-size: 24px;
+  line-height: 1.425em;
+  padding: 30px;
+  background-color: #004c8f;
+  display: block;
+  clear: both;
+  height: auto;
+  background-color: #004c8f;
+  width: 100%;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  padding: 30px;
+
+}
+
+.nc-mw {
+  max-width: 150px !important;
+}
+
+ul.msds {
+  color: #777777;
+  margin: 0;
+}
+
+ul.msds li {
+  line-height: 32px;
+}
+
+ul.msds li a {
+  color: #004c8f;
+}
+
+ul.msds li a:hover {
+  color: #004c8f;
+  text-decoration: underline;
+}
+
+.news-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.read-more {
+  background-color: #004c8f;
+  width: 120px;
+  height: 35px;
+  line-height: 15px;
+  color: #ffffff !important;
+  padding: 10px 15px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: block;
+  font-family: 'CenturyGothicBold';
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+/* Jssor Styles */
+
+.jssorb21 div, .jssorb21 div:hover, .jssorb21 .av
+{
+    background: url('../images/b21.png') no-repeat;
+    overflow:hidden;
+    cursor: pointer;
+}
+.jssorb21 div { background-position: -5px -5px; }
+.jssorb21 div:hover, .jssorb21 .av:hover { background-position: -35px -5px; }
+.jssorb21 .av { background-position: -65px -5px; }
+.jssorb21 .dn, .jssorb21 .dn:hover { background-position: -95px -5px; }
+
+.jssora21l, .jssora21r, .jssora21ldn, .jssora21rdn
+{
+	position: absolute;
+	cursor: pointer;
+	display: block;
+	background: url('../images/a21.png') center center no-repeat;
+	overflow: hidden;
+}
+.jssora21l { background-position: -3px -33px; }
+.jssora21r { background-position: -63px -33px; }
+.jssora21l:hover { background-position: -123px -33px; }
+.jssora21r:hover { background-position: -183px -33px; }
+.jssora21ldn { background-position: -243px -33px; }
+.jssora21rdn { background-position: -303px -33px; }
+
+
+/*! HTML5 Boilerplate v5.0.0 | MIT License | http://h5bp.com/ */
+
+/*
+ * What follows is the result of much research on cross-browser styling.
+ * Credit left inline and big thanks to Nicolas Gallagher, Jonathan Neal,
+ * Kroc Camen, and the H5BP dev community and team.
+ */
+
+/* ==========================================================================
+   Base styles: opinionated defaults
+   ========================================================================== */
+
+* {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+
+*, *:before, *:after {
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;	
+}
+
+html {
+    color: #222;
+    font-size: 1em;
+    line-height: 1.4;
+}
+
+/*
+ * Remove text-shadow in selection highlight:
+ * https://twitter.com/miketaylr/status/12228805301
+ *
+ * These selection rule sets have to be separate.
+ * Customize the background color to match your design.
+ */
+
+::-moz-selection {
+    background: #b3d4fc;
+    text-shadow: none;
+}
+
+::selection {
+    background: #b3d4fc;
+    text-shadow: none;
+}
+
+/*
+ * A better looking default horizontal rule
+ */
+
+hr {
+    display: block;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 1em 0;
+    padding: 0;
+}
+
+/*
+ * Remove the gap between audio, canvas, iframes,
+ * images, videos and the bottom of their containers:
+ * https://github.com/h5bp/html5-boilerplate/issues/440
+ */
+
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+    vertical-align: middle;
+}
+
+/*
+ * Remove default fieldset styles.
+ */
+
+fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/*
+ * Allow only vertical resizing of textareas.
+ */
+
+textarea {
+    resize: vertical;
+}
+
+/* ==========================================================================
+   Browser Upgrade Prompt
+   ========================================================================== */
+
+.browserupgrade {
+    margin: 0.2em 0;
+    background: #ccc;
+    color: #000;
+    padding: 0.2em 0;
+}
+
+
+/* ==========================================================================
+   Helper classes
+   ========================================================================== */
+
+/*
+ * Hide visually and from screen readers:
+ * http://juicystudio.com/article/screen-readers-display-none.php
+ */
+
+.hidden {
+    display: none !important;
+    visibility: hidden;
+}
+
+/*
+ * Hide only visually, but have it available for screen readers:
+ * http://snook.ca/archives/html_and_css/hiding-content-for-accessibility
+ */
+
+.visuallyhidden {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+/*
+ * Extends the .visuallyhidden class to allow the element
+ * to be focusable when navigated to via the keyboard:
+ * https://www.drupal.org/node/897638
+ */
+
+.visuallyhidden.focusable:active,
+.visuallyhidden.focusable:focus {
+    clip: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    position: static;
+    width: auto;
+}
+
+/*
+ * Hide visually and from screen readers, but maintain layout
+ */
+
+.invisible {
+    visibility: hidden;
+}
+
+/*
+ * Clearfix: contain floats
+ *
+ * For modern browsers
+ * 1. The space content is one way to avoid an Opera bug when the
+ *    `contenteditable` attribute is included anywhere else in the document.
+ *    Otherwise it causes space to appear at the top and bottom of elements
+ *    that receive the `clearfix` class.
+ * 2. The use of `table` rather than `block` is only necessary if using
+ *    `:before` to contain the top-margins of child elements.
+ */
+
+.clearfix:before,
+.clearfix:after, .row:before, .row:after {
+    content: " "; /* 1 */
+    display: table; /* 2 */
+}
+
+.clearfix:after, .row:after {
+    clear: both;
+}
+
+/* ==========================================================================
+   EXAMPLE Media Queries for Responsive Design.
+   These examples override the primary ('mobile first') styles.
+   Modify as content requires.
+   ========================================================================== */
+
+@media only screen and (min-width: 35em) {
+    /* Style adjustments for viewports that meet the condition */
+}
+
+@media print,
+       (-o-min-device-pixel-ratio: 5/4),
+       (-webkit-min-device-pixel-ratio: 1.25),
+       (min-resolution: 120dpi) {
+    /* Style adjustments for high resolution devices */
+}
+
+/* ==========================================================================
+   Print styles.
+   Inlined to avoid the additional HTTP request:
+   http://www.phpied.com/delay-loading-your-print-css/
+   ========================================================================== */
+
+@media print {
+    *,
+    *:before,
+    *:after {
+        background: transparent !important;
+        color: #000 !important; /* Black prints faster:
+                                   http://www.sanbeiji.com/archives/953 */
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    a,
+    a:visited {
+        text-decoration: underline;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+    }
+
+    abbr[title]:after {
+        content: " (" attr(title) ")";
+    }
+
+    /*
+     * Don't show links that are fragment identifiers,
+     * or use the `javascript:` pseudo protocol
+     */
+
+    a[href^="#"]:after,
+    a[href^="javascript:"]:after {
+        content: "";
+    }
+
+    pre,
+    blockquote {
+        border: 1px solid #999;
+        page-break-inside: avoid;
+    }
+
+    /*
+     * Printing Tables:
+     * http://css-discuss.incutio.com/wiki/Printing_Tables
+     */
+
+    thead {
+        display: table-header-group;
+    }
+
+    tr,
+    img {
+        page-break-inside: avoid;
+    }
+
+    img {
+        max-width: 100% !important;
+    }
+
+    p,
+    h2,
+    h3 {
+        orphans: 3;
+        widows: 3;
+    }
+
+    h2,
+    h3 {
+        page-break-after: avoid;
+    }
+}
+
+/* Bootstrap Grid */
+
+  .container {
+
+  }
+
+  .container-fluid {
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .row {
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+  .col-xs-1, .col-sm-1, .col-md-1, .col-lg-1, .col-xs-2, .col-sm-2, .col-md-2, .col-lg-2, .col-xs-3, .col-sm-3, .col-md-3, .col-lg-3, .col-xs-4, .col-sm-4, .col-md-4, .col-lg-4, .col-xs-5, .col-sm-5, .col-md-5, .col-lg-5, .col-xs-6, .col-sm-6, .col-md-6, .col-lg-6, .col-xs-7, .col-sm-7, .col-md-7, .col-lg-7, .col-xs-8, .col-sm-8, .col-md-8, .col-lg-8, .col-xs-9, .col-sm-9, .col-md-9, .col-lg-9, .col-xs-10, .col-sm-10, .col-md-10, .col-lg-10, .col-xs-11, .col-sm-11, .col-md-11, .col-lg-11, .col-xs-12, .col-sm-12, .col-md-12, .col-lg-12 {
+    position: relative;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+  .col-xs-1, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9, .col-xs-10, .col-xs-11, .col-xs-12 {
+    float: left;
+  }
+  .col-xs-12 {
+    width: 100%;
+  }
+  .col-xs-11 {
+    width: 91.66666667%;
+  }
+  .col-xs-10 {
+    width: 83.33333333%;
+  }
+  .col-xs-9 {
+    width: 75%;
+  }
+  .col-xs-8 {
+    width: 66.66666667%;
+  }
+  .col-xs-7 {
+    width: 58.33333333%;
+  }
+  .col-xs-6 {
+    width: 50%;
+  }
+  .col-xs-5 {
+    width: 41.66666667%;
+  }
+  .col-xs-4 {
+    width: 33.33333333%;
+  }
+  .col-xs-3 {
+    width: 25%;
+  }
+  .col-xs-2 {
+    width: 16.66666667%;
+  }
+  .col-xs-1 {
+    width: 8.33333333%;
+  }
+  .col-xs-pull-12 {
+    right: 100%;
+  }
+  .col-xs-pull-11 {
+    right: 91.66666667%;
+  }
+  .col-xs-pull-10 {
+    right: 83.33333333%;
+  }
+  .col-xs-pull-9 {
+    right: 75%;
+  }
+  .col-xs-pull-8 {
+    right: 66.66666667%;
+  }
+  .col-xs-pull-7 {
+    right: 58.33333333%;
+  }
+  .col-xs-pull-6 {
+    right: 50%;
+  }
+  .col-xs-pull-5 {
+    right: 41.66666667%;
+  }
+  .col-xs-pull-4 {
+    right: 33.33333333%;
+  }
+  .col-xs-pull-3 {
+    right: 25%;
+  }
+  .col-xs-pull-2 {
+    right: 16.66666667%;
+  }
+  .col-xs-pull-1 {
+    right: 8.33333333%;
+  }
+  .col-xs-pull-0 {
+    right: auto;
+  }
+  .col-xs-push-12 {
+    left: 100%;
+  }
+  .col-xs-push-11 {
+    left: 91.66666667%;
+  }
+  .col-xs-push-10 {
+    left: 83.33333333%;
+  }
+  .col-xs-push-9 {
+    left: 75%;
+  }
+  .col-xs-push-8 {
+    left: 66.66666667%;
+  }
+  .col-xs-push-7 {
+    left: 58.33333333%;
+  }
+  .col-xs-push-6 {
+    left: 50%;
+  }
+  .col-xs-push-5 {
+    left: 41.66666667%;
+  }
+  .col-xs-push-4 {
+    left: 33.33333333%;
+  }
+  .col-xs-push-3 {
+    left: 25%;
+  }
+  .col-xs-push-2 {
+    left: 16.66666667%;
+  }
+  .col-xs-push-1 {
+    left: 8.33333333%;
+  }
+  .col-xs-push-0 {
+    left: auto;
+  }
+  .col-xs-offset-12 {
+    margin-left: 100%;
+  }
+  .col-xs-offset-11 {
+    margin-left: 91.66666667%;
+  }
+  .col-xs-offset-10 {
+    margin-left: 83.33333333%;
+  }
+  .col-xs-offset-9 {
+    margin-left: 75%;
+  }
+  .col-xs-offset-8 {
+    margin-left: 66.66666667%;
+  }
+  .col-xs-offset-7 {
+    margin-left: 58.33333333%;
+  }
+  .col-xs-offset-6 {
+    margin-left: 50%;
+  }
+  .col-xs-offset-5 {
+    margin-left: 41.66666667%;
+  }
+  .col-xs-offset-4 {
+    margin-left: 33.33333333%;
+  }
+  .col-xs-offset-3 {
+    margin-left: 25%;
+  }
+  .col-xs-offset-2 {
+    margin-left: 16.66666667%;
+  }
+  .col-xs-offset-1 {
+    margin-left: 8.33333333%;
+  }
+  .col-xs-offset-0 {
+    margin-left: 0;
+  }
+  @media (min-width: 768px) {
+    .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12 {
+      float: left;
+    }
+    .col-sm-12 {
+      width: 100%;
+    }
+    .col-sm-11 {
+      width: 91.66666667%;
+    }
+    .col-sm-10 {
+      width: 83.33333333%;
+    }
+    .col-sm-9 {
+      width: 75%;
+    }
+    .col-sm-8 {
+      width: 66.66666667%;
+    }
+    .col-sm-7 {
+      width: 58.33333333%;
+    }
+    .col-sm-6 {
+      width: 50%;
+    }
+    .col-sm-5 {
+      width: 41.66666667%;
+    }
+    .col-sm-4 {
+      width: 33.33333333%;
+    }
+    .col-sm-3 {
+      width: 25%;
+    }
+    .col-sm-2 {
+      width: 16.66666667%;
+    }
+    .col-sm-1 {
+      width: 8.33333333%;
+    }
+    .col-sm-pull-12 {
+      right: 100%;
+    }
+    .col-sm-pull-11 {
+      right: 91.66666667%;
+    }
+    .col-sm-pull-10 {
+      right: 83.33333333%;
+    }
+    .col-sm-pull-9 {
+      right: 75%;
+    }
+    .col-sm-pull-8 {
+      right: 66.66666667%;
+    }
+    .col-sm-pull-7 {
+      right: 58.33333333%;
+    }
+    .col-sm-pull-6 {
+      right: 50%;
+    }
+    .col-sm-pull-5 {
+      right: 41.66666667%;
+    }
+    .col-sm-pull-4 {
+      right: 33.33333333%;
+    }
+    .col-sm-pull-3 {
+      right: 25%;
+    }
+    .col-sm-pull-2 {
+      right: 16.66666667%;
+    }
+    .col-sm-pull-1 {
+      right: 8.33333333%;
+    }
+    .col-sm-pull-0 {
+      right: auto;
+    }
+    .col-sm-push-12 {
+      left: 100%;
+    }
+    .col-sm-push-11 {
+      left: 91.66666667%;
+    }
+    .col-sm-push-10 {
+      left: 83.33333333%;
+    }
+    .col-sm-push-9 {
+      left: 75%;
+    }
+    .col-sm-push-8 {
+      left: 66.66666667%;
+    }
+    .col-sm-push-7 {
+      left: 58.33333333%;
+    }
+    .col-sm-push-6 {
+      left: 50%;
+    }
+    .col-sm-push-5 {
+      left: 41.66666667%;
+    }
+    .col-sm-push-4 {
+      left: 33.33333333%;
+    }
+    .col-sm-push-3 {
+      left: 25%;
+    }
+    .col-sm-push-2 {
+      left: 16.66666667%;
+    }
+    .col-sm-push-1 {
+      left: 8.33333333%;
+    }
+    .col-sm-push-0 {
+      left: auto;
+    }
+    .col-sm-offset-12 {
+      margin-left: 100%;
+    }
+    .col-sm-offset-11 {
+      margin-left: 91.66666667%;
+    }
+    .col-sm-offset-10 {
+      margin-left: 83.33333333%;
+    }
+    .col-sm-offset-9 {
+      margin-left: 75%;
+    }
+    .col-sm-offset-8 {
+      margin-left: 66.66666667%;
+    }
+    .col-sm-offset-7 {
+      margin-left: 58.33333333%;
+    }
+    .col-sm-offset-6 {
+      margin-left: 50%;
+    }
+    .col-sm-offset-5 {
+      margin-left: 41.66666667%;
+    }
+    .col-sm-offset-4 {
+      margin-left: 33.33333333%;
+    }
+    .col-sm-offset-3 {
+      margin-left: 25%;
+    }
+    .col-sm-offset-2 {
+      margin-left: 16.66666667%;
+    }
+    .col-sm-offset-1 {
+      margin-left: 8.33333333%;
+    }
+    .col-sm-offset-0 {
+      margin-left: 0;
+    }
+  }
+  @media (min-width: 481px) {
+    .col-md-1, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, .col-md-12 {
+      float: left;
+    }
+    .col-md-12 {
+      width: 100%;
+    }
+    .col-md-11 {
+      width: 91.66666667%;
+    }
+    .col-md-10 {
+      width: 83.33333333%;
+    }
+    .col-md-9 {
+      width: 75%;
+    }
+    .col-md-8 {
+      width: 66.66666667%;
+    }
+    .col-md-7 {
+      width: 58.33333333%;
+    }
+    .col-md-6 {
+      width: 50%;
+    }
+    .col-md-5 {
+      width: 41.66666667%;
+    }
+    .col-md-4 {
+      width: 33.33333333%;
+    }
+    .col-md-3 {
+      width: 25%;
+    }
+    .col-md-2 {
+      width: 16.66666667%;
+    }
+    .col-md-1 {
+      width: 8.33333333%;
+    }
+    .col-md-pull-12 {
+      right: 100%;
+    }
+    .col-md-pull-11 {
+      right: 91.66666667%;
+    }
+    .col-md-pull-10 {
+      right: 83.33333333%;
+    }
+    .col-md-pull-9 {
+      right: 75%;
+    }
+    .col-md-pull-8 {
+      right: 66.66666667%;
+    }
+    .col-md-pull-7 {
+      right: 58.33333333%;
+    }
+    .col-md-pull-6 {
+      right: 50%;
+    }
+    .col-md-pull-5 {
+      right: 41.66666667%;
+    }
+    .col-md-pull-4 {
+      right: 33.33333333%;
+    }
+    .col-md-pull-3 {
+      right: 25%;
+    }
+    .col-md-pull-2 {
+      right: 16.66666667%;
+    }
+    .col-md-pull-1 {
+      right: 8.33333333%;
+    }
+    .col-md-pull-0 {
+      right: auto;
+    }
+    .col-md-push-12 {
+      left: 100%;
+    }
+    .col-md-push-11 {
+      left: 91.66666667%;
+    }
+    .col-md-push-10 {
+      left: 83.33333333%;
+    }
+    .col-md-push-9 {
+      left: 75%;
+    }
+    .col-md-push-8 {
+      left: 66.66666667%;
+    }
+    .col-md-push-7 {
+      left: 58.33333333%;
+    }
+    .col-md-push-6 {
+      left: 50%;
+    }
+    .col-md-push-5 {
+      left: 41.66666667%;
+    }
+    .col-md-push-4 {
+      left: 33.33333333%;
+    }
+    .col-md-push-3 {
+      left: 25%;
+    }
+    .col-md-push-2 {
+      left: 16.66666667%;
+    }
+    .col-md-push-1 {
+      left: 8.33333333%;
+    }
+    .col-md-push-0 {
+      left: auto;
+    }
+    .col-md-offset-12 {
+      margin-left: 100%;
+    }
+    .col-md-offset-11 {
+      margin-left: 91.66666667%;
+    }
+    .col-md-offset-10 {
+      margin-left: 83.33333333%;
+    }
+    .col-md-offset-9 {
+      margin-left: 75%;
+    }
+    .col-md-offset-8 {
+      margin-left: 66.66666667%;
+    }
+    .col-md-offset-7 {
+      margin-left: 58.33333333%;
+    }
+    .col-md-offset-6 {
+      margin-left: 50%;
+    }
+    .col-md-offset-5 {
+      margin-left: 41.66666667%;
+    }
+    .col-md-offset-4 {
+      margin-left: 33.33333333%;
+    }
+    .col-md-offset-3 {
+      margin-left: 25%;
+    }
+    .col-md-offset-2 {
+      margin-left: 16.66666667%;
+    }
+    .col-md-offset-1 {
+      margin-left: 8.33333333%;
+    }
+    .col-md-offset-0 {
+      margin-left: 0;
+    }
+  }
+  @media (min-width: 1200px) {
+    .col-lg-1, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-lg-10, .col-lg-11, .col-lg-12 {
+      float: left;
+    }
+    .col-lg-12 {
+      width: 100%;
+    }
+    .col-lg-11 {
+      width: 91.66666667%;
+    }
+    .col-lg-10 {
+      width: 83.33333333%;
+    }
+    .col-lg-9 {
+      width: 75%;
+    }
+    .col-lg-8 {
+      width: 66.66666667%;
+    }
+    .col-lg-7 {
+      width: 58.33333333%;
+    }
+    .col-lg-6 {
+      width: 50%;
+    }
+    .col-lg-5 {
+      width: 41.66666667%;
+    }
+    .col-lg-4 {
+      width: 33.33333333%;
+    }
+    .col-lg-3 {
+      width: 25%;
+    }
+    .col-lg-2 {
+      width: 16.66666667%;
+    }
+    .col-lg-1 {
+      width: 8.33333333%;
+    }
+    .col-lg-pull-12 {
+      right: 100%;
+    }
+    .col-lg-pull-11 {
+      right: 91.66666667%;
+    }
+    .col-lg-pull-10 {
+      right: 83.33333333%;
+    }
+    .col-lg-pull-9 {
+      right: 75%;
+    }
+    .col-lg-pull-8 {
+      right: 66.66666667%;
+    }
+    .col-lg-pull-7 {
+      right: 58.33333333%;
+    }
+    .col-lg-pull-6 {
+      right: 50%;
+    }
+    .col-lg-pull-5 {
+      right: 41.66666667%;
+    }
+    .col-lg-pull-4 {
+      right: 33.33333333%;
+    }
+    .col-lg-pull-3 {
+      right: 25%;
+    }
+    .col-lg-pull-2 {
+      right: 16.66666667%;
+    }
+    .col-lg-pull-1 {
+      right: 8.33333333%;
+    }
+    .col-lg-pull-0 {
+      right: auto;
+    }
+    .col-lg-push-12 {
+      left: 100%;
+    }
+    .col-lg-push-11 {
+      left: 91.66666667%;
+    }
+    .col-lg-push-10 {
+      left: 83.33333333%;
+    }
+    .col-lg-push-9 {
+      left: 75%;
+    }
+    .col-lg-push-8 {
+      left: 66.66666667%;
+    }
+    .col-lg-push-7 {
+      left: 58.33333333%;
+    }
+    .col-lg-push-6 {
+      left: 50%;
+    }
+    .col-lg-push-5 {
+      left: 41.66666667%;
+    }
+    .col-lg-push-4 {
+      left: 33.33333333%;
+    }
+    .col-lg-push-3 {
+      left: 25%;
+    }
+    .col-lg-push-2 {
+      left: 16.66666667%;
+    }
+    .col-lg-push-1 {
+      left: 8.33333333%;
+    }
+    .col-lg-push-0 {
+      left: auto;
+    }
+    .col-lg-offset-12 {
+      margin-left: 100%;
+    }
+    .col-lg-offset-11 {
+      margin-left: 91.66666667%;
+    }
+    .col-lg-offset-10 {
+      margin-left: 83.33333333%;
+    }
+    .col-lg-offset-9 {
+      margin-left: 75%;
+    }
+    .col-lg-offset-8 {
+      margin-left: 66.66666667%;
+    }
+    .col-lg-offset-7 {
+      margin-left: 58.33333333%;
+    }
+    .col-lg-offset-6 {
+      margin-left: 50%;
+    }
+    .col-lg-offset-5 {
+      margin-left: 41.66666667%;
+    }
+    .col-lg-offset-4 {
+      margin-left: 33.33333333%;
+    }
+    .col-lg-offset-3 {
+      margin-left: 25%;
+    }
+    .col-lg-offset-2 {
+      margin-left: 16.66666667%;
+    }
+    .col-lg-offset-1 {
+      margin-left: 8.33333333%;
+    }
+    .col-lg-offset-0 {
+      margin-left: 0;
+    }
+  }
+
+
+@media (max-width: 768px) {
+  .container, section {
+    width: 100%;
+  }
+
+  section, .full-width, .container, footer {
+    height: auto !important;
+    overflow: hidden;
+  }
+
+  .ft-links .col-md-3 {
+    width: 33.33333333%;
+  }
+
+  .am {
+    max-width: 180px;
+  }
+
+}
+
+.slicknav_menu {
+  display: none;
+}
+
+
+/* Slick Nav */
+@media (max-width: 768px) {
+  nav#main {
+    display: none;
+  }
+
+  .js .slicknav_menu {
+    display: block;
+    margin-top: 20px;
+  }
+
+  ul.menu-links li {
+    float: none;
+    padding: 0 !important;
+    border: 0 !important;
+    color: #ffffff;
+  }
+
+  .slicknav_menu {
+    background-color: #004c8f;
+  }
+
+  header#main {
+    padding: 20px 15px 0px ;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .logo {
+    width: 120px;
+    height: 33px;
+    display: block; 
+    margin: 0 auto;
+    float: none;
+  }
+
+
+  .tab-content {
+    margin-bottom: 30px;
+    height: auto;
+    min-height: auto !important;
+  }
+
+  #sub-nav {
+    display: none;
+  }
+
+  .ft-links .col-md-3 {
+    width: 100%;
+  }
+  
+  .ft-sub-links {
+    float: left !important;
+  }
+
+ .mobile-mt {
+  margin-top: 20px;
+  } 
+
+}
