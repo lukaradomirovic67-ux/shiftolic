@@ -13,13 +13,13 @@
 | 1 | Analiza / build map | Crawl gotov (`source/`, `build/content/`); dokument build mape ide uz SEO/redirect korak |
 | 2 | Globalni stilovi | Varijable boja i font (Century Gothic 400/700/italic) u Webflow-u; base CSS + focus ring u Site head |
 | 3 | Navbar | **Gotov i QA prošao** (komponenta `Navbar`) |
-| 3 | Footer | Sledi posle početne |
+| 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
-| 5 | Početna | **U toku**: hero slider i sec-01 gotovi i QA prošao; sledi sec-02 (citati) |
+| 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
 | 6 | Unutrašnje strane | 25 praznih strana napravljeno sa čistim slug-ovima (`build/pages.json`); sadržaj čeka |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova čeka MSDS/Compliance strane |
 | 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
-| 9 | Responsive i animacije | Navbar, hero, sec-01: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in (`data-fade`) isključen uz reduced motion |
+| 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
 | 10 | Forme | Original nema forme (proveriti na kraju) |
 | 11 | SEO | Čeka |
 | 12 | 301 redirecti | Čeka |
@@ -81,6 +81,27 @@ Geometrija (staging vs original, Jssor):
 - Dodat underline na hover (korak 9).
 - Skip link ispravka: Webflow smooth-scroll je samo menjao URL. Sada skripta u Site footer premešta fokus u `<main>` (2.4.1); testirano.
 
+## Početna: sec-02 citati + parallax QA
+
+- Geometrija (sekcija, `.quotes`, lista, aktivni slajd, obe strelice): delta 0.00px na 1440, 1280, 768, 600 i 375px (visine 450/482/534/690).
+- Pixel diff teksta i strelica na punoj pozadini: identično (razlika samo u Webflow bedžu).
+- Carousel ponašanje kao Slick 1.4.1: beskonačni klonovi, 1000ms ease, klik se ignoriše dok traje animacija, drag prag 1/5 širine, bez autoplay-a. Uzorci animacije u 100/250/500/750/1100ms prate istu ease krivu; 3 brza klika i drag 100px/300px daju iste pozicije kao original.
+- Parallax: matematika parallax.js v1.3.1 prepisana 1:1. Sa footerom (puna visina strane) offset slike je identičan originalu (≤0.1px) na 1440 (scroll 300/900/1500), 1280 i 768px.
+
+## Početna: sec-03 "Private Label Services" i sec-05 "Awards & Recognition" QA
+
+- sec-03: delta 0.00px na 1440, 1280, 768, 600 i 481px. Na 375px se razlikuje samo kutija kolone (margin-collapse), sadržaj je na istom mestu.
+- sec-05: delta 0.00px na 1440, 1280, 768, 600 i 481px; pixel diff 0 na 1440 i 375px. Logotipi imaju opisni alt (npr. "Canada's Best Managed Companies 2025, 23 consecutive years, Platinum Member").
+
+## Footer QA (komponenta `Footer`)
+
+- Geometrija svih elemenata (logo, 4 kolone, svaka stavka i link, linija, legal, donji linkovi, LinkedIn ikonica): **identično** na 1440, 1280 i 768px; 767 i 481px ±0.1px (zaokruživanje procenata).
+- Pixel diff 1440px: **0 piksela** (uz sakriven novi Accessibility blok); 768px samo antialiasing.
+- Hover: boja i trajanje (0.3s) identični originalu; Login prelazi u plavo kao u originalu.
+- Tastatura: redosled logo → Accessibility linkovi → Menu → Products → email → Home/Privacy/Careers/Login/LinkedIn; svi imaju vidljiv fokus.
+- Kontrast: #555 7.46:1, #c62127 (Login) 5.76:1, #004c8f 8.64:1.
+- LinkedIn ikonica je inline SVG (isti FontAwesome glif, 18×21px) sa skrivenim tekstom "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)".
+
 ## Namerna odstupanja od originala (za audit)
 
 | Gde | Original | Webflow | Razlog (WCAG) |
@@ -96,6 +117,15 @@ Geometrija (staging vs original, Jssor):
 | Hero strelice na tastaturi | Strelice ←/→ menjaju slajd bilo gde na strani | Samo kad je fokus u slajderu | 2.1.1 / 2.4.3: ne otima tastere stranici |
 | Hero slike | Svih 5 alt="Apollo Health & Beauty Care" | Alt prepisuje tekst sa bannera | 1.1.1 |
 | 769–1119px sekcije | Container fiksno 1120px, horizontalni skrol | Fluidan container (max 1120px), iste proporcije kolona | 1.4.10 |
+| Citati (sec-02) | Slick strelice "Previous"/"Next", slajdovi bez uloga | Dugmad "Previous quote"/"Next quote"; slajdovi `role=group` "1 of 3", neaktivni `aria-hidden`, klonovi `inert`; ←/→ samo kad je fokus u carouselu | 1.3.1, 4.1.2, 2.1.1 |
+| Citati + parallax, reduced motion | Uvek animirano | Promena slajda trenutna; parallax slika statična (cover) | 2.3.3 |
+| Parallax slika | `.parallax-mirror` van sekcije, na kraju `<body>` | Slika unutar sekcije (ista matematika, isti offset) | Webflow struktura; isti izgled |
+| Footer ACCESSIBILITY kolona | Ne postoji | U praznom prostoru ispod logotipa; ostali elementi i visina footera (480px) nepromenjeni na ≥480px. Na ≤479px footer je viši za 165px | Korak 3/8 (AODA linkovi) |
+| Footer naslovi kolona | `<li class="cat">` | `<h2>` istog izgleda (14/25px, bold, #004c8f) | 1.3.1 |
+| Footer Login | `href=""` (vodi na istu stranu) | Pravi login URL, nova kartica + "(opens in a new tab)" | 2.4.4 / 3.2.5 |
+| Footer LinkedIn | Ikonica bez teksta | Skriveni tekst linka | 1.1.1 / 2.4.4 |
+| Footer 992–1119px | Fiksno 1120px | Fluidno; na 992–1003px "Liquid Soap & Sanitizers" ide u 2 reda | 1.4.10 |
+| Footer link tranzicija | `transition: all .3s` (animira i fokus) | `transition: color .3s` (hover isti, fokus odmah) | 2.4.7 |
 | Tačno 480px i 768px | Prelom na 480/768 | Webflow prelom na 479/767 (1px razlika) | Ograničenje Webflow breakpointa |
 
 ## Otvorena pitanja za klijenta / Luku
@@ -110,7 +140,8 @@ Geometrija (staging vs original, Jssor):
 
 ## Tehničke napomene
 
-- Navbar komponenta: `00728ced-a4cb-9ba7-1a2a-d2566c08be27`.
+- Navbar komponenta: `00728ced-a4cb-9ba7-1a2a-d2566c08be27`. Footer komponenta: `a05075af-b2e0-77ea-ab4f-0475dc2d483c` (ubacuje se iza `<main>` na svakoj strani).
+- Parallax skripta (sve sekcije sa `data-parallax`) je u Site footer; carousel citata je u Home page footer code (~9.6k od 10k znakova).
 - Home page: `6b1c373c8f4b49b6ee1bdab1`; CSS/JS slajdera u page custom code (`build/webflow/home-head.html`, `home-footer.html`).
 - Stranice i slug-ovi (stari URL → novi slug, page ID): `build/pages.json`. Svi linkovi u navbaru su Webflow page linkovi (`aria-current="page"` radi automatski).
 - Site head CSS: `build/webflow/site-head.html`; footer JS: `build/webflow/site-footer.html`.

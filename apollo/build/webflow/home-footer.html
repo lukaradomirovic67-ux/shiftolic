@@ -116,3 +116,71 @@
   render(0);updatePause();schedule();
 })();
 </script>
+<script>
+/* Quotes carousel: 1:1 with the original Slick 1.4.1 setup (arrows, infinite loop, 1000ms ease,
+   no autoplay, mouse drag / touch swipe with a threshold of 1/5 of the width).
+   Added for accessibility: slide roles and labels, aria-hidden on hidden slides, arrow keys inside
+   the carousel, instant change under prefers-reduced-motion. */
+(function(){
+  var root=document.querySelector('.quotes');if(!root){return;}
+  var list=root.querySelector('.quotes-list'),track=root.querySelector('.quotes-track');
+  var slides=[].slice.call(track.querySelectorAll('.quote')),n=slides.length;if(n<2){return;}
+  var prev=root.querySelector('.quotes-arrow.is-prev'),next=root.querySelector('.quotes-arrow.is-next');
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)'),SPEED=1000;
+  function clone(el){var c=el.cloneNode(true);['role','aria-roledescription','aria-label'].forEach(function(a){c.removeAttribute(a);});c.setAttribute('aria-hidden','true');c.setAttribute('data-clone','');c.inert=true;return c;}
+  track.insertBefore(clone(slides[n-1]),track.firstChild);track.appendChild(clone(slides[0]));
+  var cur=0,busy=false,drag=null,endT=null;
+  function wd(){return list.clientWidth;}
+  function pos(i){return -(i+1)*wd();}
+  function cx(){var m=/matrix\(([^)]+)\)/.exec(getComputedStyle(track).transform);return m?parseFloat(m[1].split(',')[4]):0;}
+  function set(x,anim){track.style.transition=anim?'transform '+SPEED+'ms ease':'none';track.style.transform='translate3d('+x+'px,0px,0px)';}
+  function mark(){slides.forEach(function(s,i){if(i===cur){s.removeAttribute('aria-hidden');}else{s.setAttribute('aria-hidden','true');}});}
+  function animate(x,after){
+    if(mq.matches){set(x,false);after();return;}
+    busy=true;track.offsetWidth;set(x,true);
+    var finished=false,fin=function(e){if(finished||(e&&(e.target!==track||e.propertyName!=='transform'))){return;}finished=true;clearTimeout(endT);track.removeEventListener('transitionend',fin);busy=false;after();};
+    track.addEventListener('transitionend',fin);endT=setTimeout(fin,SPEED+80);
+  }
+  function go(t){
+    if(busy){return;}
+    var real=(t+n)%n;cur=real;mark();
+    animate(pos(t),function(){set(pos(cur),false);});
+  }
+  prev.addEventListener('click',function(){go(cur-1);});
+  next.addEventListener('click',function(){go(cur+1);});
+  root.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'||e.keyCode===37){e.preventDefault();go(cur-1);}
+    else if(e.key==='ArrowRight'||e.keyCode===39){e.preventDefault();go(cur+1);}
+  });
+  /* drag / swipe */
+  list.addEventListener('pointerdown',function(e){
+    if(busy||(e.pointerType==='mouse'&&e.button!==0)){return;}
+    drag={id:e.pointerId,x:e.clientX,y:e.clientY,dx:0,dir:null,base:cx()};
+  });
+  list.addEventListener('pointermove',function(e){
+    if(!drag||e.pointerId!==drag.id){return;}
+    var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    if(!drag.dir){
+      if(Math.abs(dx)<=4&&Math.abs(dy)<=4){return;}
+      var a=Math.round(Math.atan2(-dy,-dx)*180/Math.PI);if(a<0){a=360-Math.abs(a);}
+      drag.dir=((a<=45&&a>=0)||(a<=360&&a>=315)||(a>=135&&a<=225))?'h':'v';
+      if(drag.dir==='v'){drag=null;return;}
+      try{list.setPointerCapture(e.pointerId);}catch(err){}
+      list.style.cursor='pointer';
+    }
+    e.preventDefault();drag.dx=dx;set(drag.base+dx,false);
+  });
+  function end(e){
+    if(!drag||e.pointerId!==drag.id){return;}
+    var dx=drag.dx,wasH=drag.dir==='h';drag=null;list.style.cursor='';
+    if(!wasH){return;}
+    if(Math.abs(dx)>=wd()/5){go(cur+(dx<0?1:-1));}
+    else{animate(pos(cur),function(){});}
+  }
+  list.addEventListener('pointerup',end);
+  list.addEventListener('pointercancel',end);
+  list.addEventListener('dragstart',function(e){e.preventDefault();});
+  window.addEventListener('resize',function(){if(!busy&&!drag){set(pos(cur),false);}});
+  set(pos(0),false);mark();
+})();
+</script>
