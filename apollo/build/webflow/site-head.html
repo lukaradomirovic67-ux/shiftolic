@@ -28,6 +28,10 @@ main:focus{outline:none}
  .has-sub.is-open{margin-bottom:0}
  .has-sub.is-open a{padding-bottom:19px}
 }
+/* Product Line sidebar: current page (original li.active) */
+.pro-link.w--current{color:#004c8f}
+/* Original breakpoint is max-width:768px, Webflow small is 767px: keep 768 exact */
+@media (min-width:768px) and (max-width:768.98px){.award-logo,.img-am{max-width:180px}.copy-float-right{max-width:100%;float:none;margin-left:0}}
 /* Scroll fade-in (added by JS only when motion is allowed) */
 .js-fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .js-fade.is-visible{opacity:1;transform:none}

@@ -16,7 +16,7 @@
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | 25 praznih strana napravljeno sa čistim slug-ovima (`build/pages.json`); sadržaj čeka |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, Liquid Soap & Sanitizers. Ostale idu redom (vidi "Unutrašnje strane QA") |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova čeka MSDS/Compliance strane |
 | 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
@@ -127,6 +127,21 @@ Geometrija (staging vs original, Jssor):
 | Footer 992–1119px | Fiksno 1120px | Fluidno; na 992–1003px "Liquid Soap & Sanitizers" ide u 2 reda | 1.4.10 |
 | Footer link tranzicija | `transition: all .3s` (animira i fokus) | `transition: color .3s` (hover isti, fokus odmah) | 2.4.7 |
 | Tačno 480px i 768px | Prelom na 480/768 | Webflow prelom na 479/767 (1px razlika) | Ograničenje Webflow breakpointa |
+| "Apollo tailors" / "Apollo will always" | `H2.about-title` usred rečenice | `<strong>` istog izgleda | 1.3.1 / 2.4.6: naslov bez sadržaja ispod nema smisla za čitač ekrana |
+| Product Line, aktivna strana | `li.active` | Webflow `w--current` + `aria-current="page"` (ista plava boja) | 1.3.1 / 4.1.2 |
+| Natpis na baneru kategorija | Jssor skalira 42px/25px tekst transformacijom | Isti tekst u `cqw` jedinicama (2.1875cqw / 1.302083cqw); prelomi redova isti, podnaslov do 0.4px niži jer Chrome zaokružuje metrike fonta | Webflow nema Jssor; vizuelno isto |
+
+## Unutrašnje strane QA
+
+Poređenje pozicija (`pgcmp`) na 1440 / 1280 / 768 / 600 / 479 / 375px i pixel diff sekcija (`pgpx`). Jedina odstupanja su ona iz tabele iznad: +24.8px header na 481–600px, fluidni container na 769–1119px i +165px footer na ≤479px.
+
+| Strana | Rezultat | Napomena |
+|---|---|---|
+| About | Sve se poklapa | `.award-logo` dobio `aspect-ratio: 700/359`, jer Webflow srcset (-p-500) menja visinu za 0.2px |
+| Products | Sve se poklapa | Product Line: razmak između strelice i linka je String čvor (WHTML ga briše van `<span>`); strelica 6.4375px, `vertical-align: -3.008929px` |
+| Liquid Soap & Sanitizers | Sve se poklapa | Natpis na baneru je pravi tekst (kontrast 8.64:1 i 12.63:1 na beloj pozadini slike); slika `copy-float-right` pluta desno od 769px (pravilo za tačno 768px u Site head) |
+
+Zajedničke ispravke: `.hero-viewport` padding 20.8334% umesto 20.833333%, da visina banera bude tačno kao u originalu (1440px daje 300.000, a ne 299.984).
 
 ## Otvorena pitanja za klijenta / Luku
 
@@ -134,7 +149,7 @@ Geometrija (staging vs original, Jssor):
 2. **HR / accessibility email** (zajednički, ne lični) za /accessibility.
 3. **Multi-Year Accessibility Plan 2026–2031**: tekst ili PDF (na sajtu postoji samo 2013–2018).
 4. **HRS 014 policy PDF**: potvrditi da je isti dokument kao "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf".
-5. **Banneri bez teksta**: unutrašnji banneri su slike sa tekstom (WCAG 1.4.5). Ako ih nema, ostaju uz alt tekst koji ponavlja natpis.
+5. **Banneri bez teksta**: deo unutrašnjih bannera su slike sa tekstom (WCAG 1.4.5). Ako ih nema, ostaju uz alt tekst koji ponavlja natpis. Banneri kategorija proizvoda već imaju pravi tekst.
 6. **Century Gothic licenca** za web (komercijalni font).
 7. **Webflow bedž** na stagingu nestaje tek uz plaćeni Site plan.
 
