@@ -1,0 +1,47 @@
+<script>
+(function(){
+  var d=document;
+  if(!d.documentElement.getAttribute('lang')){d.documentElement.setAttribute('lang','en');}
+  function setOpen(li,open){
+    li.classList.toggle('is-open',open);
+    var b=li.querySelector(':scope > .sub-toggle');
+    if(b){b.setAttribute('aria-expanded',open?'true':'false');}
+  }
+  function closeAll(except){
+    d.querySelectorAll('.has-sub.is-open').forEach(function(li){if(li!==except){setOpen(li,false);}});
+  }
+  d.querySelectorAll('.has-sub').forEach(function(li){
+    var btn=li.querySelector(':scope > .sub-toggle');
+    if(btn){btn.addEventListener('click',function(e){e.preventDefault();var o=!li.classList.contains('is-open');closeAll(li);setOpen(li,o);});}
+    li.addEventListener('focusout',function(e){if(!e.relatedTarget||!li.contains(e.relatedTarget)){setOpen(li,false);}});
+    li.addEventListener('keydown',function(e){
+      if((e.key==='Escape'||e.key==='Esc')&&li.classList.contains('is-open')){
+        e.stopPropagation();setOpen(li,false);if(btn){btn.focus();}
+      }
+    });
+  });
+  var nav=d.querySelector('.main-nav'),tog=d.querySelector('.menu-toggle');
+  function setMenu(open){
+    if(!nav||!tog){return;}
+    nav.classList.toggle('is-open',open);
+    tog.setAttribute('aria-expanded',open?'true':'false');
+  }
+  if(tog){tog.addEventListener('click',function(){setMenu(!nav.classList.contains('is-open'));});}
+  if(nav){nav.addEventListener('keydown',function(e){
+    if((e.key==='Escape'||e.key==='Esc')&&nav.classList.contains('is-open')&&getComputedStyle(tog).display!=='none'){setMenu(false);tog.focus();}
+  });}
+  d.addEventListener('click',function(e){
+    d.querySelectorAll('.has-sub.is-open').forEach(function(li){if(!li.contains(e.target)){setOpen(li,false);}});
+  });
+  var mq=window.matchMedia('(min-width: 992px)');
+  function onBp(){if(mq.matches){setMenu(false);}closeAll(null);}
+  if(mq.addEventListener){mq.addEventListener('change',onBp);}else if(mq.addListener){mq.addListener(onBp);}
+  /* Subtle fade-in on scroll, skipped when the user prefers reduced motion */
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=d.querySelectorAll('[data-fade]');
+  if(!rm&&'IntersectionObserver' in window&&items.length){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{rootMargin:'0px 0px -10% 0px'});
+    items.forEach(function(el){el.classList.add('js-fade');io.observe(el);});
+  }
+})();
+</script>

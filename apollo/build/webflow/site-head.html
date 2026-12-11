@@ -1,0 +1,39 @@
+<style>
+/* Apollo base (1:1 with original normalize + main.css) */
+html{font-family:sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:sans-serif;font-size:16px;line-height:1.4;color:#222;background-color:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;vertical-align:middle}
+button{font-family:inherit}
+/* WCAG 2.4.7 visible focus on every interactive element */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #004c8f;outline-offset:2px;box-shadow:0 0 0 4px #fff}
+.main-nav a:focus-visible,.main-nav button:focus-visible,.sub-menu a:focus-visible{outline-color:#fff;box-shadow:0 0 0 4px #004c8f}
+@media (min-width:992px){.main-nav>.menu-links>.menu-item>a:focus-visible,.main-nav>.menu-links>.menu-item>button:focus-visible{outline-color:#004c8f;box-shadow:0 0 0 4px #fff}}
+main:focus{outline:none}
+/* Navbar states */
+.sub-nav-item:hover .sub-nav-link{color:#004c8f}
+.sub-toggle-icon{transition:transform .2s ease}
+@media (min-width:992px){
+ .menu-item:hover>.menu-link,.menu-item.is-open>.menu-link{color:#004c8f;border-bottom:3px solid #004c8f;padding-bottom:19px}
+ .has-sub:hover>.sub-menu,.has-sub.is-open>.sub-menu{display:block}
+ .sub-toggle:focus-visible,.has-sub.is-open>.sub-toggle{opacity:1}
+ .sub-toggle-icon{transform:rotate(90deg)}
+}
+@media (max-width:991px){
+ .menu-links{max-height:0;visibility:hidden;transition:max-height .35s ease,visibility 0s linear .35s}
+ .main-nav.is-open .menu-links{max-height:1400px;visibility:visible;transition:max-height .35s ease,visibility 0s}
+ .has-sub.is-open>.sub-menu{display:block}
+ .has-sub.is-open .sub-toggle-icon{transform:rotate(90deg)}
+ /* original (webkit) gives every link of the opened parent 19px bottom padding */
+ .has-sub.is-open{margin-bottom:0}
+ .has-sub.is-open a{padding-bottom:19px}
+}
+/* Scroll fade-in (added by JS only when motion is allowed) */
+.js-fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js-fade.is-visible{opacity:1;transform:none}
+/* WCAG 2.3.3 / user preference: no motion */
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+ .js-fade{opacity:1!important;transform:none!important}
+}
+</style>
