@@ -15,11 +15,11 @@
 | 3 | Navbar | **Gotov i QA prošao** (komponenta `Navbar`) |
 | 3 | Footer | Sledi posle početne |
 | 4 | Šabloni (3) | Čeka |
-| 5 | Početna | **U toku**: hero slider |
-| 6 | Unutrašnje strane | Čeka |
+| 5 | Početna | **U toku**: hero slider i sec-01 gotovi i QA prošao; sledi sec-02 (citati) |
+| 6 | Unutrašnje strane | 25 praznih strana napravljeno sa čistim slug-ovima (`build/pages.json`); sadržaj čeka |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova čeka MSDS/Compliance strane |
 | 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
-| 9 | Responsive i animacije | Navbar: OK na 320–1440px i zoom 200% |
+| 9 | Responsive i animacije | Navbar, hero, sec-01: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in (`data-fade`) isključen uz reduced motion |
 | 10 | Forme | Original nema forme (proveriti na kraju) |
 | 11 | SEO | Čeka |
 | 12 | 301 redirecti | Čeka |
@@ -50,6 +50,37 @@ Tastatura (testirano na stagingu, `qa/tools/kb.js`):
 - Enter otvara, Esc zatvara i vraća fokus; izlazak Tab-om zatvara podmeni.
 - Zatvoren mobilni meni se preskače Tab-om.
 
+## Početna: hero slider QA
+
+Geometrija (staging vs original, Jssor):
+
+| Širina | Slider | Tačkice | Strelice |
+|---|---|---|---|
+| 1440px | 1440×300 na y=100 (isto) | 14.23px na x 692.67 / 712.88 / 733.08, y 366.27 (original 692.6 / 712.9 / 733.1, 366.3) | 41.23px na (6, 229.38) i (1392.77, 229.38) (original 41.25 na 6 / 1392.75) |
+| 375px | 375×78.1 na y=114 (isto) | 3.7px na y 183.3 (isto) | 10.73px na (1.56, 147.69) (isto) |
+
+- Pixel diff 1440px: srednja razlika 3.5/255, razlike samo u sitnom tekstu na slici (WebP naspram JPG). Na 375px: 2 piksela, ne računajući novo pause dugme.
+- Ponašanje (`qa/tools/herobeh.js`):
+  - Autoplay na 5 s (na 4.5 s je i dalje slajd 1, na 6 s je slajd 2); prelaz 800 ms EaseOutQuint, petlja.
+  - Pauza dok je miš iznad slajdera.
+  - Prevlačenje mišem ≥20px menja slajd, a 10px ne menja.
+  - Pause/Play dugme menja `aria-label` i ikonicu.
+  - Strelice levo/desno rade dok je fokus u slajderu.
+  - Tačkice imaju `aria-current`; neaktivni slajdovi imaju `aria-hidden`.
+  - `aria-live` je off dok se slajdovi vrte, a polite kad je pauzirano ili je fokus unutra.
+- Reduced motion: slajder kreće pauziran, bez autoplay-a, a promena slajda je trenutna.
+- Tab redosled: navbar → Pause → Previous → Next → tačkice 1–3.
+- Strelice se vide na hover (kao original) i kad je fokus tastature u slajderu.
+
+## Početna: sec-01 "Health & Wellness Products" QA
+
+- Pozicije i veličine svih elemenata (sekcija, container, kolone, slika, H2, tekst, link) su identične originalu na 1440, 1280, 768, 600, 481 i 375px (delta 0.00px).
+- Pixel diff 1440px: 31 piksel (subpikselni pomak screenshota).
+- "Learn more >" je u originalu #222, a ne crven: `a:link{color:inherit}` pobeđuje `.lm-link`. Preneto 1:1.
+- Link ima `aria-label="Learn more about our health and wellness products"`, koji počinje vidljivim tekstom (2.4.4).
+- Dodat underline na hover (korak 9).
+- Skip link ispravka: Webflow smooth-scroll je samo menjao URL. Sada skripta u Site footer premešta fokus u `<main>` (2.4.1); testirano.
+
 ## Namerna odstupanja od originala (za audit)
 
 | Gde | Original | Webflow | Razlog (WCAG) |
@@ -61,7 +92,11 @@ Tastatura (testirano na stagingu, `qa/tools/kb.js`):
 | Mobilni meni | SlickNav `<a>` dugme | `<button aria-expanded aria-controls>` | 4.1.2 Name, Role, Value |
 | Naslovi strana | `H2.page-title` | `H1` (isti izgled) | 1.3.1 / 2.4.6 |
 | Siva #777 | #777 na belom (4.48:1) | #767676 (4.54:1) | 1.4.3 Contrast |
-| Hero autoplay | 4 s, bez pauze | ≥5 s + dugme pauza/play | 2.2.2 Pause, Stop, Hide |
+| Hero autoplay | 4 s, bez pauze | 5 s + dugme pauza/play; bez autoplay-a uz reduced motion | 2.2.2 Pause, Stop, Hide; 2.3.3 |
+| Hero strelice na tastaturi | Strelice ←/→ menjaju slajd bilo gde na strani | Samo kad je fokus u slajderu | 2.1.1 / 2.4.3: ne otima tastere stranici |
+| Hero slike | Svih 5 alt="Apollo Health & Beauty Care" | Alt prepisuje tekst sa bannera | 1.1.1 |
+| 769–1119px sekcije | Container fiksno 1120px, horizontalni skrol | Fluidan container (max 1120px), iste proporcije kolona | 1.4.10 |
+| Tačno 480px i 768px | Prelom na 480/768 | Webflow prelom na 479/767 (1px razlika) | Ograničenje Webflow breakpointa |
 
 ## Otvorena pitanja za klijenta / Luku
 
@@ -76,7 +111,8 @@ Tastatura (testirano na stagingu, `qa/tools/kb.js`):
 ## Tehničke napomene
 
 - Navbar komponenta: `00728ced-a4cb-9ba7-1a2a-d2566c08be27`.
-- Home page: `6b1c373c8f4b49b6ee1bdab1`.
+- Home page: `6b1c373c8f4b49b6ee1bdab1`; CSS/JS slajdera u page custom code (`build/webflow/home-head.html`, `home-footer.html`).
+- Stranice i slug-ovi (stari URL → novi slug, page ID): `build/pages.json`. Svi linkovi u navbaru su Webflow page linkovi (`aria-current="page"` radi automatski).
 - Site head CSS: `build/webflow/site-head.html`; footer JS: `build/webflow/site-footer.html`.
 - Svaka strana mora imati `<main id="main-content" tabindex="-1">` (cilj skip linka).
 - QA fontovi: Webflow servira Century Gothic sa `webflow-files-prod.global.ssl.fastly.net`. U QA skriptama `qa/tools/fontroute.js` servira iste fajlove lokalno.

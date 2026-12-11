@@ -20,6 +20,17 @@
       }
     });
   });
+  /* Skip link (WCAG 2.4.1): move keyboard focus into <main>, not just the scroll position.
+     Handled at the link itself so Webflow's smooth-scroll handler does not swallow it. */
+  var skip=d.querySelector('.skip-link');
+  if(skip){skip.addEventListener('click',function(e){
+    var id=(skip.getAttribute('href')||'').replace(/^.*#/,''),t=id&&d.getElementById(id);
+    if(!t){return;}
+    e.preventDefault();e.stopPropagation();
+    if(!t.hasAttribute('tabindex')){t.setAttribute('tabindex','-1');}
+    t.focus();
+    if(history.replaceState){history.replaceState(null,'','#'+id);}
+  });}
   var nav=d.querySelector('.main-nav'),tog=d.querySelector('.menu-toggle');
   function setMenu(open){
     if(!nav||!tog){return;}

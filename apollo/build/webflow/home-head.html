@@ -1,0 +1,12 @@
+<style>
+/* Hero carousel (1:1 with original Jssor: arrows show on mouse over, $ChanceToShow:1) */
+.hero:hover .hero-arrow{opacity:1}
+.hero-arrow:focus-visible{opacity:1}
+.hero-img{-webkit-user-drag:none}
+.hero-pause[data-state="paused"] .hero-icon-pause{display:none}
+.hero-pause[data-state="paused"] .hero-icon-play{display:block}
+</style>
+<style>
+/* keyboard focus anywhere in the carousel also reveals the arrows (separate block: :has() support) */
+.hero:has(:focus-visible) .hero-arrow{opacity:1}
+</style>
