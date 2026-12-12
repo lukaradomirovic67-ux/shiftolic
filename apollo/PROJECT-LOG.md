@@ -10,19 +10,19 @@
 
 | # | Korak | Status |
 |---|---|---|
-| 1 | Analiza / build map | Crawl gotov (`source/`, `build/content/`); dokument build mape ide uz SEO/redirect korak |
+| 1 | Analiza / build map | Gotovo: crawl (`source/`, `build/content/`), mapa starih → novih adresa u `build/pages.json` i `build/redirects-301.csv` |
 | 2 | Globalni stilovi | Varijable boja i font (Century Gothic 400/700/italic) u Webflow-u; base CSS + focus ring u Site head |
 | 3 | Navbar | **Gotov i QA prošao** (komponenta `Navbar`) |
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
-| 4 | Šabloni (3) | Čeka |
+| 4 | Šabloni (3) | Gotovo: (1) Početna; (2) unutrašnja strana: hero baner + `section.page-section` (20 strana, Services sa dodatnim `serv-sec` sekcijama); (3) tekstualna strana bez banera (3 AODA strane). Our Commitments zadržava svoj raspored (`cm-sec`) kao original. Svih 26 strana ima tačno 1 H1 (provereno na objavljenom stagingu) |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers, Compliance. Sledeće: 301 lista, WCAG tabela (vidi "Unutrašnje strane QA") |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers, Compliance (vidi "Unutrašnje strane QA") |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova uploadovano i povezano (`pdf:` ključevi u `build/assets.json`): 22 za MSDS i 17 za Compliance |
 | 8 | AODA strane | Gotove i QA prošle: /accessibility (tekst iz dopisa savetnika), /accessibility-policy (HTML verzija PDF-a iz 2016), /multi-year-accessibility-plan (HTML verzija plana 2013–2018), Careers "Accommodation during Recruitment", footer kolona ACCESSIBILITY. Čeka od klijenta: potvrda email-a, plan 2026–2031, aktuelna HRS 014 (doc stavke 1–3) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
-| 10 | Forme | Original nema forme (proveriti na kraju) |
+| 10 | Forme | Provereno: nijedna od 23 strane originala nema formu. Jedina polja su u alatnoj traci starog PDF pregledača /ViewerJS/, koji je zamenjen direktnim PDF linkovima. Nema šta da se pravi |
 | 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap toggle i favicon ručno (doc "Ručno u Webflow-u" 4 i 5; API 403) |
-| 12 | 301 redirecti | Čeka |
+| 12 | 301 redirecti | Spisak gotov: `build/redirects-301.csv`, 67 redova (23 .html strane, 39 PDF putanja, /ViewerJS/, /CDFT/Dandruff, /CDFT, /news.html), pravi ga `tools/mkredirects.py`. Svi ciljevi vraćaju 200 na stagingu. API traži Enterprise plan (403 `not_enterprise_plan_site`), pa se unosi ručno (doc "Ručno u Webflow-u" 2). Provera posle objave: `python3 tools/check-redirects.py https://www.apollocorp.com` |
 | 13 | Audit | Vodi se tokom rada (vidi ispod) |
 | 14 | Publish | Staging se objavljuje posle svake sekcije |
 
