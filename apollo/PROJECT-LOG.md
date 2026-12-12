@@ -16,8 +16,8 @@
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, Liquid Soap & Sanitizers. Ostale idu redom (vidi "Unutrašnje strane QA") |
-| 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova čeka MSDS/Compliance strane |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information. Sledeće: Services (vidi "Unutrašnje strane QA") |
+| 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 22 MSDS PDF-a uploadovana i povezana (`pdf:` ključevi u `build/assets.json`); 17 PDF-ova čeka Compliance stranu |
 | 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
 | 10 | Forme | Original nema forme (proveriti na kraju) |
@@ -140,6 +140,14 @@ Poređenje pozicija (`pgcmp`) na 1440 / 1280 / 768 / 600 / 479 / 375px i pixel d
 | About | Sve se poklapa | `.award-logo` dobio `aspect-ratio: 700/359`, jer Webflow srcset (-p-500) menja visinu za 0.2px |
 | Products | Sve se poklapa | Product Line: razmak između strelice i linka je String čvor (WHTML ga briše van `<span>`); strelica 6.4375px, `vertical-align: -3.008929px` |
 | Liquid Soap & Sanitizers | Sve se poklapa | Natpis na baneru je pravi tekst (kontrast 8.64:1 i 12.63:1 na beloj pozadini slike); slika `copy-float-right` pluta desno od 769px (pravilo za tačno 768px u Site head) |
+| Body Wash | Sve se poklapa | Greška "Moisoturization" na baneru preneta 1:1 (pitanje u dokumentu) |
+| Hair Care | Sve se poklapa | Original nema `u="prototype"` za tačkice, Jssor pada i baner ostaje 1920px (horizontalni skrol). Poređeno sa ispravljenim originalom (`FIXPROTO=1`) |
+| Skin Care | Sve se poklapa | |
+| Specialty Bath | Sve se poklapa | `p.body-co` (plavi blok, Georgia 24px) |
+| Kids & Baby | Sve se poklapa | H1 "Kids & Bath Products" kao u originalu |
+| Nutraceuticals | Sve se poklapa | Slika ima kombo `.copy-float-right.nc-mw` (max 150px); baner: originalni JPG je viši (Jssor `$FillMode: 2` = cover), kod nas `object-fit: cover`, pixel diff 2867 px na 1440 (samo antialiasing natpisa) |
+| Gift & Seasonal | Sve se poklapa | Original ima `$ChanceToShow: 0` za tačkice (ne prikazuju se); kod nas je `.hero-dots` uklonjen. Isto važi za distribution, location, privacy, research, services |
+| MSDS Information | 1440/1280 sve se poklapa; ≤768px linkovi sa "(PDF)" prelaze u drugi red (+160px na 768) | Lista `.msds-list` (#777 tačke, li 32px, margin-bottom 16px umesto dva prazna `<p>` iz originala). 23 linka su Webflow file linkovi na PDF assete; 14 koji su na originalu imali `target="new"` otvaraju novu karticu uz skriveno ", opens in a new tab". Link "SAM 40996" vodi na PDF za SAM 46034 (greška originala, preneta). Zaostali znak `<` u kodu banera originala je ispod slike i ne vidi se |
 
 Zajedničke ispravke: `.hero-viewport` padding 20.8334% umesto 20.833333%, da visina banera bude tačno kao u originalu (1440px daje 300.000, a ne 299.984).
 
