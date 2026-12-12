@@ -239,3 +239,15 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 - Site head CSS: `build/webflow/site-head.html`; footer JS: `build/webflow/site-footer.html`.
 - Svaka strana mora imati `<main id="main-content" tabindex="-1">` (cilj skip linka).
 - QA fontovi: Webflow servira Century Gothic sa `webflow-files-prod.global.ssl.fastly.net`. U QA skriptama `qa/tools/fontroute.js` servira iste fajlove lokalno.
+
+## Izmene 12. 12. 2026 (Darkove primedbe + izveštaj)
+
+| Izmena | Detalji |
+|---|---|
+| Logoi Awards & Recognition (Home) | `.award-logo` ima `aspect-ratio: 700/359` (zbog canada-best srcset-a), što je spljoštilo canada-bmc, wsib i leed. Nova combo klasa `.award-logo.is-natural` (`aspect-ratio: auto`) na ta 3 logoa; sada 200×169 / 200×122 / 200×187 kao original (1440, 1280, 375). Skripta za sve slike: nijedna druga nije izobličena |
+| Debljina fonta | Original ima `*{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}`; dodato u Site head (`build/webflow/site-head.html`) |
+| Footer godina | "@ 2022" → "@ 2026" u Footer komponenti (radni dokument, stavka 6 rešena) |
+| JSON-LD | Home: `@graph` Organization + WebSite. Ostalih 26 strana: BreadcrumbList (`build/jsonld-breadcrumbs.json`); proveren parse na svih 27 |
+| llms.txt | Nacrt `build/llms.txt` (25 strana + Site Map) za postavljanje pri izlasku |
+| Provere | axe-core 54 pokretanja (27 × 1280/375): 0 prekršaja (`qa/wcag/axe-summary.json`). Alt: 54 slike, 0 bez alt-a. PDF: 29 tagovano, 10 nije (5 MSDS, 5 CDFT; radni dokument 9 i 15) |
+| Izveštaj | https://claude.ai/artifact/7nEFD82EQkCKN1ecjbsyge |
