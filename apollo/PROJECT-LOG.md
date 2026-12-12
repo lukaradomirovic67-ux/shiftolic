@@ -16,7 +16,7 @@
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information. Sledeće: Services (vidi "Unutrašnje strane QA") |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services. Sledeće: Research & Development (vidi "Unutrašnje strane QA") |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 22 MSDS PDF-a uploadovana i povezana (`pdf:` ključevi u `build/assets.json`); 17 PDF-ova čeka Compliance stranu |
 | 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
@@ -148,6 +148,7 @@ Poređenje pozicija (`pgcmp`) na 1440 / 1280 / 768 / 600 / 479 / 375px i pixel d
 | Nutraceuticals | Sve se poklapa | Slika ima kombo `.copy-float-right.nc-mw` (max 150px); baner: originalni JPG je viši (Jssor `$FillMode: 2` = cover), kod nas `object-fit: cover`, pixel diff 2867 px na 1440 (samo antialiasing natpisa) |
 | Gift & Seasonal | Sve se poklapa | Original ima `$ChanceToShow: 0` za tačkice (ne prikazuju se); kod nas je `.hero-dots` uklonjen. Isto važi za distribution, location, privacy, research, services |
 | MSDS Information | 1440/1280 sve se poklapa; ≤768px linkovi sa "(PDF)" prelaze u drugi red (+160px na 768) | Lista `.msds-list` (#777 tačke, li 32px, margin-bottom 16px umesto dva prazna `<p>` iz originala). 23 linka su Webflow file linkovi na PDF assete; 14 koji su na originalu imali `target="new"` otvaraju novu karticu uz skriveno ", opens in a new tab". Link "SAM 40996" vodi na PDF za SAM 46034 (greška originala, preneta). Zaostali znak `<` u kodu banera originala je ispod slike i ne vidi se |
+| Services | 1440/1280 sve se poklapa; 768 do 0,2px; 600 poznatih +24.8 (hero); ≤479 samo poznati footer +165 | Dve parallax sekcije (`.serv-sec`, img-04 i img-05, `data-parallax="0.2"`). H1 "Services We Offer" (original ima H2 i nema H1). "Click here" je na originalu `href="#"`, ovde vodi na /products; link i tekst iza njega su u `<span>` da bi razmak ostao. Na ≤479 `.row.serv-mt` je `display: flow-root` da bi se margine kolona sklapale kao u originalu (inače +16px po koloni). Beli tekst preko img-04: kontrast ~7:1 |
 
 Zajedničke ispravke: `.hero-viewport` padding 20.8334% umesto 20.833333%, da visina banera bude tačno kao u originalu (1440px daje 300.000, a ne 299.984).
 
