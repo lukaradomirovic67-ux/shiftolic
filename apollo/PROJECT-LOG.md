@@ -16,9 +16,9 @@
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers, Compliance. Sledeće: AODA strane /accessibility, /accessibility-policy, /multi-year-accessibility-plan (vidi "Unutrašnje strane QA") |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers, Compliance. Sledeće: SEO (title/description, sitemap, JSON-LD, OG), 301 lista, WCAG tabela (vidi "Unutrašnje strane QA") |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova uploadovano i povezano (`pdf:` ključevi u `build/assets.json`): 22 za MSDS i 17 za Compliance |
-| 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
+| 8 | AODA strane | Gotove i QA prošle: /accessibility (tekst iz dopisa savetnika), /accessibility-policy (HTML verzija PDF-a iz 2016), /multi-year-accessibility-plan (HTML verzija plana 2013–2018), Careers "Accommodation during Recruitment", footer kolona ACCESSIBILITY. Čeka od klijenta: potvrda email-a, plan 2026–2031, aktuelna HRS 014 (doc stavke 1–3) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
 | 10 | Forme | Original nema forme (proveriti na kraju) |
 | 11 | SEO | Čeka |
@@ -159,15 +159,18 @@ Poređenje pozicija (`pgcmp`) na 1440 / 1280 / 768 / 600 / 479 / 375px i pixel d
 | Privacy | 1440/1280/768 ALL MATCH; 375/320 pozicije iste (col-8 +16px jer flex kolona zadržava margin poslednjeg pasusa, footer na istom y) | Bez tačaka. Prazna `.col-4` ostavljena kao na originalu (min-height 1px). Kontrast 0 grešaka, a11ychk čist |
 | Careers | 1440/768/375: sve iznad nove AODA sekcije poklapa se na 0px; sekcija viša tačno za H2 + pasus (+161.2/+184/+257.6px), footer pomeren za isto | Dodato po AODA: H2 "Accommodation during Recruitment" + tekst. `<p>&nbsp;</p>` → `.spacer-line` (aria-hidden, 22.8px). Mejl link podvučen (WCAG 1.4.1). Kontrast 0 grešaka, a11ychk čist (H1 Careers, H2 Accommodation) |
 | Compliance | 1440/768/375: sve na 0px osim redova gde vidljivo "(PDF)" prelazi u novi red (1 red na 1440 i 375, 3 na 768) | Tabele za raspored → `ul.doc-list` / `li.doc-item` (sans-serif 16/22.4 #222); naslovi sekcija H2 `.sec-sub-title`; `.rm-link` (#004c8f, podvučen, nowrap) sa aria-label "Read More: <dokument> (PDF)"; 17 file linkova na PDF assete (svi 200). Komponenta What Apollo Does. Kontrast 0 grešaka (61), a11ychk čist. Nađeno: /CDFT/Dandruff/ je odštampan na etiketama (doc stavka 16) |
+| Accessibility | Nova strana, nema originala za poređenje; izgled kao Privacy (col-8 + prazna col-4, bez banera) | H1 + 4 H2 iz dopisa savetnika; `ul.aoda-list`/`li.aoda-item` (disc, padding-left 40), `.text-link` (#004c8f, podvučen); H2 Accessibility Assistance ima id `accessibility-assistance` (footer Contact Us). Linkovi: 2 strane, 2 PDF-a, tel:, mailto: (accessibility@apollocorp.com iz plana 2013–2018, čeka potvrdu). Kontrast 0 grešaka (28, 1440/375), a11ychk čist |
+| Accessibility Policy | Nova strana (na originalu samo PDF) | Ceo tekst PDF-a 1.0–19.0 (provereno skriptom prema pdftotext). H2 `.sec-sub-title`, H3 `.aoda-h3` (Century Gothic 700 18/24, mt 24, mb 8), liste a)–e) `ol.aoda-list.is-alpha` (lower-alpha), definicije kao `p` + `strong`. Ispravljeno samo: SELECTON, "may e", "public..". Delovi ubačeni kao `div.aoda-part` (whtml limit). Kontrast 0 grešaka (163, 1440/375), a11ychk čist (1 H1, 19 H2, 22 H3) |
+| Multi-Year Accessibility Plan | Nova strana (na originalu samo PDF) | Tabela od 4 kolone → H2 kategorija, H3 akcija, `p` sa Compliance Date/Responsibility/Status (strong + br), koraci `ul.aoda-list`, ugnežđena lista `.aoda-list.is-nested` (circle). Tekst proveren prema `pdftotext -layout` (kolona Action). Ispravljeno samo: barreirs, hew hires. Kontakt: mailto, tel:, faks kao tekst. Kontrast 0 grešaka (208, 1440/375), a11ychk čist (1 H1, 14 H3) |
 
 Zajedničke ispravke: `.hero-viewport` padding 20.8334% umesto 20.833333%, da visina banera bude tačno kao u originalu (1440px daje 300.000, a ne 299.984).
 
 ## Otvorena pitanja za klijenta / Luku
 
 1. **Localization → primarni jezik English** u Webflow Site settings, da `lang="en"` ide direktno u HTML (sada ga dodaje skripta).
-2. **HR / accessibility email** (zajednički, ne lični) za /accessibility.
-3. **Multi-Year Accessibility Plan 2026–2031**: tekst ili PDF (na sajtu postoji samo 2013–2018).
-4. **HRS 014 policy PDF**: potvrditi da je isti dokument kao "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf".
+2. **HR / accessibility email** (zajednički, ne lični) za /accessibility. Privremeno stoji accessibility@apollocorp.com iz plana 2013–2018: potvrditi da radi.
+3. **Multi-Year Accessibility Plan 2026–2031**: tekst ili PDF (na sajtu postoji samo 2013–2018; /multi-year-accessibility-plan je za sada HTML tog plana).
+4. **HRS 014 policy PDF**: potvrditi da je isti dokument kao "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf" (2016). Ako postoji verzija iz 2022 (pominje je dopis), poslati je.
 5. **Banneri bez teksta**: deo unutrašnjih bannera su slike sa tekstom (WCAG 1.4.5). Ako ih nema, ostaju uz alt tekst koji ponavlja natpis. Banneri kategorija proizvoda već imaju pravi tekst.
 6. **Century Gothic licenca** za web (komercijalni font).
 7. **Webflow bedž** na stagingu nestaje tek uz plaćeni Site plan.
