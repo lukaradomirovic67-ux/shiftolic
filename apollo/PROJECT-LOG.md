@@ -24,7 +24,7 @@
 | 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap toggle i favicon ručno (doc "Ručno u Webflow-u" 4 i 5; API 403) |
 | 12 | 301 redirecti | Spisak gotov: `build/redirects-301.csv`, 67 redova (23 .html strane, 39 PDF putanja, /ViewerJS/, /CDFT/Dandruff, /CDFT, /news.html), pravi ga `tools/mkredirects.py`. Svi ciljevi vraćaju 200 na stagingu. API traži Enterprise plan (403 `not_enterprise_plan_site`), pa se unosi ručno (doc "Ručno u Webflow-u" 2). Provera posle objave: `python3 tools/check-redirects.py https://www.apollocorp.com` |
 | 13 | Audit | Gotovo: WCAG 2.0 A/AA tabela ispod (sekcija "WCAG 2.0 AA audit"). axe-core 0 prekršaja na 27 strana × 2 širine, tastatura prošla na svih 27, validator čist osim `lang` (ručna stavka). Otvoreno: 1.4.5 (12 banera sa tekstom u slici, čeka izvorne fajlove od klijenta) |
-| 14 | Publish | Staging se objavljuje posle svake sekcije |
+| 14 | Publish | Gotovo: https://apollo-corp-v2.webflow.io objavljen 12. 12. 2026, svih 27 strana vraća 200. Za apollocorp.com: plaćeni Site plan, domen, lang, sitemap, favicon i 301 lista (doc "Ručno u Webflow-u" 1–5) |
 
 ## Navbar QA (staging vs original, pixel diff)
 
