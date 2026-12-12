@@ -1,0 +1,488 @@
+[
+ {
+  "slug": "/",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 6
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "about",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 12
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "accessibility",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 19
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "accessibility-policy",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 155
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "animal-testing",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 7
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "body-wash",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 18
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "careers",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 6
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "compliance",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 44
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "distribution",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 4
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "gift-seasonal",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 15
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "green-initiative",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 8
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "hair-care",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 18
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "kids-baby",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 17
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "liquid-soap-sanitizers",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 17
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "mission",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 15
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "msds-information",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 35
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "multi-year-accessibility-plan",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 134
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "nutraceuticals",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 16
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "offices-locations",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 24
+  },
+  "passed_rules": 26
+ },
+ {
+  "slug": "our-commitments",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 31
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "privacy",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 11
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "products",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 23
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "research-development",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 4
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "services",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 13
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "site-map",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 28
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "skin-care",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 16
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "specialty-bath",
+  "width": 375,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 17
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "/",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 3
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "about",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 12
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "accessibility",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 19
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "accessibility-policy",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 155
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "animal-testing",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 7
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "body-wash",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 18
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "careers",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 6
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "compliance",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 44
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "distribution",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 4
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "gift-seasonal",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 15
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "green-initiative",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 8
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "hair-care",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 18
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "kids-baby",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 17
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "liquid-soap-sanitizers",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 17
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "mission",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 15
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "msds-information",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 35
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "multi-year-accessibility-plan",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 134
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "nutraceuticals",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 16
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "offices-locations",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 24
+  },
+  "passed_rules": 26
+ },
+ {
+  "slug": "our-commitments",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 31
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "privacy",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 11
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "products",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 23
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "research-development",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 4
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "services",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 13
+  },
+  "passed_rules": 24
+ },
+ {
+  "slug": "site-map",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 28
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "skin-care",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 16
+  },
+  "passed_rules": 23
+ },
+ {
+  "slug": "specialty-bath",
+  "width": 1280,
+  "violations": 0,
+  "needs_review": {
+   "color-contrast": 17
+  },
+  "passed_rules": 23
+ }
+]

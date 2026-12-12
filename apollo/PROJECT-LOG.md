@@ -23,7 +23,7 @@
 | 10 | Forme | Provereno: nijedna od 23 strane originala nema formu. Jedina polja su u alatnoj traci starog PDF pregledača /ViewerJS/, koji je zamenjen direktnim PDF linkovima. Nema šta da se pravi |
 | 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap toggle i favicon ručno (doc "Ručno u Webflow-u" 4 i 5; API 403) |
 | 12 | 301 redirecti | Spisak gotov: `build/redirects-301.csv`, 67 redova (23 .html strane, 39 PDF putanja, /ViewerJS/, /CDFT/Dandruff, /CDFT, /news.html), pravi ga `tools/mkredirects.py`. Svi ciljevi vraćaju 200 na stagingu. API traži Enterprise plan (403 `not_enterprise_plan_site`), pa se unosi ručno (doc "Ručno u Webflow-u" 2). Provera posle objave: `python3 tools/check-redirects.py https://www.apollocorp.com` |
-| 13 | Audit | Vodi se tokom rada (vidi ispod) |
+| 13 | Audit | Gotovo: WCAG 2.0 A/AA tabela ispod (sekcija "WCAG 2.0 AA audit"). axe-core 0 prekršaja na 27 strana × 2 širine, tastatura prošla na svih 27, validator čist osim `lang` (ručna stavka). Otvoreno: 1.4.5 (12 banera sa tekstom u slici, čeka izvorne fajlove od klijenta) |
 | 14 | Publish | Staging se objavljuje posle svake sekcije |
 
 ## Navbar QA (staging vs original, pixel diff)
@@ -130,6 +130,8 @@ Geometrija (staging vs original, Jssor):
 | "Apollo tailors" / "Apollo will always" | `H2.about-title` usred rečenice | `<strong>` istog izgleda | 1.3.1 / 2.4.6: naslov bez sadržaja ispod nema smisla za čitač ekrana |
 | Product Line, aktivna strana | `li.active` | Webflow `w--current` + `aria-current="page"` (ista plava boja) | 1.3.1 / 4.1.2 |
 | Natpis na baneru kategorija | Jssor skalira 42px/25px tekst transformacijom | Isti tekst u `cqw` jedinicama (2.1875cqw / 1.302083cqw); prelomi redova isti, podnaslov do 0.4px niži jer Chrome zaokružuje metrike fonta | Webflow nema Jssor; vizuelno isto |
+| Site Map | Ne postoji | Nova strana `/site-map` (linkovi na sve strane, ugnežđeno kao meni) + link "Site Map" u donjem redu footera između Careers i Login. Footer iste visine na ≥480px; na ≤479px red linkova prelazi u 2 reda (+16px) | 2.4.5 Multiple Ways: Our Commitments, Animal Testing, Green Initiative i Compliance su bili samo u gornjem meniju, /accessibility samo u footeru |
+| MSDS linkovi u novoj kartici | `target="new"` | URL link + `target="_blank" rel="noopener"` (14 linkova) | 4.1.1: Webflow file link sa "open in new tab" ispisuje nevalidan `<link rel="noopener">` unutar `<li>` |
 
 ## Unutrašnje strane QA
 
@@ -162,8 +164,61 @@ Poređenje pozicija (`pgcmp`) na 1440 / 1280 / 768 / 600 / 479 / 375px i pixel d
 | Accessibility | Nova strana, nema originala za poređenje; izgled kao Privacy (col-8 + prazna col-4, bez banera) | H1 + 4 H2 iz dopisa savetnika; `ul.aoda-list`/`li.aoda-item` (disc, padding-left 40), `.text-link` (#004c8f, podvučen); H2 Accessibility Assistance ima id `accessibility-assistance` (footer Contact Us). Linkovi: 2 strane, 2 PDF-a, tel:, mailto: (accessibility@apollocorp.com iz plana 2013–2018, čeka potvrdu). Kontrast 0 grešaka (28, 1440/375), a11ychk čist |
 | Accessibility Policy | Nova strana (na originalu samo PDF) | Ceo tekst PDF-a 1.0–19.0 (provereno skriptom prema pdftotext). H2 `.sec-sub-title`, H3 `.aoda-h3` (Century Gothic 700 18/24, mt 24, mb 8), liste a)–e) `ol.aoda-list.is-alpha` (lower-alpha), definicije kao `p` + `strong`. Ispravljeno samo: SELECTON, "may e", "public..". Delovi ubačeni kao `div.aoda-part` (whtml limit). Kontrast 0 grešaka (163, 1440/375), a11ychk čist (1 H1, 19 H2, 22 H3) |
 | Multi-Year Accessibility Plan | Nova strana (na originalu samo PDF) | Tabela od 4 kolone → H2 kategorija, H3 akcija, `p` sa Compliance Date/Responsibility/Status (strong + br), koraci `ul.aoda-list`, ugnežđena lista `.aoda-list.is-nested` (circle). Tekst proveren prema `pdftotext -layout` (kolona Action). Ispravljeno samo: barreirs, hew hires. Kontakt: mailto, tel:, faks kao tekst. Kontrast 0 grešaka (208, 1440/375), a11ychk čist (1 H1, 14 H3) |
+| Site Map | Nova strana (2.4.5) | H1 "Site Map", uvod, `ul.aoda-list` sa svim stranama; Products, Our Commitments i Accessibility imaju ugnežđene liste (`.aoda-list.is-nested`). Svi linkovi su Webflow page linkovi. a11ychk čist (1 H1, bez skrola na 640/320), kontrast 0 grešaka (28, 1440/375), axe 0, tastatura OK |
 
 Zajedničke ispravke: `.hero-viewport` padding 20.8334% umesto 20.833333%, da visina banera bude tačno kao u originalu (1440px daje 300.000, a ne 299.984).
+
+## WCAG 2.0 AA audit (27 strana)
+
+Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
+
+- **axe-core 4.14** (pravila wcag2a + wcag2aa), svih 27 strana na 1280px i 375px: **0 prekršaja**. Jedino "needs review" je kontrast teksta na gradijentu/slici; to pokriva piksel-merenje (`cmcontrast2`) koje je za svaku stranu dalo 0 grešaka. Rezultati: `qa/wcag/axe-summary.json`, skripta `tools/axeall.js`.
+- **Tastatura** (`tools/kbaudit.js`, `qa/wcag/keyboard-results.json`), svih 27 strana: prvi Tab je vidljiv skip link, Enter vodi fokus u `<main>`; svaki fokus ima vidljiv prsten; nema nevidljivih fokusa ni zamki; Products i Our Commitments se otvaraju na Enter i zatvaraju na Esc; mobilni meni (375px) otvara Enter, zatvara Esc.
+- **HTML validator** (html-validate, pravila za parsiranje): 0 grešaka osim `<html>` bez `lang` u statičnom HTML-u (skripta ga dodaje u DOM; trajno rešenje je ručna stavka 1 u dokumentu).
+- a11ychk na svakoj strani: tačno 1 H1, 0 slika bez alt-a, bez horizontalnog skrola na 640px (zoom 200%) i 320px.
+
+| Kriterijum | Nivo | Status | Kako / dokaz |
+|---|---|---|---|
+| 1.1.1 Non-text Content | A | Ispunjeno | Sve slike imaju alt (0 bez alt-a); dekorativne `alt=""`; baneri sa tekstom imaju ceo tekst u alt-u; logotipi nagrada opisni alt; LinkedIn ikonica skriven tekst; mapa `iframe` ima `title` |
+| 1.2.1 Audio-only and Video-only | A | Nije primenljivo | Sajt nema audio ni video |
+| 1.2.2 Captions (Prerecorded) | A | Nije primenljivo | Nema videa |
+| 1.2.3 Audio Description or Media Alternative | A | Nije primenljivo | Nema videa |
+| 1.3.1 Info and Relationships | A | Ispunjeno | 1 H1 po strani (original nema H1), logična hijerarhija H2/H3, footer naslovi `<h2>`, liste kao `ul/ol`, tabele za raspored na Compliance zamenjene listama, landmark `main`/`nav`/`footer`, `aria-current` u Product Line |
+| 1.3.2 Meaningful Sequence | A | Ispunjeno | DOM redosled = vizuelni; parallax slika premeštena u svoju sekciju; klonovi carousela `inert` |
+| 1.3.3 Sensory Characteristics | A | Ispunjeno | Nijedno uputstvo se ne oslanja na oblik, boju ili položaj |
+| 1.4.1 Use of Color | A | Ispunjeno | Linkovi u tekstu podvučeni (axe link-in-text-block 0); aktivna strana ima `aria-current` |
+| 1.4.2 Audio Control | A | Nije primenljivo | Nema zvuka |
+| 2.1.1 Keyboard | A | Ispunjeno | Sve radi tastaturom: dropdown dugmad (Enter/Esc), mobilni meni, hero i citati (strelice samo kad je fokus u slajderu), PDF linkovi |
+| 2.1.2 No Keyboard Trap | A | Ispunjeno | kbaudit: Tab ciklus prolazi celu stranu na svih 27, bez zamke |
+| 2.2.1 Timing Adjustable | A | Nije primenljivo | Nema vremenskih ograničenja |
+| 2.2.2 Pause, Stop, Hide | A | Ispunjeno | Hero autoplay 5 s ima dugme Pause/Play, staje na hover i fokus, ne kreće uz reduced motion; citati nemaju autoplay |
+| 2.3.1 Three Flashes or Below Threshold | A | Ispunjeno | Nema treptanja; prelazi slajdova 0.8–1 s |
+| 2.4.1 Bypass Blocks | A | Ispunjeno | Skip link "Skip to main content" je prvi fokus, vodi fokus u `<main>` (testirano na 27 strana) |
+| 2.4.2 Page Titled | A | Ispunjeno | 27 jedinstvenih naslova "Strana \| Apollo Health & Beauty Care" (original: isti naslov na svim stranama) |
+| 2.4.3 Focus Order | A | Ispunjeno | Redosled prati DOM: skip → header → sadržaj → footer; hero: Pause → Previous → Next → tačkice |
+| 2.4.4 Link Purpose (In Context) | A | Ispunjeno | Opisni tekstovi, PDF linkovi sa "(PDF)", nova kartica najavljena skrivenim tekstom, "Learn more"/"Read More" imaju `aria-label` koji počinje vidljivim tekstom |
+| 3.1.1 Language of Page | A | Ispunjeno (ručna stavka) | `lang="en"` u DOM-u na svih 27 (axe html-has-lang prošao); u statičnom HTML-u posle Site settings → Localization (dokument, Ručno 1) |
+| 3.2.1 On Focus | A | Ispunjeno | Fokus ne menja kontekst (samo pauzira hero i uključuje `aria-live`) |
+| 3.2.2 On Input | A | Nije primenljivo | Nema formi ni polja |
+| 3.3.1 Error Identification | A | Nije primenljivo | Nema formi |
+| 3.3.2 Labels or Instructions | A | Nije primenljivo | Nema formi |
+| 4.1.1 Parsing | A | Ispunjeno | Validator: 0 duplih ID-jeva/atributa i 0 grešaka ugnežđavanja (14 nevalidnih `<link>` na MSDS uklonjeno). Napomena: W3C errata (2023) smatra 4.1.1 uvek ispunjenim za HTML |
+| 4.1.2 Name, Role, Value | A | Ispunjeno | Dugmad sa imenom, `aria-expanded`/`aria-controls`; carousel `aria-roledescription`, slajdovi `role=group` "1 of 3"; axe aria/button-name/link-name 0 |
+| 1.2.4 Captions (Live) | AA | Nije primenljivo | Nema live medija |
+| 1.2.5 Audio Description (Prerecorded) | AA | Nije primenljivo | Nema videa |
+| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1) |
+| 1.4.4 Resize text | AA | Ispunjeno | 200% zoom (640px) i 320px: bez horizontalnog skrola i sečenja na 27 strana; meni prelazi u mobilni ispod 992px |
+| 1.4.5 Images of Text | AA | **Delimično** | Kategorije proizvoda: natpis na baneru je pravi tekst. 12 banera ima tekst u slici kao na originalu (početna 3, About, Services, Distribution, Mission, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers); tekst je u alt-u. Za puno ispunjenje trebaju pozadine bez teksta (dokument, Od klijenta 4) |
+| 2.4.5 Multiple Ways | AA | Ispunjeno | Gornji meni + nova strana Site Map (link u footeru svake strane) + footer kolone |
+| 2.4.6 Headings and Labels | AA | Ispunjeno | Naslovi opisuju sadržaj; "Apollo tailors"/"Apollo will always" više nisu naslovi |
+| 2.4.7 Focus Visible | AA | Ispunjeno | 2px plavi prsten + beli halo; kbaudit: svaki fokus na 27 strana ima vidljiv prsten (original `outline: 0`) |
+| 3.1.2 Language of Parts | AA | Ispunjeno | Nema delova na drugom jeziku (francuski nazivi organizacija na Our Commitments su vlastita imena) |
+| 3.2.3 Consistent Navigation | AA | Ispunjeno | Navbar i Footer su komponente, isti redosled na svih 27 |
+| 3.2.4 Consistent Identification | AA | Ispunjeno | Isti linkovi i ikonice imaju isti tekst i ime svuda (komponente) |
+| 3.3.3 Error Suggestion | AA | Nije primenljivo | Nema formi |
+| 3.3.4 Error Prevention (Legal, Financial, Data) | AA | Nije primenljivo | Nema formi ni transakcija |
+
+Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenljivo, 1 delimično (1.4.5, čeka materijal od klijenta). Dodatno (van WCAG 2.0, iz koraka 9): 1.4.10 reflow bez horizontalnog skrola i reduced motion za sve animacije.
 
 ## Otvorena pitanja za klijenta / Luku
 
