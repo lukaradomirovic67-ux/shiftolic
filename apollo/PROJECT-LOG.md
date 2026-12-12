@@ -16,12 +16,12 @@
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers, Compliance. Sledeće: SEO (title/description, sitemap, JSON-LD, OG), 301 lista, WCAG tabela (vidi "Unutrašnje strane QA") |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers, Compliance. Sledeće: 301 lista, WCAG tabela (vidi "Unutrašnje strane QA") |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 39 PDF-ova uploadovano i povezano (`pdf:` ključevi u `build/assets.json`): 22 za MSDS i 17 za Compliance |
 | 8 | AODA strane | Gotove i QA prošle: /accessibility (tekst iz dopisa savetnika), /accessibility-policy (HTML verzija PDF-a iz 2016), /multi-year-accessibility-plan (HTML verzija plana 2013–2018), Careers "Accommodation during Recruitment", footer kolona ACCESSIBILITY. Čeka od klijenta: potvrda email-a, plan 2026–2031, aktuelna HRS 014 (doc stavke 1–3) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
 | 10 | Forme | Original nema forme (proveriti na kraju) |
-| 11 | SEO | Čeka |
+| 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap toggle i favicon ručno (doc "Ručno u Webflow-u" 4 i 5; API 403) |
 | 12 | 301 redirecti | Čeka |
 | 13 | Audit | Vodi se tokom rada (vidi ispod) |
 | 14 | Publish | Staging se objavljuje posle svake sekcije |

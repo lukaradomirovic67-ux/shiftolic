@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reference only: Webflow generates /sitemap.xml itself once "Auto-generate sitemap" is on (Site settings > SEO). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.apollocorp.com/</loc></url>
+  <url><loc>https://www.apollocorp.com/about</loc></url>
+  <url><loc>https://www.apollocorp.com/products</loc></url>
+  <url><loc>https://www.apollocorp.com/liquid-soap-sanitizers</loc></url>
+  <url><loc>https://www.apollocorp.com/body-wash</loc></url>
+  <url><loc>https://www.apollocorp.com/hair-care</loc></url>
+  <url><loc>https://www.apollocorp.com/skin-care</loc></url>
+  <url><loc>https://www.apollocorp.com/specialty-bath</loc></url>
+  <url><loc>https://www.apollocorp.com/kids-baby</loc></url>
+  <url><loc>https://www.apollocorp.com/nutraceuticals</loc></url>
+  <url><loc>https://www.apollocorp.com/gift-seasonal</loc></url>
+  <url><loc>https://www.apollocorp.com/msds-information</loc></url>
+  <url><loc>https://www.apollocorp.com/services</loc></url>
+  <url><loc>https://www.apollocorp.com/research-development</loc></url>
+  <url><loc>https://www.apollocorp.com/distribution</loc></url>
+  <url><loc>https://www.apollocorp.com/mission</loc></url>
+  <url><loc>https://www.apollocorp.com/our-commitments</loc></url>
+  <url><loc>https://www.apollocorp.com/animal-testing</loc></url>
+  <url><loc>https://www.apollocorp.com/green-initiative</loc></url>
+  <url><loc>https://www.apollocorp.com/offices-locations</loc></url>
+  <url><loc>https://www.apollocorp.com/privacy</loc></url>
+  <url><loc>https://www.apollocorp.com/careers</loc></url>
+  <url><loc>https://www.apollocorp.com/compliance</loc></url>
+  <url><loc>https://www.apollocorp.com/accessibility</loc></url>
+  <url><loc>https://www.apollocorp.com/accessibility-policy</loc></url>
+  <url><loc>https://www.apollocorp.com/multi-year-accessibility-plan</loc></url>
+</urlset>
