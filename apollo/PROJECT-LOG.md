@@ -16,7 +16,7 @@
 | 3 | Footer | **Gotov i QA prošao** (komponenta `Footer`, sa ACCESSIBILITY kolonom) |
 | 4 | Šabloni (3) | Čeka |
 | 5 | Početna | **Gotova i QA prošao**: hero, sec-01, sec-02 (citati + parallax), sec-03, sec-05, footer |
-| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission. Sledeće: Our Commitments (vidi "Unutrašnje strane QA") |
+| 6 | Unutrašnje strane | Gotove i QA prošle: About, Products, svih 8 kategorija proizvoda, MSDS Information, Services, Research & Development, Distribution, Mission, Our Commitments. Sledeće: Animal Testing (vidi "Unutrašnje strane QA") |
 | 7 | Asseti | 58 slika (WebP, max 78 KB, alt tekst) uploadovano; 22 MSDS PDF-a uploadovana i povezana (`pdf:` ključevi u `build/assets.json`); 17 PDF-ova čeka Compliance stranu |
 | 8 | AODA strane | Čeka (treba email + plan 2026–2031) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
@@ -152,6 +152,7 @@ Poređenje pozicija (`pgcmp`) na 1440 / 1280 / 768 / 600 / 479 / 375px i pixel d
 | Research & Development | 1440/1280/768 sve se poklapa; pixel diff 0 na 1440/768/375 | Baner hpb-03 (isti fajl kao hpb-03-1.jpg). Logotipi desno: `.award-logo` (canada-best) i `.img-am` (cgb, wsib, canada-bmc) iz početne. Fotografija `.resp-img`. H1 umesto H2 originala |
 | Distribution | 1440/1280 sve se poklapa, pixel diff 0; 1024 poznati fluidni container | Mapa `.distri-img` (623px, `max-width:100%`): na originalu je fiksna i odsečena na ≤768, ovde se smanjuje (reflow) pa je strana na ≤768 kraća (90–178px). Greške u tekstu ("U.S,.", "Middle, East") prenete 1:1, u dokumentu kao odluka |
 | Mission | 1440/1280/768 sve se poklapa; pixel diff 0 na 1440/768/375 | Numerisana lista `.om-list` + `.om-item` (Century Gothic 16/26, mb 20, #222, padding-left 40). "What does Apollo do?" je komponenta What Apollo Does. Baner sa tačkicom (`$ChanceToShow: 2`). Prekinuta rečenica u poslednjem pasusu preneta 1:1, u dokumentu kao odluka |
+| Our Commitments | 1440/1280/768/600/375 sve se poklapa (na ≤768 samo pomak +60px jer original nema mobilni meni zbog JS greške); footer na originalu drugačiji zbog Bootstrap-a | Original učitava Bootstrap 3.3.7 (body 14/20 Helvetica) i grid iz main.css: col-md već od 481px, col-lg od 1200px. Klase `cm-*`; širine ≥1200 i faux-bold font ("CG Faux" = regularni Century Gothic sa sintetičkim bold-om, kao na originalu) u page head CSS. Kontrast: beli sloj 50% preko fiksne fotografije, narandžasta #A16800, plava #1873CC, traka rgba(0,156,86,.9), panel 70% (pseudo-element) iza naslova na vrhu → 34/34 teksta AA na 16 širina (alat `cmcontrast2.js/.py`, meri pozadinu 3px oko slova). 480–599px kolone ciljeva jedna ispod druge (INNOVATE prelazi preko teksta na originalu). Link WWW.ANJAC.COM podvučen + "(opens in a new tab)". "4 values " razmak vraćen preko `.cm-big.is-gap::after` (whtml skida razmak na kraju) |
 
 Zajedničke ispravke: `.hero-viewport` padding 20.8334% umesto 20.833333%, da visina banera bude tačno kao u originalu (1440px daje 300.000, a ne 299.984).
 
