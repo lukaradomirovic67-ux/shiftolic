@@ -1,0 +1,400 @@
+[
+ {
+  "ff": "mobile",
+  "slug": "/",
+  "score": 96,
+  "failed": [
+   {
+    "id": "target-size",
+    "title": "Touch targets do not have sufficient size or spacing.",
+    "items": [
+     "section.hero > div.hero-viewport > div.hero-dots > button.hero-dot",
+     "section.hero > div.hero-viewport > div.hero-dots > button.hero-dot",
+     "section.hero > div.hero-viewport > div.hero-dots > button.hero-dot"
+    ]
+   }
+  ],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "about",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "products",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "liquid-soap-sanitizers",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "body-wash",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "hair-care",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "skin-care",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "specialty-bath",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "kids-baby",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "nutraceuticals",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "gift-seasonal",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "msds-information",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "services",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "research-development",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "distribution",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "mission",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "our-commitments",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "animal-testing",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "green-initiative",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "offices-locations",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "privacy",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "careers",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "compliance",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "accessibility",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "accessibility-policy",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "multi-year-accessibility-plan",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "site-map",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "/",
+  "score": 96,
+  "failed": [
+   {
+    "id": "target-size",
+    "title": "Touch targets do not have sufficient size or spacing.",
+    "items": [
+     "section.hero > div.hero-viewport > div.hero-dots > button.hero-dot",
+     "section.hero > div.hero-viewport > div.hero-dots > button.hero-dot",
+     "section.hero > div.hero-viewport > div.hero-dots > button.hero-dot"
+    ]
+   }
+  ],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "about",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "products",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "liquid-soap-sanitizers",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "body-wash",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "hair-care",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "skin-care",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "specialty-bath",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "kids-baby",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "nutraceuticals",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "gift-seasonal",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "msds-information",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "services",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "research-development",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "distribution",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "mission",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "our-commitments",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "animal-testing",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "green-initiative",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "offices-locations",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "privacy",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "careers",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "compliance",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "accessibility",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "accessibility-policy",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "multi-year-accessibility-plan",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "site-map",
+  "score": 100,
+  "failed": [],
+  "version": "13.8.0"
+ }
+]
