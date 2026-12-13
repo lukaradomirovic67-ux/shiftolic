@@ -277,12 +277,16 @@
   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c908aa56d05266f719912_SDS%20-%20SAM%2039010%20White%20Tea%20AB%20Liquid%20Hand%20Soap.pdf"
  },
  "pdf:SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf": {
-  "id": "6b1c908a8b1d570b8a14cd5f",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c908a8b1d570b8a14cd5f_SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf"
+  "id": "6b1ed8f54e5ede99992805fe",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f54e5ede99992805fe_SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1c908a8b1d570b8a14cd5f"
  },
  "pdf:SDS_SAM_48629_Hand_Sanitizer_BZK.PDF": {
-  "id": "6b1c908a586e1db8a965f43d",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c908a586e1db8a965f43d_SDS_SAM_48629_Hand_Sanitizer_BZK.PDF"
+  "id": "6b1ed8f5b58a957e85905e54",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f5b58a957e85905e54_SDS_SAM_48629_Hand_Sanitizer_BZK.PDF",
+  "tagged": "2026-12-13",
+  "replaces": "6b1c908a586e1db8a965f43d"
  },
  "pdf:SAM 48986 and 49115 Vit E Hand sanitizer.pdf": {
   "id": "6b1c90a8c6bb20dd610c76ad",
@@ -297,8 +301,10 @@
   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c90a994e882bc458bee64_SAM_49435_49431_49428_Hand%20sanitizer_Ethyl_Alcohol_IPA.pdf"
  },
  "pdf:SDS - SAM 25487 Non-alcohol Foaming Hand Sanitizer.pdf": {
-  "id": "6b1c90a98624df7de73cb24d",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c90a98624df7de73cb24d_SDS%20-%20SAM%2025487%20Non-alcohol%20Foaming%20Hand%20Sanitizer.pdf"
+  "id": "6b1ed8f47c5d8da4c58196dd",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f47c5d8da4c58196dd_SDS%20-%20SAM%2025487%20Non-alcohol%20Foaming%20Hand%20Sanitizer.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1c90a98624df7de73cb24d"
  },
  "pdf:SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf": {
   "id": "6b1c90a98624df7de73cb266",
@@ -309,12 +315,16 @@
   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c90a932848fb23efd6ff3_SDS-%20SAM%2046034-%20Antibacterial%20Hand%20Soap%20-%20Spring%20Fresh.pdf"
  },
  "pdf:SDS - SAM 43087 Hand Sanitizer.pdf": {
-  "id": "6b1c90a932848fb23efd7001",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c90a932848fb23efd7001_SDS%20-%20SAM%2043087%20Hand%20Sanitizer.pdf"
+  "id": "6b1ed8f44e5ede99992805e6",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f44e5ede99992805e6_SDS%20-%20SAM%2043087%20Hand%20Sanitizer.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1c90a932848fb23efd7001"
  },
  "pdf:SDS - SAM 48709 Hand Sanitizer_Ethanol_70.pdf": {
-  "id": "6b1c90aaa56d05266f71a062",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1c90aaa56d05266f71a062_SDS%20-%20SAM%2048709%20Hand%20Sanitizer_Ethanol_70.pdf"
+  "id": "6b1ed8f424ac250d490a46a7",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f424ac250d490a46a7_SDS%20-%20SAM%2048709%20Hand%20Sanitizer_Ethanol_70.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1c90aaa56d05266f71a062"
  },
  "pdf:SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf": {
   "id": "6b1c90aa32848fb23efd7016",
@@ -373,23 +383,33 @@
   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ca8e3071d3641f0e92f90_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf"
  },
  "pdf:Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf": {
-  "id": "6b1ca8e3071d3641f0e92fa9",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ca8e3071d3641f0e92fa9_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf"
+  "id": "6b1ed8f3fa92d05ad5389368",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f3fa92d05ad5389368_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1ca8e3071d3641f0e92fa9"
  },
  "pdf:Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479079.pdf": {
-  "id": "6b1ca8e31b47d2172f245370",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ca8e31b47d2172f245370_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479079.pdf"
+  "id": "6b1ed8f42d6df66a48e57fd4",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f42d6df66a48e57fd4_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479079.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1ca8e31b47d2172f245370"
  },
  "pdf:Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_950ml_DIN_02479079.pdf": {
-  "id": "6b1ca8e3ae8b5c239c176843",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ca8e3ae8b5c239c176843_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_950ml_DIN_02479079.pdf"
+  "id": "6b1ed8f42d6df66a48e57ff7",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f42d6df66a48e57ff7_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_950ml_DIN_02479079.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1ca8e3ae8b5c239c176843"
  },
  "pdf:Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479052.pdf": {
-  "id": "6b1ca8e3ae8b5c239c176856",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ca8e3ae8b5c239c176856_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479052.pdf"
+  "id": "6b1ed8f424ac250d490a467e",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f424ac250d490a467e_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479052.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1ca8e3ae8b5c239c176856"
  },
  "pdf:Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_Conditioner_400ml_DIN_02479095.pdf": {
-  "id": "6b1ca8e3f9ad5c87366c5bf4",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ca8e3f9ad5c87366c5bf4_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_Conditioner_400ml_DIN_02479095.pdf"
+  "id": "6b1ed8f47c5d8da4c58196cf",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f47c5d8da4c58196cf_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_Conditioner_400ml_DIN_02479095.pdf",
+  "tagged": "2026-12-13",
+  "replaces": "6b1ca8e3f9ad5c87366c5bf4"
  }
 }
