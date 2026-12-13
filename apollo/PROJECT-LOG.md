@@ -251,3 +251,14 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | llms.txt | Nacrt `build/llms.txt` (25 strana + Site Map) za postavljanje pri izlasku |
 | Provere | axe-core 54 pokretanja (27 × 1280/375): 0 prekršaja (`qa/wcag/axe-summary.json`). Alt: 54 slike, 0 bez alt-a. PDF: 29 tagovano, 10 nije (5 MSDS, 5 CDFT; radni dokument 9 i 15) |
 | Izveštaj | https://claude.ai/artifact/7nEFD82EQkCKN1ecjbsyge |
+
+## Izmene 13. 12. 2026 (pristupačnost; sajt vizuelno isti)
+
+| Izmena | Detalji |
+|---|---|
+| 10 netagovanih PDF-ova | Tagovani (`tools/pdftag/`), piksel-identični, objavljeni |
+| 29 PDF-ova koje je klijent tagovao | Popravljeni alatom `tools/pdftag/pdffix.py` (podešavanja po fajlu u `pdffix-config.json`): svaka slika ima opis ili je artefakt, naslov + DisplayDocTitle, `Lang en-CA`, opisi linkova, `Tabs /S`, tabele, hijerarhija naslova, redosled čitanja. Svih 29 piksel-identično originalu (`check.py`) |
+| Linkovi | 29 novih asseta, 34 linka prebačena (MSDS 18, Compliance 12, Accessibility 2, Accessibility Policy 1, Multi-Year Plan 1). Tip linka, nova kartica (14 na MSDS) i `aria-label` nepromenjeni. `build/assets.json` (`repaired`, `replaces`) i `build/redirects-301.csv` ažurirani. Stari asseti ostaju u Webflow-u dok se ne potvrdi brisanje |
+| 2.5.8 Target Size (WCAG 2.2) | Providne površine za klik (`::after`) na footer linkovima i hero strelicama; footer i hero piksel-isti na 11/7 širina |
+| Footer "@ 2026" | Vidljivo isto; čitač ekrana čuje "Copyright 2026" |
+| Provere posle objave | axe WCAG 2.0 A/AA: **0 prekršaja** (54 pokretanja). axe 2.1/2.2 + best practice: samo Webflow bedž (`region`, nestaje uz Site plan) i `target-size`. axe ne vidi `::after` površine; merenjem je svaka footer i hero strelica ≥24 px, a tačkice slajdera prolaze kroz izuzetak "Equivalent" (strelice). Tastatura (kbaudit): svih 27 prolazi. veraPDF na svih 39 živih PDF-ova: samo fontovi nisu ugrađeni i nema PDF/UA oznake (nije WCAG). md5 živih 29 = lokalni popravljeni. Dokazi: `qa/wcag/*-2026-12-13.json` |

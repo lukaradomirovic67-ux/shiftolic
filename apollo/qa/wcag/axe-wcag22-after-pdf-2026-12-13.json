@@ -1,0 +1,3621 @@
+[
+ {
+  "slug": "/",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 3,
+    "nodes": [
+     {
+      "t": "button[aria-label=\"Show slide 1 of 3\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (12.7px by 12.7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px.",
+      "h": "<button type=\"button\" aria-label=\"Show slide 1 of 3\" aria-controls=\"hero-slides\" aria-current=\"true\" class=\"hero-dot is-active\"></button>"
+     },
+     {
+      "t": "button[aria-label=\"Show slide 2 of 3\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (12.7px by 12.7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px.",
+      "h": "<button type=\"button\" aria-label=\"Show slide 2 of 3\" aria-controls=\"hero-slides\" class=\"hero-dot\"></button>"
+     },
+     {
+      "t": "button[aria-label=\"Show slide 3 of 3\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (12.7px by 12.7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px.",
+      "h": "<button type=\"button\" aria-label=\"Show slide 3 of 3\" aria-controls=\"hero-slides\" class=\"hero-dot\"></button>"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 3,
+    "nodes": [
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .sec-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-title\">Health &amp; Wellness Products</h2>"
+     },
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">A premium developer of Private Label Health and Beauty Care Products, offering complete product categories, designed to compete equivalentl"
+     },
+     {
+      "t": ".lm-link[href$=\"products\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a aria-label=\"Learn more about our health and wellness products\" href=\"/products\" class=\"lm-link\">Learn more &gt;</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "about",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 12,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">About Apollo</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo Health and Beauty Care is the largest Private Label and Control Label Personal Care Manufacturer in Canada.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Apollo Health and Beauty Care has formidable penetration and distribution in the North American marketplace. Apollo also services customers"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "products",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 23,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Products</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We know that great results and exceptional services are what bring clients back again and again. Our products completely support our co"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">You’ll be proud to place your company identity on our impressive array of state-of-the-art formulations. We conduct constant evaluation"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Our lifestyles are sophisticated and stressful. We are living longer. As we live longer and as our stresses increase, the need for quality "
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "liquid-soap-sanitizers",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Liquid Soap</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">We have developed a new revolution of body washes geared to out-perform the competition.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Liquid Soap</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo prides itself in producing effective yet gentle liquid soap that washes away dirt, grime, and bacteria without stripping skin of"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "body-wash",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 18,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Body Wash</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Moisoturization studies are routinely performed using standard emollients to improve our formulations.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Body Wash</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo has analyzed trends in body wash usage and realizes that fragrance and colour play a significant role in the acceptance of the b"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "hair-care",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 18,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Hair Care</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Apollo creates next generation ingredients into our hair care line providing enhanced formulas.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Hair Care</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Our styling products are the edgiest on the market. Once again, the key is our superior ingredients designed specifically to match the "
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "skin-care",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 16,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Skin Care</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Apollo has a variety of formulations to help protect and nourish skin and to prevent skin damage.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Skin Care</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo has a variety of formulations to help protect and nourish skin and to prevent skin damage.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "specialty-bath",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Specialty Bath</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Revive yourself with the earth's finest ingredients found in Apollo's Specialty Bath formulations.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Specialty Bath</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo offers a wide array of specialty bath products all visually appealing and uniquely aromatic.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "kids-baby",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+      "h": "<p class=\"hero-cap-title\">Kids &amp; Bath Products</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">All baby products are manufactured to the highest grade possible to ensure baby's skin stays as soft as first born.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Kids &amp; Bath Products</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">All baby products are manufactured to the highest grade possible to ensure baby's skin stays as soft as first born.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "nutraceuticals",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 16,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Nutraceuticals</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">We have developed a top grade Nutraceutical and Therapeutic line ensuring quality and healthy results.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Nutraceuticals</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">The health of the consumer is Apollo's main concern.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "gift-seasonal",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 15,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Gifts Got Prettier</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">We have redefined gifts and seasonal by creating attractive gift basket bundled up with practical products.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Gift &amp; Seasonal</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">An excellent gift choice for your next corporate function or holiday event.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "msds-information",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 35,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">MSDS Information</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Click on the link to the full material safety data sheet.</p>"
+     },
+     {
+      "t": ".msds-item:nth-child(1) > .msds-link[rel=\"noopener\"][target=\"_blank\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a rel=\"noopener\" target=\"_blank\" href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b677f1448270b5d05e_SDS%20-%20SAM%2020000%20Hand%20Sani"
+     },
+     {
+      "t": ".msds-item:nth-child(2) > .msds-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b632f8e0f5923d5857_SDS%20-%20SAM%2029743%20Hand%20Sanitizer-Vitamin%20E.pdf\" class=\"m"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "services",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 13,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Services We Offer</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We take pride in our excellent service.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Superior product development and service commitment are the hallmarks of successful programs currently enjoyed by consumers in fifteen coun"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">We measure the quality, value and creativity of our products through the sales results and profit performance of our business partners.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "slug": "research-development",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 4,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Research and Development</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Industry-leading results and impacts.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Apollo operates within GMP (Good Manufacturing Practices) guidelines and the Company employs a team of dedicated Quality Assurance and Qual"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "distribution",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 4,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Distribution</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo also services customers throughout Central &amp; South America, Mexico, Europe, and Asia.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Today, Apollo manufactures and distributes personal care products on the world stage for companies such as Wal-Mart, Target and Loblaws. Ap"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Superior product development and service commitment are the hallmarks of successful programs currently enjoyed by consumers in fifteen coun"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "mission",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 15,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Our Mission</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Striving to succeed.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">It is with vigor and determination that we seek to remain the leading retailer-branded product development Company in the health and beauty"
+     },
+     {
+      "t": ".om-item:nth-child(1)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<li class=\"om-item\">Empower and challenge each of our Colleagues to ensure that Apollo is the strongest and most capable force within our marketplace.</li>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "our-commitments",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 31,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+      "h": "<h1 class=\"cm-h1\">A 5-YEAR CSR STRATEGY,<br>2021-2026</h1>"
+     },
+     {
+      "t": ".is-center",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+      "h": "<p class=\"cm-sub is-center\">PRAGMATIC AND EFFECTIVE, A DUAL ENVIRONMENTAL AND SOCIETAL PERSPECTIVE THAT BENEFITS BOTH PEOPLE AND THE PLANET</p>"
+     },
+     {
+      "t": ".cm-h2",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"cm-h2\">Our Commitments</h2>"
+     },
+     {
+      "t": ".is-orange",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+      "h": "<h3 class=\"cm-goal is-orange\">1. INNOVATE</h3>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "animal-testing",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 7,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Animal Testing</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">We pride ourselves on our excellent product safety record and are proud to work closely with our industry partners and scientific community"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "green-initiative",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 8,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Going Green</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We have eliminated the use of copiers, fax machines and mass printing by incorporating the use of an MFP</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "offices-locations",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 24,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Contact Us</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">How may we assist you?</p>"
+     },
+     {
+      "t": ".body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".col-6:nth-child(1) > .location-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"location-title\">Locations:</h2>"
+     }
+    ]
+   },
+   {
+    "id": "frame-tested",
+    "impact": "critical",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": "iframe",
+      "s": "Fix all of the following:\n  The iframe still has to be tested with axe-core",
+      "h": "<iframe src=\"https://www.google.c...\" title=\"Google map: Apollo H...\" width=\"400\" height=\"300\" loading=\"lazy\" allowfullscreen=\"\" class=\"google-maps-frame\">"
+     }
+    ]
+   }
+  ],
+  "passes": 46
+ },
+ {
+  "slug": "privacy",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 11,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Privacy</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We mean business.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">For each visitor to our Web page, our Web server automatically recognizes no information regarding the domain or e-mail address.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">We collect no information on consumers who browse our Web page. With respect to cookies: We do not set any cookies.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "careers",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Careers</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">How may we be of excellent service?</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(5)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">If you would like to submit your resume into Apollo's resume database, please send your resume in Word or PDF format to <a href=\"mailto:car"
+     },
+     {
+      "t": ".career-cta",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"mailto:careers@apollocorp.com\" class=\"career-cta\">careers@apollocorp.com</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "compliance",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 44,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Compliance</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-sub-title\">Accessibility</h2>"
+     },
+     {
+      "t": ".doc-list:nth-child(3) > .doc-item:nth-child(1)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<li class=\"doc-item\">"
+     },
+     {
+      "t": ".doc-list:nth-child(3) > .doc-item:nth-child(1) > .rm-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a aria-label=\"Read More: HRS 014 - AODA Customer Service Standard (PDF)\" href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "slug": "accessibility",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 19,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Accessibility</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-sub-title\">Accessibility at Apollo Health and Beauty Care</h2>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Read our accessibility policy and multi-year accessibility plan:</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "accessibility-policy",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 155,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Accessibility Policy</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Accessibility for Persons with Disabilities: Customer Service and IASR Standard</p>"
+     },
+     {
+      "t": ".col-8 > .body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Last Updated: June 30, 2016</p>"
+     },
+     {
+      "t": ".text-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39d580_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "multi-year-accessibility-plan",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 134,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Multi-Year Accessibility Plan</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">2013-2018 Multi Year Accessibility Plan</p>"
+     },
+     {
+      "t": ".aoda-list:nth-child(3) > .aoda-item:nth-child(1) > .text-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9ce1d934761ef550b_Multi-Year%20Accessibility%20Plan%202013-2018.pdf\" class=\"text-lin"
+     },
+     {
+      "t": ".text-link[href$=\"accessibility-policy\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"/accessibility-policy\" class=\"text-link\">Accessibility Policy</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "site-map",
+  "width": 1280,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 28,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Site Map</h1>"
+     },
+     {
+      "t": ".body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">All pages on the Apollo Health and Beauty Care website.</p>"
+     },
+     {
+      "t": ".text-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"/\" class=\"text-link\">Home</a>"
+     },
+     {
+      "t": ".text-link[href$=\"about\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"/about\" class=\"text-link\">About</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "/",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 5,
+    "nodes": [
+     {
+      "t": "button[aria-label=\"Show slide 1 of 3\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (3.7px by 3.7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 0px instead of at least 24px.",
+      "h": "<button type=\"button\" aria-label=\"Show slide 1 of 3\" aria-controls=\"hero-slides\" aria-current=\"true\" class=\"hero-dot is-active\"></button>"
+     },
+     {
+      "t": "button[aria-label=\"Show slide 2 of 3\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (3.7px by 3.7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 0px instead of at least 24px.",
+      "h": "<button type=\"button\" aria-label=\"Show slide 2 of 3\" aria-controls=\"hero-slides\" class=\"hero-dot\"></button>"
+     },
+     {
+      "t": "button[aria-label=\"Show slide 3 of 3\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (3.7px by 3.7px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 0px instead of at least 24px.",
+      "h": "<button type=\"button\" aria-label=\"Show slide 3 of 3\" aria-controls=\"hero-slides\" class=\"hero-dot\"></button>"
+     },
+     {
+      "t": ".ft-sub-item:nth-child(1) > .w--current[href=\"/\"][aria-current=\"page\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" aria-current=\"page\" class=\"ft-sub-link w--current\">Home</a>"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .sec-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-title\">Health &amp; Wellness Products</h2>"
+     },
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+      "h": "<p class=\"body-copy\">A premium developer of Private Label Health and Beauty Care Products, offering complete product categories, designed to compete equivalentl"
+     },
+     {
+      "t": ".lm-link[href$=\"products\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+      "h": "<a aria-label=\"Learn more about our health and wellness products\" href=\"/products\" class=\"lm-link\">Learn more &gt;</a>"
+     },
+     {
+      "t": ".quote[aria-label=\"1 of 3\"][role=\"group\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<div aria-label=\"1 of 3\" role=\"group\" aria-roledescription=\"slide\" class=\"quote\">Apollo leverages unique expertise and experience in developing national brand-e"
+     }
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "tags": [
+     "wcag21a",
+     "wcag253"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": "button[aria-label=\"Previous quote\"]",
+      "s": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+      "h": "<button type=\"button\" aria-label=\"Previous quote\" aria-controls=\"quotes-list\" class=\"quotes-arrow is-prev\"><span aria-hidden=\"true\">←</span></button>"
+     },
+     {
+      "t": "button[aria-label=\"Next quote\"]",
+      "s": "Fix any of the following:\n  Unable to determine if the visible text is part of the accessible name",
+      "h": "<button type=\"button\" aria-label=\"Next quote\" aria-controls=\"quotes-list\" class=\"quotes-arrow is-next\"><span aria-hidden=\"true\">→</span></button>"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "slug": "about",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 12,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">About Apollo</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo Health and Beauty Care is the largest Private Label and Control Label Personal Care Manufacturer in Canada.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Apollo Health and Beauty Care has formidable penetration and distribution in the North American marketplace. Apollo also services customers"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "products",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 23,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Products</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We know that great results and exceptional services are what bring clients back again and again. Our products completely support our co"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">You’ll be proud to place your company identity on our impressive array of state-of-the-art formulations. We conduct constant evaluation"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Our lifestyles are sophisticated and stressful. We are living longer. As we live longer and as our stresses increase, the need for quality "
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "liquid-soap-sanitizers",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Liquid Soap</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">We have developed a new revolution of body washes geared to out-perform the competition.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Liquid Soap</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo prides itself in producing effective yet gentle liquid soap that washes away dirt, grime, and bacteria without stripping skin of"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "body-wash",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 18,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Body Wash</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Moisoturization studies are routinely performed using standard emollients to improve our formulations.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Body Wash</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo has analyzed trends in body wash usage and realizes that fragrance and colour play a significant role in the acceptance of the b"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "hair-care",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 18,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Hair Care</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Apollo creates next generation ingredients into our hair care line providing enhanced formulas.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Hair Care</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Our styling products are the edgiest on the market. Once again, the key is our superior ingredients designed specifically to match the "
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "skin-care",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 16,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Skin Care</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Apollo has a variety of formulations to help protect and nourish skin and to prevent skin damage.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Skin Care</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo has a variety of formulations to help protect and nourish skin and to prevent skin damage.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "specialty-bath",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Specialty Bath</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">Revive yourself with the earth's finest ingredients found in Apollo's Specialty Bath formulations.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Specialty Bath</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo offers a wide array of specialty bath products all visually appealing and uniquely aromatic.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "kids-baby",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+      "h": "<p class=\"hero-cap-title\">Kids &amp; Bath Products</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">All baby products are manufactured to the highest grade possible to ensure baby's skin stays as soft as first born.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Kids &amp; Bath Products</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">All baby products are manufactured to the highest grade possible to ensure baby's skin stays as soft as first born.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "nutraceuticals",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 16,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Nutraceuticals</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">We have developed a top grade Nutraceutical and Therapeutic line ensuring quality and healthy results.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Nutraceuticals</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">The health of the consumer is Apollo's main concern.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "gift-seasonal",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 15,
+    "nodes": [
+     {
+      "t": ".hero-cap-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"hero-cap-title\">Gifts Got Prettier</p>"
+     },
+     {
+      "t": ".hero-cap-text",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements",
+      "h": "<p class=\"hero-cap-text\">We have redefined gifts and seasonal by creating attractive gift basket bundled up with practical products.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Gift &amp; Seasonal</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">An excellent gift choice for your next corporate function or holiday event.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "msds-information",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 35,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">MSDS Information</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Click on the link to the full material safety data sheet.</p>"
+     },
+     {
+      "t": ".msds-item:nth-child(1) > .msds-link[rel=\"noopener\"][target=\"_blank\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a rel=\"noopener\" target=\"_blank\" href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b677f1448270b5d05e_SDS%20-%20SAM%2020000%20Hand%20Sani"
+     },
+     {
+      "t": ".msds-item:nth-child(2) > .msds-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b632f8e0f5923d5857_SDS%20-%20SAM%2029743%20Hand%20Sanitizer-Vitamin%20E.pdf\" class=\"m"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "services",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 13,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Services We Offer</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We take pride in our excellent service.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Superior product development and service commitment are the hallmarks of successful programs currently enjoyed by consumers in fifteen coun"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">We measure the quality, value and creativity of our products through the sales results and profit performance of our business partners.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "slug": "research-development",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 4,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Research and Development</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Industry-leading results and impacts.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Apollo operates within GMP (Good Manufacturing Practices) guidelines and the Company employs a team of dedicated Quality Assurance and Qual"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "distribution",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 4,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Distribution</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo also services customers throughout Central &amp; South America, Mexico, Europe, and Asia.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Today, Apollo manufactures and distributes personal care products on the world stage for companies such as Wal-Mart, Target and Loblaws. Ap"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Superior product development and service commitment are the hallmarks of successful programs currently enjoyed by consumers in fifteen coun"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "mission",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 15,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Our Mission</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Striving to succeed.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">It is with vigor and determination that we seek to remain the leading retailer-branded product development Company in the health and beauty"
+     },
+     {
+      "t": ".om-item:nth-child(1)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<li class=\"om-item\">Empower and challenge each of our Colleagues to ensure that Apollo is the strongest and most capable force within our marketplace.</li>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "our-commitments",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 31,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+      "h": "<h1 class=\"cm-h1\">A 5-YEAR CSR STRATEGY,<br>2021-2026</h1>"
+     },
+     {
+      "t": ".is-center",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element",
+      "h": "<p class=\"cm-sub is-center\">PRAGMATIC AND EFFECTIVE, A DUAL ENVIRONMENTAL AND SOCIETAL PERSPECTIVE THAT BENEFITS BOTH PEOPLE AND THE PLANET</p>"
+     },
+     {
+      "t": ".cm-h2",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"cm-h2\">Our Commitments</h2>"
+     },
+     {
+      "t": ".is-orange",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h3 class=\"cm-goal is-orange\">1. INNOVATE</h3>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "animal-testing",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 7,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Animal Testing</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">We pride ourselves on our excellent product safety record and are proud to work closely with our industry partners and scientific community"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "green-initiative",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 8,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Going Green</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We have eliminated the use of copiers, fax machines and mass printing by incorporating the use of an MFP</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "offices-locations",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 24,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Contact Us</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">How may we assist you?</p>"
+     },
+     {
+      "t": ".body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".col-6:nth-child(1) > .location-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"location-title\">Locations:</h2>"
+     }
+    ]
+   },
+   {
+    "id": "frame-tested",
+    "impact": "critical",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": "iframe",
+      "s": "Fix all of the following:\n  The iframe still has to be tested with axe-core",
+      "h": "<iframe src=\"https://www.google.c...\" title=\"Google map: Apollo H...\" width=\"400\" height=\"300\" loading=\"lazy\" allowfullscreen=\"\" class=\"google-maps-frame\">"
+     }
+    ]
+   }
+  ],
+  "passes": 46
+ },
+ {
+  "slug": "privacy",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 11,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Privacy</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We mean business.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">For each visitor to our Web page, our Web server automatically recognizes no information regarding the domain or e-mail address.</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">We collect no information on consumers who browse our Web page. With respect to cookies: We do not set any cookies.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "careers",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Careers</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">How may we be of excellent service?</p>"
+     },
+     {
+      "t": ".body-copy:nth-child(5)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">If you would like to submit your resume into Apollo's resume database, please send your resume in Word or PDF format to <a href=\"mailto:car"
+     },
+     {
+      "t": ".career-cta",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"mailto:careers@apollocorp.com\" class=\"career-cta\">careers@apollocorp.com</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "compliance",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 44,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Compliance</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-sub-title\">Accessibility</h2>"
+     },
+     {
+      "t": ".doc-list:nth-child(3) > .doc-item:nth-child(1)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<li class=\"doc-item\">"
+     },
+     {
+      "t": ".doc-list:nth-child(3) > .doc-item:nth-child(1) > .rm-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a aria-label=\"Read More: HRS 014 - AODA Customer Service Standard (PDF)\" href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "slug": "accessibility",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 19,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Accessibility</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-sub-title\">Accessibility at Apollo Health and Beauty Care</h2>"
+     },
+     {
+      "t": ".body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     },
+     {
+      "t": ".body-copy:nth-child(4)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Read our accessibility policy and multi-year accessibility plan:</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "accessibility-policy",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 155,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Accessibility Policy</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Accessibility for Persons with Disabilities: Customer Service and IASR Standard</p>"
+     },
+     {
+      "t": ".col-8 > .body-copy:nth-child(3)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">Last Updated: June 30, 2016</p>"
+     },
+     {
+      "t": ".text-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39d580_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ },
+ {
+  "slug": "multi-year-accessibility-plan",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 134,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Multi-Year Accessibility Plan</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">2013-2018 Multi Year Accessibility Plan</p>"
+     },
+     {
+      "t": ".aoda-list:nth-child(3) > .aoda-item:nth-child(1) > .text-link",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9ce1d934761ef550b_Multi-Year%20Accessibility%20Plan%202013-2018.pdf\" class=\"text-lin"
+     },
+     {
+      "t": ".text-link[href$=\"accessibility-policy\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"/accessibility-policy\" class=\"text-link\">Accessibility Policy</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "slug": "site-map",
+  "width": 375,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     {
+      "t": ".w-webflow-badge",
+      "s": "Fix any of the following:\n  Some page content is not contained by landmarks",
+      "h": "<a class=\"w-webflow-badge\" href=\"https://webflow.com?utm_campaign=brandjs\">"
+     }
+    ]
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "tags": [
+     "wcag22aa",
+     "wcag258"
+    ],
+    "n": 2,
+    "nodes": [
+     {
+      "t": ".ft-sub-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Target has insufficient size (32px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 15.6px instead of at least 24px.",
+      "h": "<a href=\"/\" class=\"ft-sub-link\">Home</a>"
+     },
+     {
+      "t": ".is-linkedin",
+      "s": "Fix any of the following:\n  Target has insufficient size (18px by 23px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 17px instead of at least 24px.",
+      "h": "<a href=\"https://www.linkedin.com/company/apollo-health-and-beauty-care\" target=\"_blank\" class=\"ft-sub-link is-linkedin w-inline-block\">"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 28,
+    "nodes": [
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Site Map</h1>"
+     },
+     {
+      "t": ".body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">All pages on the Apollo Health and Beauty Care website.</p>"
+     },
+     {
+      "t": ".text-link[href=\"/\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"/\" class=\"text-link\">Home</a>"
+     },
+     {
+      "t": ".text-link[href$=\"about\"]",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<a href=\"/about\" class=\"text-link\">About</a>"
+     }
+    ]
+   }
+  ],
+  "passes": 42
+ }
+]
