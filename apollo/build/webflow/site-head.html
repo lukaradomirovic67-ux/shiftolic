@@ -41,4 +41,16 @@ main:focus{outline:none}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
  .js-fade{opacity:1!important;transform:none!important}
 }
+/* WCAG 2.5.8 Target Size: invisible 24px pointer area for the small footer links (no visual change).
+   Row 1 grows upward; links that wrap to a 2nd row (marked .is-wrapped by the footer script) grow downward. */
+.ft-sub-link{position:relative}
+.ft-sub-link::after{content:"";position:absolute;left:0;right:0;top:-10px;bottom:0}
+.ft-sub-item.is-wrapped .ft-sub-link::after{top:0;bottom:-10px}
+.ft-sub-link.is-linkedin::after{left:-3px;right:-3px;top:-1px;bottom:0}
+.ft-sub-item.is-wrapped .ft-sub-link.is-linkedin::after{top:0;bottom:-1px}
+/* Hero Previous/Next scale with the viewport (10px on phones): 24px minimum pointer area, grown inward/upward.
+   With these at 24px the slide dots meet 2.5.8 through the "equivalent control" exception. */
+.hero-arrow::after{content:"";position:absolute;bottom:0;width:max(100%,24px);height:max(100%,24px)}
+.hero-arrow.is-prev::after{left:0}
+.hero-arrow.is-next::after{right:0}
 </style>

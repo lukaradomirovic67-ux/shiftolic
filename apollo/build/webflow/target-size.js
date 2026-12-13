@@ -1,0 +1,2 @@
+/* WCAG 2.5.8: mark footer links that wrapped to a second row, so their hit area grows downward */
+(function(){function f(){var l=document.querySelectorAll('.ft-sub-item');if(!l.length)return;var t=l[0].offsetTop;for(var i=0;i<l.length;i++){l[i].classList.toggle('is-wrapped',l[i].offsetTop>t+2)}}f();addEventListener('load',f);addEventListener('resize',f);if(document.fonts)document.fonts.ready.then(f)})();
