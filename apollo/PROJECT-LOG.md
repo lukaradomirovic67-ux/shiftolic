@@ -179,7 +179,7 @@ Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
 
 | Kriterijum | Nivo | Status | Kako / dokaz |
 |---|---|---|---|
-| 1.1.1 Non-text Content | A | Ispunjeno | Sve slike imaju alt (0 bez alt-a); dekorativne `alt=""`; baneri sa tekstom imaju ceo tekst u alt-u; logotipi nagrada opisni alt; LinkedIn ikonica skriven tekst; mapa `iframe` ima `title` |
+| 1.1.1 Non-text Content | A | Ispunjeno | Sve slike imaju alt (0 bez alt-a); dekorativne `alt=""`; baneri sa tekstom imaju ceo tekst u alt-u; logotipi nagrada opisni alt; LinkedIn ikonica skriven tekst; mapa `iframe` ima `title`. PDF-ovi (13. 12.): svih 39 tagovano, svaka slika ima opis ili je artefakt |
 | 1.2.1 Audio-only and Video-only | A | Nije primenljivo | Sajt nema audio ni video |
 | 1.2.2 Captions (Prerecorded) | A | Nije primenljivo | Nema videa |
 | 1.2.3 Audio Description or Media Alternative | A | Nije primenljivo | Nema videa |
