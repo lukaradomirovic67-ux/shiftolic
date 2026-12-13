@@ -3,3 +3,4 @@ build/uploads/
 # original PDFs are large; they are re-downloadable from the live site
 source/**/*.pdf
 tools/pdftag/out/
+__pycache__/

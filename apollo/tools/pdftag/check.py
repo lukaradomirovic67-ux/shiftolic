@@ -97,7 +97,8 @@ def walk(e, pn, depth, out):
 
 root = pdf.Root.StructTreeRoot
 out = []
-walk(root.K, 0, 0, out)
+for top in (list(root.K) if isinstance(root.K, pikepdf.Array) else [root.K]):
+    walk(top, 0, 0, out)
 words_tree = re.findall(r'\w+', ' '.join(x[2] for x in out if not x[2].startswith('[alt]')))
 print('struct elements:', len(out), 'words in tree:', len(words_tree))
 from collections import Counter

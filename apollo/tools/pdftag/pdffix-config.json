@@ -1,0 +1,704 @@
+[
+ {
+  "title": "Safety Data Sheet: Antibacterial Liquid Hand Soap (SAM 45999)",
+  "figures": {
+   "alt": {
+    "1": "Apollo Health and Beauty Care logo",
+    "2": "GHS hazard pictogram: exclamation mark (irritant, harmful)"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Clean and Clear Deep Cleaning Astringent (SAM 51211)",
+  "figures": {},
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Skin Relief Lotion (SAM 52228)",
+  "figures": {
+   "alt": {
+    "0": "Apollo Health and Beauty Care logo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1",
+    "others": "/H2"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer (SAM 54075)",
+  "figures": {
+   "alt": {
+    "0": "Apollo Health and Beauty Care logo",
+    "5": "GHS hazard pictogram: flame (flammable)"
+   },
+   "retag": {
+    "3": "/P",
+    "4": "/P"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1",
+    "others": "/H2"
+   },
+   "reorder": [
+    {
+     "move": "^\\s*1\\. IDENTIFICATION",
+     "before": "^Product identifier"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Antibacterial Liquid Hand Soap (SAM 54646)",
+  "figures": {
+   "alt": {
+    "1": "Apollo Health and Beauty Care logo",
+    "2": "GHS hazard pictogram: exclamation mark (irritant, harmful)"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Anti-Dandruff Shampoo (SAM 55530)",
+  "figures": {
+   "alt": {
+    "1": "Apollo Health and Beauty Care logo",
+    "2": "GHS hazard pictogram: exclamation mark (irritant, harmful)",
+    "3": "Apollo",
+    "4": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Itchy Scalp Care Anti-Dandruff Shampoo (SAM 55790)",
+  "figures": {
+   "alt": {
+    "1": "Apollo Health and Beauty Care logo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Vitamin E Hand Sanitizer (SAM 48986 and 49115)",
+  "figures": {
+   "alt": {
+    "0": "Apollo Health and Beauty Care logo",
+    "3": "GHS hazard pictogram: flame (flammable)",
+    "13": "NFPA 704 hazard diamond: health 2, flammability 3, instability 0, no special hazard"
+   },
+   "retag": {
+    "1": "/P",
+    "6": "/Div",
+    "7": "/Div",
+    "8": "/P",
+    "9": "/Div"
+   }
+  },
+  "headings": {
+   "artifact": [
+    0
+   ],
+   "retag": {
+    "23": "/P"
+   },
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Foaming Hand Sanitizer (SAM 49506)",
+  "figures": {},
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer, Ethyl Alcohol and Isopropyl Alcohol (SAM 49435, 49431, 49428)",
+  "figures": {},
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer (SAM 20000)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer with Vitamin E (SAM 29743)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer with Aloe (SAM 29744)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Advanced Hand Sanitizer (SAM 38028)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Advanced Aloe Hand Sanitizer (SAM 38428)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer with Aloe, Rev 2 (SAM 38428)",
+  "figures": {},
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Antibacterial Liquid Hand Soap with Moisturizers (SAM 38723)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Spring Water Antibacterial Hand Soap (SAM 38840)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Antibacterial Moisturizing Body Wash (SAM 38849)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Spring Fresh Foaming Hand Soap (SAM 38892)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: White Tea Antibacterial Liquid Hand Soap (SAM 39010)",
+  "figures": {
+   "alt": {
+    "11": "Apollo Health and Beauty Care logo",
+    "32": "Apollo",
+    "33": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Hand Sanitizer Rapidgel (SAM 48774, 48776, 48833)",
+  "figures": {
+   "alt": {
+    "0": "UL logo",
+    "3": "UL logo",
+    "19": "GHS hazard pictogram: flame (flammable)"
+   },
+   "retag": {
+    "7": "/P",
+    "8": "/P"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1",
+    "others": "/H2"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: Antibacterial Hand Soap, Spring Fresh (SAM 46034)",
+  "figures": {
+   "alt": {
+    "0": "Apollo"
+   }
+  },
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Safety Data Sheet: OTC Hand Sanitizer (SAM 49119)",
+  "figures": {},
+  "headings": {
+   "sections": {
+    "match": "^\\s*(SECTION\\s+)?\\d{1,2}\\s*(\\.|–|--|-)\\s*[A-Z][A-Z0-9 /,&()'’\\-–]+\\s*$",
+    "tag": "/H1"
+   }
+  }
+ },
+ {
+  "title": "Accessibility for Persons with Disabilities: Customer Service and IASR Standard",
+  "figures": {
+   "alt": {
+    "0": "Apollo Health and Beauty Care logo"
+   }
+  },
+  "headings": {
+   "rules": [
+    {
+     "match": "^\\s*Accessibility for Persons with Disabilities: Customer Service",
+     "tag": "/H1"
+    },
+    {
+     "match": "^\\s*\\d{1,2}\\.0\\s+[A-Z][A-Z ,&:\\-]+\\s*$",
+     "tag": "/H2"
+    },
+    {
+     "match": "^\\s*\\d{1,2}\\.[1-9]\\s+[A-Z][A-Za-z ,&/\\-]+:?\\s*$",
+     "tag": "/H3"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Environmental, Health & Safety Policy (HSS 001)",
+  "figures": {
+   "alt": {
+    "0": "Apollo Health and Beauty Care logo",
+    "1": "Signature of the President and Chairman",
+    "2": "Signature"
+   }
+  },
+  "headings": {
+   "rules": [
+    {
+     "match": "^\\s*Environmental, Health & Safety Policy\\s*$",
+     "tag": "/H1"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Multi-Year Accessibility Plan 2013–2018",
+  "figures": {
+   "alt": {
+    "0": "Apollo Health and Beauty Care logo"
+   }
+  },
+  "headings": {
+   "rules": [
+    {
+     "match": "^\\s*Multi Year Accessibility Plan\\s*$",
+     "tag": "/H1"
+    },
+    {
+     "match": "^\\s*(Statement of Commitment|Accessibility for Ontarians with Disabilities Act, 2005 \\(AODA\\)|Multi-Year Accessibility Plan .{1,3} Development Process|Next Steps:|For More Information or Feedback:)\\s*$",
+     "tag": "/H2"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Apollo Health and Beauty Care 2016 Sustainability Report",
+  "figures": {
+   "mode": "deep",
+   "images": {
+    "085f1a163ab3": "Apollo Health and Beauty Care Inc. logo",
+    "6bfad1df270d": "",
+    "f4a6ad7397a9": "",
+    "b4d34320794f": "Photo of Charles Wachsberg",
+    "7a59fd58376d": "Photo of Richard Wachsberg",
+    "6d7f396eb251": "",
+    "e399407c368e": "",
+    "3c75d73b5eeb": "Baby shampoo, baby oil and bubble bath bottles",
+    "0fdd4d25927f": "Antiseptic mouthwash bottle",
+    "41b94600d616": "Body wash bottles",
+    "cfd52f98f6d9": "Skin care lotions and creams",
+    "b3a20260cbb3": "Household cleaning products",
+    "8041fd16e88b": "Hand sanitizer bottles",
+    "f61577b2bf1f": "Liquid and foaming hand soaps",
+    "8573818591f2": "Gift set with bath products",
+    "47583752a858": "Hair care products",
+    "9fa5cd929201": "",
+    "1cce3af6ede1": "",
+    "7133b728bd12": "",
+    "0d866f6777f3": "",
+    "6ea068872522": "",
+    "ee316259d311": "",
+    "04c6670871ed": "Toronto Hydro logo",
+    "6d7be99f5763": "",
+    "fc8da52b74e2": "",
+    "2e8064f6ee48": "Pie chart, GHG emissions by source: waste generation 41%, natural gas 38%, employee commuting 12%, electricity 6%, wastewater generation 3%, flight business travel 0%, road business travel 0%, paper use 0%.",
+    "0e0bb0720a3c": "Diagram of GHG emission scopes. Scope 1, direct emissions: fuel combustion in stationary sources, fuel combustion in owned mobile sources, refrigerant losses. Scope 2, indirect energy emissions: purchased electricity, steam and cooling. Scope 3, other indirect emissions: waste disposal, employee commuting, business travel. All feed into GHG emission sources: CO2, CH4, N2O, SF6, HFCs and PFCs.",
+    "d1a90c995709": "Pie chart, GHG emissions by scope: Scope 3 56%, Scope 1 38%, Scope 2 6%.",
+    "66015f9c5b09": "",
+    "6289b8d503ca": "",
+    "0a9078d3927b": "",
+    "177335107ccb": "",
+    "eb43503dce41": "",
+    "36f807cd1d21": "",
+    "bd45c8b30cb3": "",
+    "bb345db838a3": "",
+    "708a3aa6c871": "Word cloud: Prevention, Green, pollution, chemistry, Improved, Safer, Environmental, health, Source, human, reduction",
+    "038729ef4c7d": "",
+    "3a7242ee3dca": "",
+    "a75f354e5f11": "",
+    "fd8669f755e5": "Canada's Best Managed Companies logo",
+    "759882934955": "Certified Sustainable Palm Oil (RSPO) logo",
+    "5a48e5a4caf8": "ICMAD, Independent Cosmetic Manufacturers and Distributors logo",
+    "0049312bf2b9": "This report provides an update on key aspects of Apollo's sustainability achievements for 2016. We have used the Global Reporting Initiative (GRI) guidelines and the US EPA website as a reference in preparing this report. We trust that you will find it interesting and informative. We seek feedback from you, our stakeholders, to guide us in the future reporting. Please send your comments to compliance@apollocorp.com.",
+    "b04edfcf7367": "Apollo Health and Beauty Care Inc. logo",
+    "6fbe706a6e29": "",
+    "a7c55a1b8cf7": "",
+    "0949857ec8ad": "",
+    "1bba086305e3": "",
+    "78a3f08dbddb": "",
+    "2ea6f8e3b0ee": "",
+    "f823566973b0": "",
+    "711eed8515bb": "",
+    "c88e97bf1ef8": "",
+    "f686fe335464": "",
+    "08a46d6ec34f": "",
+    "fc6b380c1bb8": "",
+    "a009875afe24": "",
+    "8d17d6aa8de3": "",
+    "12d3af7423f6": "",
+    "c7c0fc100e48": "",
+    "223d102e53df": "",
+    "5dd591799dc6": "",
+    "3c82dfb08b14": "",
+    "700472bd3b84": "New",
+    "308cf9ccfb19": "",
+    "2e4c845e0edb": "",
+    "eb8f52473259": "",
+    "c15f548b7e85": "",
+    "5245e38686f2": "",
+    "10b891b53ad5": "",
+    "dc238c7b889c": "",
+    "e96296960ce6": "",
+    "d4ca69977066": "",
+    "433de6df3fd8": "",
+    "82c8b3c333f7": "",
+    "33fad95c3189": "",
+    "24c1ef4a6820": "",
+    "e0568a8f18be": "",
+    "56207f3bd5d2": "",
+    "1652c657772e": "",
+    "5e8ac8512ac7": "",
+    "9b8fc811e51b": "",
+    "ab25aac39048": "",
+    "618827d8ab53": "THINK Green Solutions logo",
+    "d4515a1c0355": "",
+    "05e3861e6a29": "",
+    "47e3139e19e1": "",
+    "53f3724638ce": "",
+    "fecc416be101": "",
+    "8cac36f50e8c": "",
+    "4c43899f3a8d": "",
+    "7d09ea6173d9": "",
+    "a11dd5c794ef": "",
+    "5106ddd00570": "",
+    "8fca71ec3eee": "",
+    "d306e3243d18": "",
+    "4fa63fc0682f": "",
+    "c1e8b2767492": "",
+    "ee547ead8ef7": "",
+    "170c43acb2bd": "",
+    "d8cc45c206c5": "",
+    "773f8dd64033": "",
+    "601e4c61b3c7": "",
+    "757682233f08": "",
+    "b54d47a72314": "",
+    "3772af520e18": "",
+    "1f9af7711379": "",
+    "a9d161e7842f": "",
+    "a0e33253b944": "",
+    "e3d57c140af3": "",
+    "56769093a773": "",
+    "6c5a790e20bc": "",
+    "d01525f49c27": "",
+    "9ed3d1465cb4": ""
+   }
+  },
+  "headings": {
+   "rules": [
+    {
+     "match": "^\\s*2016 SUSTAINABILITY REPORT\\s*$",
+     "tag": "/H1"
+    },
+    {
+     "match": "^\\s*(A Message from Our Chief Executive Officers|Company Overview|WHO WE ARE|OUR GLOBAL REACH|OUR PRODUCTS|Our Commitment to Sustainability|Our Goals and Aspirations|2020 Goals|Affiliations and Accreditations)\\s*$",
+     "tag": "/H2"
+    },
+    {
+     "match": "^\\s*(ENERGY|CARBON( FOOTPRINT)?|FOOTPRINT|WASTE|WATER|CHEMISTRY|SUPPLY( CHAIN)?|CHAIN)\\s*$",
+     "tag": "/H2",
+     "pages": [
+      12,
+      15,
+      18,
+      21,
+      24,
+      27
+     ]
+    },
+    {
+     "match": "^\\s*(Achieving Excellence( While Saving Energy)?|While Saving Energy|Energy: What Sets Us Apart|Planning Today for a( Greener Tomorrow)?|Greener Tomorrow|GHG Emissions by (Source|Scope)|Carbon Footprint: What Sets Us Apart|Maximizing Value and( Minimizing Waste)?|Minimizing Waste|Waste: What Sets Us Apart|Leading the Way with( Innovative Solutions)?|Innovative Solutions|Water: What Sets Us Apart|Formulating For a( Greener Tomorrow)?|Chemistry: What Sets Us Apart|Supporting Sustainability( At All Stages)?|At All Stages|Supply Chain: What Sets Us Apart)\\s*$",
+     "tag": "/H3"
+    },
+    {
+     "match": "^\\s*(ENERGY|CARBON( FOOTPRINT)?|FOOTPRINT|WASTE|WATER|CHEMISTRY|SUPPLY( CHAIN)?|CHAIN)\\s*$",
+     "tag": "/H3",
+     "pages": [
+      31
+     ]
+    }
+   ],
+   "others": "/P"
+  },
+  "sort_pages": true
+ },
+ {
+  "title": "Apollo Health and Beauty Care 2015 Sustainability Report",
+  "figures": {
+   "mode": "deep",
+   "images": {
+    "7203bcd90f88": "Apollo Health and Beauty Care head office at One Apollo Place, Toronto",
+    "8d07a9b7c76d": "Apollo Health and Beauty Care Inc. logo",
+    "1ac11b6354b6": "Baby shampoo and baby oil bottles",
+    "512122e2fbdb": "",
+    "8041fd16e88b": "Hand sanitizer bottles",
+    "ab7638a520d4": "Hair care products",
+    "3bbc07836736": "",
+    "cbe2b8ad8815": "",
+    "67b881f19e2f": "",
+    "5803641af854": "",
+    "04e25ebd10fa": "",
+    "d3ad4bc3bffc": "",
+    "695f7047855e": "",
+    "c10aa2d62695": "",
+    "8f588657cc33": "",
+    "c2e567890498": "",
+    "53b60c9cd001": "",
+    "e9c38f0ce16c": "",
+    "1e5a84e4374f": "",
+    "7643ea13ce1e": "",
+    "35ac58bf4e45": "",
+    "fe8da511df87": "",
+    "5f39581c4cea": "",
+    "fd8669f755e5": "Canada's Best Managed Companies logo",
+    "785f86765c41": "Apollo Health and Beauty Care Inc. logo",
+    "2badf8d33ea7": "",
+    "5a905dcc44ec": "",
+    "aa2cc9a4f946": "",
+    "42879b072512": "",
+    "3bb10925ba26": "",
+    "ca8440969616": "",
+    "5330e69ce7e5": "",
+    "49c8526ec8d4": "",
+    "ef9f384ca417": "",
+    "9276600d05c6": "",
+    "402b16018ea5": "",
+    "ac617f363950": "",
+    "aaf54154c4ab": "",
+    "e067aeb0b489": "",
+    "97ba695161ef": "",
+    "21624483c2e6": "",
+    "b171b5ede760": "",
+    "19c721c74718": "",
+    "b71b266bdaf5": "",
+    "e7e45724b8db": "",
+    "ac0b213e7a2d": "",
+    "804b6b3e7c86": "",
+    "b35c485ded10": "",
+    "1caaf297f0a8": "",
+    "fb987f1dca81": "",
+    "847c979c5e70": "",
+    "7f3cf4b6b4aa": "",
+    "5cbd59faa550": "",
+    "92c9e89a24fe": "",
+    "64947a44e08c": "",
+    "266709bc7490": "",
+    "54bdfe8c14b1": "",
+    "b7a24fdfd6ba": "",
+    "124229d0d2bb": "",
+    "d8cc45c206c5": "",
+    "fb5bfb9403fb": ""
+   }
+  },
+  "headings": {
+   "rules": [
+    {
+     "match": "^\\s*(A Message from Our Owners|Company Overview|WHO WE ARE|OUR GLOBAL REACH|OUR PRODUCTS|Our Commitment to Sustainability|Our Goals and Aspirations|2020 Goals|Affiliations and Accreditations)\\s*$",
+     "tag": "/H1"
+    },
+    {
+     "match": "^\\s*(ENERGY|CARBON( FOOTPRINT)?|FOOTPRINT|WASTE|WATER|SUPPLY( CHAIN)?|CHAIN)\\s*$",
+     "tag": "/H1",
+     "pages": [
+      12,
+      15,
+      18,
+      21,
+      24
+     ]
+    },
+    {
+     "match": "^\\s*(Achieving Excellence( While Saving Energy)?|While Saving Energy|Energy: What Sets Us Apart|Planning Today for a( Greener Tomorrow)?|Greener Tomorrow|GHG Emissions by (Source|Scope)|Carbon Footprint: What Sets Us Apart|Maximizing Value and( Minimizing Waste)?|Minimizing Waste|Waste: What Sets Us Apart|Leading the Way with( Innovative Solutions)?|Innovative Solutions|Water: What Sets Us Apart|Supporting( Sustainability at all( Stages)?)?|Sustainability at all( Stages)?|Stages|Supply Chain: What Sets Us Apart)\\s*$",
+     "tag": "/H2"
+    },
+    {
+     "match": "^\\s*(Supply Chain|Carbon( Footprint)?|Footprint|Waste|Water|Energy)\\s*$",
+     "tag": "/H2",
+     "pages": [
+      28
+     ]
+    }
+   ],
+   "others": "/P"
+  },
+  "sort_pages": true,
+  "page_front": [
+   "/H1"
+  ]
+ }
+]

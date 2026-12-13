@@ -41,13 +41,23 @@ def struct_figures(pdf):
         p = e.get('/Pg', None)
         if p is not None:
             pg = p.objgen
-        if e.get('/S') == Name.Figure:
+        s = e.get('/S')
+        if s is not None and s != Name.Figure and str(s) in rolemap:
+            s = rolemap[str(s)]
+        if s == Name.Figure:
             out.append((e, pg, mcids(e, pg)))
         k = e.get('/K')
         items = k if isinstance(k, pikepdf.Array) else [k] if k is not None else []
         for x in items:
             if isinstance(x, pikepdf.Dictionary) and '/S' in x:
                 walk(x, pg)
+    rm = pdf.Root.StructTreeRoot.get('/RoleMap', {})
+    rolemap = {}
+    for k in rm.keys():
+        v, hops = rm[k], 0
+        while str(v) in rm.keys() and hops < 8:  # follow chained mappings
+            v, hops = rm[str(v)], hops + 1
+        rolemap[k] = v
     walk(pdf.Root.StructTreeRoot, None)
     return out
 
@@ -56,10 +66,12 @@ def page_mcid_boxes(pdf, page):
     res = {}
     ctm = [1, 0, 0, 1, 0, 0]; stack = []; mc = []  # mc: stack of mcid or None
     path = []
-    def add(mcid, pts, kind, img=None):
+    def add(mcid, pts, kind, img=None, ref=None):
         if mcid is None or not pts:
             return
-        r = res.setdefault(mcid, {'bbox': [1e9, 1e9, -1e9, -1e9], 'kinds': set(), 'img': None})
+        r = res.setdefault(mcid, {'bbox': [1e9, 1e9, -1e9, -1e9], 'kinds': set(), 'img': None, 'refs': []})
+        if ref is not None:
+            r['refs'].append((ref, [min(p[0] for p in pts), min(p[1] for p in pts), max(p[0] for p in pts), max(p[1] for p in pts)]))
         xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
         b = r['bbox']; r['bbox'] = [min(b[0], min(xs)), min(b[1], min(ys)), max(b[2], max(xs)), max(b[3], max(ys))]
         r['kinds'].add(kind)
@@ -100,16 +112,16 @@ def page_mcid_boxes(pdf, page):
             xo = xobjs.get(nm) if xobjs else None
             if xo is not None and xo.get('/Subtype') == Name.Image:
                 pts = [tp(ctm, 0, 0), tp(ctm, 1, 1), tp(ctm, 0, 1), tp(ctm, 1, 0)]
-                add(cur(), pts, 'image', (int(xo.Width), int(xo.Height)))
+                add(cur(), pts, 'image', (int(xo.Width), int(xo.Height)), xo.objgen)
             elif xo is not None:
                 bb = [float(v) for v in xo.get('/BBox', [0, 0, 0, 0])]
                 fm = [float(v) for v in xo.get('/Matrix', [1, 0, 0, 1, 0, 0])]
                 m2 = mat_mul(fm, ctm)
-                add(cur(), [tp(m2, bb[0], bb[1]), tp(m2, bb[2], bb[3])], 'form')
+                add(cur(), [tp(m2, bb[0], bb[1]), tp(m2, bb[2], bb[3])], 'form', None, xo.objgen)
         elif o == 'INLINE IMAGE':
             add(cur(), [tp(ctm, 0, 0), tp(ctm, 1, 1)], 'image')
         elif o in ('Tj', 'TJ', "'", '"'):
-            r = res.setdefault(cur(), {'bbox': [1e9, 1e9, -1e9, -1e9], 'kinds': set(), 'img': None}) if cur() is not None else None
+            r = res.setdefault(cur(), {'bbox': [1e9, 1e9, -1e9, -1e9], 'kinds': set(), 'img': None, 'refs': []}) if cur() is not None else None
             if r is not None: r['kinds'].add('text')
         elif o == 'sh':
             add(cur(), [tp(ctm, 0, 0)], 'shading')
