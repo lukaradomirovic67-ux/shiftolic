@@ -1,0 +1,1310 @@
+[
+ {
+  "ff": "mobile",
+  "slug": "/",
+  "perf": 92,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.9 s",
+  "lcp": "2.7 s",
+  "tbt": "10 ms",
+  "cls": "0.132",
+  "si": "1.2 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "about",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "products",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "liquid-soap-sanitizers",
+  "perf": 92,
+  "a11y": 96,
+  "bp": 96,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.7 s",
+  "tbt": "0 ms",
+  "cls": "0.112",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [
+    "image-size-responsive"
+   ],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "body-wash",
+  "perf": 95,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.6 s",
+  "tbt": "0 ms",
+  "cls": "0.07",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "hair-care",
+  "perf": 92,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.9 s",
+  "tbt": "0 ms",
+  "cls": "0.084",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "skin-care",
+  "perf": 94,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.8 s",
+  "tbt": "10 ms",
+  "cls": "0.051",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "specialty-bath",
+  "perf": 86,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "2.0 s",
+  "lcp": "3.0 s",
+  "tbt": "0 ms",
+  "cls": "0.171",
+  "si": "2.0 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "kids-baby",
+  "perf": 85,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.8 s",
+  "tbt": "0 ms",
+  "cls": "0.195",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "nutraceuticals",
+  "perf": 90,
+  "a11y": 96,
+  "bp": 96,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.5 s",
+  "tbt": "0 ms",
+  "cls": "0.147",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [
+    "image-size-responsive"
+   ],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "gift-seasonal",
+  "perf": 89,
+  "a11y": 96,
+  "bp": 96,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.8 s",
+  "tbt": "0 ms",
+  "cls": "0.134",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [
+    "image-size-responsive"
+   ],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "msds-information",
+  "perf": 95,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.7 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "services",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 58,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.033",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable",
+    "link-text"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "research-development",
+  "perf": 100,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.8 s",
+  "lcp": "0.8 s",
+  "tbt": "0 ms",
+  "cls": "0.007",
+  "si": "1.1 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "distribution",
+  "perf": 94,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.9 s",
+  "tbt": "0 ms",
+  "cls": "0.041",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "mission",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.01",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "our-commitments",
+  "perf": 95,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.8 s",
+  "lcp": "2.8 s",
+  "tbt": "0 ms",
+  "cls": "0.053",
+  "si": "1.0 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "animal-testing",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.024",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "green-initiative",
+  "perf": 100,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.8 s",
+  "lcp": "0.8 s",
+  "tbt": "0 ms",
+  "cls": "0.011",
+  "si": "1.2 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "offices-locations",
+  "perf": 100,
+  "a11y": 97,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.8 s",
+  "lcp": "0.8 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "1.2 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "privacy",
+  "perf": 97,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.8 s",
+  "lcp": "2.5 s",
+  "tbt": "0 ms",
+  "cls": "0",
+  "si": "1.8 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "careers",
+  "perf": 88,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "2.0 s",
+  "lcp": "2.9 s",
+  "tbt": "0 ms",
+  "cls": "0.146",
+  "si": "2.0 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "compliance",
+  "perf": 96,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "2.6 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "accessibility",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.022",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "accessibility-policy",
+  "perf": 97,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "2.1 s",
+  "lcp": "2.1 s",
+  "tbt": "10 ms",
+  "cls": "0.005",
+  "si": "2.1 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "multi-year-accessibility-plan",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "1.9 s",
+  "lcp": "1.9 s",
+  "tbt": "0 ms",
+  "cls": "0.012",
+  "si": "1.9 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "mobile",
+  "slug": "site-map",
+  "perf": 98,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "2.0 s",
+  "lcp": "2.0 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "2.0 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "/",
+  "perf": 99,
+  "a11y": 96,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.064",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [
+    "target-size"
+   ],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [
+   "server-response-time"
+  ],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "about",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.007",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "products",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.005",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "liquid-soap-sanitizers",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.006",
+  "si": "0.4 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "body-wash",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.015",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "hair-care",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.006",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "skin-care",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "specialty-bath",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "kids-baby",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "nutraceuticals",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "gift-seasonal",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "msds-information",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.4 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "services",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 58,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.041",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable",
+    "link-text"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "research-development",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.2 s",
+  "lcp": "0.5 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "distribution",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.8 s",
+  "tbt": "0 ms",
+  "cls": "0.038",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "mission",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "our-commitments",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.006",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "animal-testing",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.026",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "green-initiative",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.017",
+  "si": "0.4 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "offices-locations",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.3 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.006",
+  "si": "0.3 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "privacy",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.6 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.6 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "careers",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.048",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "compliance",
+  "perf": 99,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.8 s",
+  "tbt": "0 ms",
+  "cls": "0.003",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "accessibility",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.5 s",
+  "tbt": "0 ms",
+  "cls": "0.005",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "accessibility-policy",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.6 s",
+  "lcp": "0.6 s",
+  "tbt": "0 ms",
+  "cls": "0.008",
+  "si": "0.6 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "multi-year-accessibility-plan",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.5 s",
+  "tbt": "0 ms",
+  "cls": "0.014",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ },
+ {
+  "ff": "desktop",
+  "slug": "site-map",
+  "perf": 100,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 66,
+  "fcp": "0.5 s",
+  "lcp": "0.7 s",
+  "tbt": "0 ms",
+  "cls": "0.001",
+  "si": "0.5 s",
+  "fails": {
+   "accessibility": [],
+   "best-practices": [],
+   "seo": [
+    "is-crawlable"
+   ]
+  },
+  "perfOpp": [],
+  "fontFail": 0,
+  "version": "13.8.0"
+ }
+]
