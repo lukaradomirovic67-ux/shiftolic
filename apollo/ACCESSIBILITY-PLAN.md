@@ -123,3 +123,22 @@ Već postoji na /accessibility: kontakt, "Accessibility Feedback" i "Accessible 
 - Ručni test bez blokirajućih problema.
 - Stavke od klijenta stigle i objavljene.
 - Izveštaj (Claude Doc + Google Doc) ažuriran.
+
+## U toku (pauza 14. 12. 2026)
+
+**PageSpeed Accessibility 100: footer linkovi "Home" i LinkedIn** (na telefonu daju 96 na svim stranama).
+
+- Nacrt CSS-a: `build/webflow/draft-footer-target-size.css`. **Nije na sajtu**: testiran samo lokalno, ubacivanjem na staging stranu u pregledaču.
+  - Ideja: linkovi dobijaju pravu kutiju od 24 px preko vertikalnog paddinga (inline link se ne pomera); okvir fokusa se crta na staroj kutiji, ispod teksta, preko `::before`.
+- Rezultat do sada (11 širina, Home i About):
+  - axe target-size: 0 za footer;
+  - stvarna površina klika ≥24 px;
+  - footer bez fokusa piksel-isti.
+  - Sa fokusom: piksel-isti svuda, osim Privacy na ≤479 px, gde se 4 piksela razlikuju za 1/255 (nevidljivo).
+- **Sledeći koraci**:
+  1. Završiti pun test: `qa/tools/footer-targetsize2.js`.
+  2. U `build/webflow/site-head.html` zameniti blok "WCAG 2.5.8 ... footer links" nacrtom (stari `::after` za `.ft-sub-link` ukloniti; hero `::after` ostaje).
+  3. `set_site_freeform_code` (head) i objava.
+  4. Lighthouse: `tools/pagespeed.mjs`.
+  5. Commit.
+- Home ostaje 96 zbog tačkica slajdera (nevidljiva popravka nije moguća).

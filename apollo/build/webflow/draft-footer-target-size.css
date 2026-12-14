@@ -1,0 +1,11 @@
+/* WCAG 2.5.8 Target Size: every small footer link gets a real box of at least 24px (axe/Lighthouse measure the box).
+   Vertical padding on an inline link does not move anything. Row 1 grows upward; a link that wrapped to row 2
+   (.is-wrapped, set by the footer script) grows downward. LinkedIn grows sideways (padding cancelled by margin).
+   The focus ring is drawn on the original text box and under the text (as before), so focus looks exactly the same. */
+.ft-sub-link{position:relative;padding-top:11px}
+.ft-sub-item.is-wrapped .ft-sub-link{padding-top:0;padding-bottom:11px}
+.ft-sub-link.is-linkedin,.ft-sub-item.is-wrapped .ft-sub-link.is-linkedin{padding:0 3px;margin:0 -3px}
+.ft-sub-link:focus-visible{outline:none;box-shadow:none;z-index:0}
+.ft-sub-link:focus-visible::before{content:"";position:absolute;left:0;right:0;top:11px;bottom:0;outline:2px solid #004c8f;outline-offset:2px;box-shadow:0 0 0 4px #fff;pointer-events:none;z-index:-1}
+.ft-sub-item.is-wrapped .ft-sub-link:focus-visible::before{top:0;bottom:11px}
+.ft-sub-link.is-linkedin:focus-visible::before,.ft-sub-item.is-wrapped .ft-sub-link.is-linkedin:focus-visible::before{left:3px;right:3px;top:0;bottom:0}
