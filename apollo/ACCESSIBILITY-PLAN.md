@@ -124,21 +124,10 @@ Već postoji na /accessibility: kontakt, "Accessibility Feedback" i "Accessible 
 - Stavke od klijenta stigle i objavljene.
 - Izveštaj (Claude Doc + Google Doc) ažuriran.
 
-## U toku (pauza 14. 12. 2026)
+## Urađeno 14. 12. 2026
 
-**PageSpeed Accessibility 100: footer linkovi "Home" i LinkedIn** (na telefonu daju 96 na svim stranama).
+**PageSpeed Accessibility 100: footer linkovi "Home" i LinkedIn** ✅
 
-- Nacrt CSS-a: `build/webflow/draft-footer-target-size.css`. **Nije na sajtu**: testiran samo lokalno, ubacivanjem na staging stranu u pregledaču.
-  - Ideja: linkovi dobijaju pravu kutiju od 24 px preko vertikalnog paddinga (inline link se ne pomera); okvir fokusa se crta na staroj kutiji, ispod teksta, preko `::before`.
-- Rezultat do sada (11 širina, Home i About):
-  - axe target-size: 0 za footer;
-  - stvarna površina klika ≥24 px;
-  - footer bez fokusa piksel-isti.
-  - Sa fokusom: piksel-isti svuda, osim Privacy na ≤479 px, gde se 4 piksela razlikuju za 1/255 (nevidljivo).
-- **Sledeći koraci**:
-  1. Završiti pun test: `qa/tools/footer-targetsize2.js`.
-  2. U `build/webflow/site-head.html` zameniti blok "WCAG 2.5.8 ... footer links" nacrtom (stari `::after` za `.ft-sub-link` ukloniti; hero `::after` ostaje).
-  3. `set_site_freeform_code` (head) i objava.
-  4. Lighthouse: `tools/pagespeed.mjs`.
-  5. Commit.
-- Home ostaje 96 zbog tačkica slajdera (nevidljiva popravka nije moguća).
+- Footer linkovi dobili pravu kutiju ≥24 px (vertikalni padding, inline link se ne pomera); okvir fokusa crta se na staroj kutiji, ispod teksta. Kod u `build/webflow/site-head.html`, objavljeno na staging.
+- Izgled: 0 razlika u pikselima (11 širina × Home/About × 7 stanja fokusa; posle objave 9/9 isto kao pre).
+- Lighthouse posle objave (27 × telefon/desktop): **Accessibility 100 na 26 strana; Home 96** samo zbog 3 tačkice slajdera (nevidljiva popravka nije moguća; WCAG 2.2 izuzetak "Equivalent" ispunjen strelicama). `qa/wcag/pagespeed-2026-12-14.md`.
