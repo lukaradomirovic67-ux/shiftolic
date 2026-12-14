@@ -1,0 +1,215 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - 'img "Our line of products: we have analyzed market trends and have created innovative and insightful product solutions."'
+  - heading "Apollo Products" [level=1]
+  - paragraph: We know that great results and exceptional services are what bring clients back again and again. Our products completely support our commitment to providing superb skin and body care.
+  - paragraph: You’ll be proud to place your company identity on our impressive array of state-of-the-art formulations. We conduct constant evaluation of our products performance in order to assure high quality and satisfaction.
+  - paragraph: Our lifestyles are sophisticated and stressful. We are living longer. As we live longer and as our stresses increase, the need for quality care products is a necessity.
+  - paragraph: There is a heightened interest in the area of performance care. The market no longer seeks a low grade personal care product. All categories of personal care including Liquid Soap, Hand Sanitizer, Body Wash, Shampoos and Conditioners are evolving to meet greater customer demands for high performance products.
+  - paragraph: We know that great results and exceptional services are what bring clients back again and again. Our products completely support our commitment to providing superb skin and body care. You'll be proud to place your company identity on our impressive array of state-of-the-art formulations. We conduct constant evaluation of our products performance in order to assure high quality and satisfaction.
+  - heading "We can work with your formula" [level=2]
+  - paragraph: If you have a pre-existing formula, our team of experts can redevelop it to exact specifications and requirements.
+  - heading "Formulate any required product" [level=2]
+  - paragraph: You tell us what you need and we will work with you to deliver the product. At Apollo our team can develop any formula your desire.
+  - heading "Supply from our stock products" [level=2]
+  - paragraph: Over 30 years of industry leading formulations stock piled in our database. Our team can help you select what's right for you.
+  - paragraph: If you are searching for professional high performance skin, hair and body care products, we are pleased to offer you a selection of trend-setting personal care products available for private label including indulgent fresh body wash, luxurious body lotions, performance shampoo and conditioners, specialty products and many more bath and body luxuries for men, women and children of all ages. Our private label program is designed to give you the edge you are seeking with promoting your own exclusive brand, driving your professional product sales and ultimately keeping your customers loyal to you.
+  - paragraph: We have analyzed market trends and have created innovative and insightful product solutions to meet and beat the trend and the high standards of today’s consumer. We are committed to prevailing in all personal care categories and we promise a commitment of top quality to all our clients and partners.
+  - navigation "Our Product Line":
+    - heading "Our Product Line" [level=2]
+    - list:
+      - listitem:
+        - link "Liquid Soap & Sanitizers":
+          - /url: /liquid-soap-sanitizers
+      - listitem:
+        - link "Body Wash":
+          - /url: /body-wash
+      - listitem:
+        - link "Hair Care":
+          - /url: /hair-care
+      - listitem:
+        - link "Skin Care":
+          - /url: /skin-care
+      - listitem:
+        - link "Specialty Bath":
+          - /url: /specialty-bath
+      - listitem:
+        - link "Kids & Baby":
+          - /url: /kids-baby
+      - listitem:
+        - link "Nutraceuticals":
+          - /url: /nutraceuticals
+      - listitem:
+        - link "Gift & Seasonal":
+          - /url: /gift-seasonal
+      - listitem:
+        - link "MSDS Information":
+          - /url: /msds-information
+  - heading "What does Apollo do?" [level=2]
+  - paragraph:
+    - strong: Apollo tailors
+    - text: programs and client services specific to demographic trends as well as to the sophistication and consumer preferences of our cherished Clients.
+  - paragraph:
+    - strong: Apollo will always
+    - text: perform above and beyond any means necessary to achieve complete customer satisfaction.
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

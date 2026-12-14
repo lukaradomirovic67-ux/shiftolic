@@ -1,0 +1,187 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - 'img "Services we offer: the progressive, innovative, and knowledgeable Retailer / Distributor is our best customer."'
+  - heading "Services We Offer" [level=1]
+  - paragraph: We take pride in our excellent service.
+  - paragraph: Superior product development and service commitment are the hallmarks of successful programs currently enjoyed by consumers in fifteen countries on four separate continents.
+  - paragraph: We measure the quality, value and creativity of our products through the sales results and profit performance of our business partners.
+  - paragraph: The progressive, innovative, and knowledgeable Retailer / Distributor is our best customer. The product packaging, logos and trademarks represented in pictures throughout this website may belong to customers of Apollo. We acknowledge and appreciate our cherished customers whose dedication and loyalty to the effort of developing superior quality and value for their marketplace is the foundation of the success we share.
+  - img "Apollo production line operator at a filling machine control panel"
+  - heading "Private Label Services" [level=2]
+  - paragraph: Our private label program is designed to give you the edge you are seeking with promoting your own exclusive brand, driving your professional product sales and ultimately keeping your customers loyal to you.
+  - heading "Product Services" [level=2]
+  - paragraph: We are an Industry leader in developing Private Label and Control Label products.
+  - paragraph:
+    - link "Click here to view our product line":
+      - /url: /products
+      - text: Click here
+    - text: to view our product line.
+  - heading "Apollo Support Team" [level=2]
+  - paragraph: The priority is to provide cutting-edge formulations, innovative marketing, impeccable customer service and ingredient-driven product education to all our professional clients.
+  - heading "Devoted..." [level=2]
+  - paragraph: The leaders of the Company are personally engaged in each and every customer relationship.
+  - heading "Reliable" [level=2]
+  - paragraph: Apollo operates within GMP (Good Manufacturing Practices) guidelines and the Company employs a team of dedicated Quality Assurance and Quality Control specialists.
+  - heading "Quality..." [level=2]
+  - paragraph: Building on our core values of Excellence and Commitment, Apollo has established itself as a market leader that attracts the industry’s top talent.
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

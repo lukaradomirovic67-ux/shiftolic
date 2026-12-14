@@ -1,0 +1,365 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - heading "Multi-Year Accessibility Plan" [level=1]
+  - paragraph: 2013-2018 Multi Year Accessibility Plan
+  - list:
+    - listitem:
+      - link "Multi-Year Accessibility Plan (PDF)":
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9ce1d934761ef550b_Multi-Year%20Accessibility%20Plan%202013-2018.pdf
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+  - heading "Statement of Commitment" [level=2]
+  - paragraph: Apollo Health and Beauty Care is committed to meeting the objectives and requirements outlined in the Accessibility for Ontarian’s with Disabilities Act, 2005 and the applicable regulations, and to meeting the accessibility needs of persons with disabilities in a timely manner through the implementation of the requirements of the Act and its applicable regulations.
+  - paragraph: Apollo Health and Beauty Care is pleased to present our 2014-2018 Multi Year Accessibility Plan (“The Plan”). Since implementing the Customer Service Standard in 2012, we have already seen significant actions within the organization to meet the requirements of the Accessibility for Ontarians with Disabilities Act, 2005 (AODA) and anticipate continued progress as the accessibility standards are released, to achieve the Province’s goal for an accessible Ontario by 2025.
+  - paragraph: For the purposes of The Plan, the definition of the word “disability” is understood to be that which is identified in the Ontarians with Disabilities Act, 2001 and the Accessibility for Ontarians with Disabilities Act, 2005. The definition in these statutes is taken from the Ontario Human Rights Code.
+  - paragraph: The Plan will play an important role in making the organization more effective in dealing with people with disabilities; we look forward to successfully implementing changes that will make our services and premises accessible for everyone to the standard of excellence that Apollo Health and Beauty Care is known for.
+  - paragraph: Our commitment will be to build on the work that Apollo Health and Beauty Care has already done to improve accessibility for the customers we serve and for our team members. A main focus for the period 2014-2018 is the Accessible Customer Service Standard under the Accessibility for Ontarians with Disabilities Act, 2005. Through the development of a number of policies and through the provision of disability awareness training to staff, contractors and agents, Apollo Health and Beauty Care will ensure compliance with these customer service requirements.
+  - heading "Accessibility for Ontarians with Disabilities Act, 2005 (AODA)" [level=2]
+  - paragraph: In June 2005, the Ontario government took a strong stand on accessibility with the passing of the Accessibility for Ontarians with Disabilities Act, 2005. The AODA lays out a comprehensive road map for organizations within the province to develop, implement, and enforce a new level of accessibility standards which affect the most important aspects of everyday living for people with disabilities with the goal of achieving an accessible Ontario by January 1, 2025.
+  - paragraph: "There are a number of key areas which the government has highlighted as primary areas of concerns or focus for the organizations that must comply with the legislation. Mandatory and enforceable legislation from the following Regulations are incorporated into this accessible Ontario strategy including:"
+  - paragraph:
+    - strong: Customer Service Standard- Ontario Regulation 429/07
+    - text: – The first standard under the AODA to become law, the Customer Service Standard ensures that people with disabilities can receive goods and services in a manner that takes into account one’s disability. Requirements under this Regulation include the development of a policy, practices, procedures as well as the provision of training for staff and volunteers. Apollo Health and Beauty Care submitted compliance reports to the Province acknowledging the measures we have taken to meet these compliance obligations and our commitment of continued compliance to the Customer Service Standard.
+  - paragraph:
+    - strong: Integrated Accessibility Standard Regulation (IASR) – Ontario Regulation 191/11
+    - text: "- The IASR amalgamates the Information and Communication, Employment, Built Environment, and Transportation standards into one Regulation. Please note the Transportation Standard does not apply to Apollo Health and Beauty Care. Compliance requirements under IASR have been staggered with dates up to 2021."
+  - heading "Multi-Year Accessibility Plan – Development Process" [level=2]
+  - paragraph: The Human Resources Department reviews the compliance obligations of the Customer Service Standard and IASR to address how Apollo Health and Beauty Care achieves or will achieve accessibility compliance requirements. The Multi-Year Accessibility Plan outlines a strategy to prevent and remove barriers and address the current and future requirements of the AODA.
+  - heading "General" [level=2]
+  - heading "Accessibility Policies" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2014
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+    - strong: "Status:"
+    - text: Complete and ongoing as required
+  - list:
+    - listitem: Develop and implement the Customer Service Standard
+    - listitem: Make the policy publicly available and provide an accessible format, upon request
+    - listitem: Review and update as required
+  - heading "Develop a Multi-Year Accessibility Plan" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2014 and ongoing
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+    - strong: "Status:"
+    - text: Complete. Plan to be reviewed and updated on or before January 1, 2019
+  - list:
+    - listitem: A Multi-Year Accessibility Plan (“The Plan”) was developed
+    - listitem: Post The Plan on the company website and provide in an accessible format, upon request
+    - listitem: Review and update the plan at least once every five years
+  - heading "Training" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2015 and ongoing
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+    - strong: "Status:"
+    - text: Complete. Refresher training to be completed in 2016
+  - list:
+    - listitem: Develop and deliver training on the Customer Service Standard and applicable sections of the Human Rights Code as it pertains to persons with disabilities to employees, persons who assist in developing policies, and other internal parties who provide goods, services, or other interactions with the public
+    - listitem: Provide disability awareness and sensitivity refresher training to All Staff; including the revised Accessibility Plan
+    - listitem: Retain training records for all individuals who participate in the training
+  - heading "Employment Standards" [level=2]
+  - heading "Recruitment, Assessment, Selection" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2016 and ongoing
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+  - list:
+    - listitem: Review and update existing recruitment policies procedures and processes for compliance including specifying that accommodation is available for applicants with disabilities on both the website and on job postings
+    - listitem: Update processes and procedures to inform applicants about the availability of accommodations when (a) called for an interview; (b) during the selection process; (c) at the time of the job offer; and (d) as soon as practicable after the new employee begins, specifically during orientation
+    - listitem: If selected applicant(s) request accommodation, consult with the applicant to arrange for the provision of suitable accommodation in a manner that considers the applicant’s accessibility needs due to a disability
+  - heading "Performance Management, Career Development, and Advancement" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2016
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+  - list:
+    - listitem: Review current practices and policies to ensure compliance with the provisions of the AODA, taking into consideration the accessibility needs and individual accommodation plans of employees when assessing performance, career advancement or development opportunities
+    - listitem: Management training to be provided for awareness of accessibility issues and needs and overviews on individual accommodation plans as related to the performance management process and career advancement/development opportunities
+  - heading "Informing Employees of Supports" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2016
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+  - list:
+    - listitem: Informing current employees via refresher training and new hires via orientation of employment policies that support employees with disabilities
+  - heading "Workplace Emergency Response Information" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2012
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+    - strong: "Status:"
+    - text: Complete and ongoing as required
+  - list:
+    - listitem: Develop a written process that provides workplace emergency response information in an individualized manner for employees with disabilities. (This process can be used for employees with disabilities, as well as for educating employees who have external facing relations and may require assisting a person with a disability in an emergency situation)
+  - heading "Accessible Formats & Communication Supports for Employees" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2016
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+  - list:
+    - listitem: Upon request by an employee with a disability, provide or arrange for the provision suitable accessible formats and communication supports needed for the employee to successfully perform the job
+  - heading "Documented Individual Accommodation Plans / Work Reintegration Process" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2016
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+  - list:
+    - listitem: Amend the Work Reintegration Standard and associated processes as required to incorporate a written process for the development of documented individual accommodation plans and work reintegration plans for employees with disabilities
+  - heading "Information & Communications Standards" [level=2]
+  - heading "Feedback" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2014 and ongoing
+    - strong: "Responsibility:"
+    - text: Information Technology Department / Human Resources Department
+    - strong: "Status:"
+    - text: Complete
+  - list:
+    - listitem:
+      - text: Ensure that processes for receiving and responding to feedback are accessible including but not limited to the creation of a specific email address (
+      - link "accessibility@apollocorp.com":
+        - /url: mailto:accessibility@apollocorp.com
+      - text: ) to ensure that any accessibility issues are directed to the appropriate person, reviewed and responded to in a timely fashion.
+  - heading "Accessible Formats and Communication Supports" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2016
+    - strong: "Responsibility:"
+    - text: Information Technology Department / Human Resources Department
+  - list:
+    - listitem: Upon request, to the extent practicable, provide for provision of accessible formats and communication supports for persons with disabilities
+    - listitem: Consult with person making the request to determine suitability of accessible format or communication support
+    - listitem: Post a statement on the website that the Company shall, upon request, provide or arrange for the provision of accessible formats and communication supports for persons with disabilities
+  - heading "Emergency Procedures, Plans or Public Safety Information" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2012 and ongoing
+    - strong: "Responsibility:"
+    - text: Human Resources Department
+    - strong: "Status:"
+    - text: Complete and ongoing as required
+  - list:
+    - listitem: Emergency procedures, plans or public safety information that is publicly available, shall be provided in an accessible format or with appropriate communication supports, upon request in a timely manner
+  - heading "Accessible Website & Web Content" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: Commencing January 1, 2014 and ongoing
+    - strong: "Responsibility:"
+    - text: Information Technology Department / Human Resources Department
+    - strong: "Status:"
+    - text: Ongoing through to January 1, 2021
+  - list:
+    - listitem: To post the accessibility plan on our website and provide the plan in an accessible format upon request, O. Reg. 191/11, s. 4 (1).
+    - listitem: In 2016 Apollo Health and Beauty Care shall dedicate a section on its website to ensure that the public is made aware of its continued commitment for accessibility, the progress of the Accessibility Plan and all related standards. This section shall provide accessibility information pertaining to Apollo Health and Beauty Care’s accessibility policies, provincial legislation, feedback options as well as links to information relating to accessibility.
+    - listitem: Ensure that the Apollo Health & Beauty Care website and web content conform with WCAG 2.0 Level AA, other than, success criteria 1.2.4 Captions (Live), and success criteria 1.2.5 Audio Descriptions (Pre-recorded).
+  - heading "Built Environment" [level=2]
+  - heading "Maintain the accessible parts of our public spaces" [level=3]
+  - paragraph:
+    - strong: "Compliance Date:"
+    - text: January 1, 2017
+    - strong: "Responsibility:"
+    - text: Human Resources Department / Facilities Maintenance
+  - list:
+    - listitem:
+      - text: "Continue to assess and make plans to improve the accessibility of offices and facilities for employees with disabilities by identifying and ensuring all public spaces are accessible:"
+      - list:
+        - listitem: public outdoor paths of travel
+        - listitem: parking lots
+        - listitem: service counters/reception area
+        - listitem: waiting areas with fixed seating
+        - listitem: washrooms
+  - heading "Next Steps" [level=2]
+  - paragraph: "Apollo Health and Beauty Care is committed to the successful implementation, maintenance and improvement of our ability to meet the needs of persons with disabilities. As such, we will be taking the following next steps:"
+  - list:
+    - listitem: Preparing a Compliance Report annually on the Customer Service Standard and achievement of deadlines against our Multi-Year Accessibility Plan and associated legislative requirements
+    - listitem: Monitoring and reviewing and updating as required accessibility procedures
+    - listitem: Continuing to develop action plans, training and communication strategies
+    - listitem: Developing, updating and communicating our Multi-Year Accessibility Plan
+  - heading "For More Information or Feedback" [level=2]
+  - paragraph: "Questions or comments about Apollo Health and Beauty Care’s accessibility plans, policies and practices are always welcome. Should you require a copy of the Apollo Health and Beauty Care documents in standard or accessible format, please contact:"
+  - paragraph:
+    - strong: "Write:"
+    - text: "Apollo Health and Beauty Care 1 Apollo Place Toronto, ON M3J 0H2 Attention: Human Resources Department"
+  - paragraph:
+    - text: "Email:"
+    - link "accessibility@apollocorp.com":
+      - /url: mailto:accessibility@apollocorp.com
+    - text: "Phone:"
+    - link "(416) 758-3700":
+      - /url: tel:+14167583700
+    - text: "Fax: (416) 758-3703"
+  - paragraph: Customers/clients/visitors may also complete a Visitor’s Feedback form available at our Reception Desk and Driver’s Entrances.
+  - paragraph: Feedback, questions and requests will be responded to in the same manner they were received (by mail, email or telephone), within 5 business days.
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

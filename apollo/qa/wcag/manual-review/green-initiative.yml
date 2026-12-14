@@ -1,0 +1,178 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - 'img "Apollo Going Green: we are a company with a conscience for a cleaner and healthier world and we strive to restore and maintain our fragile environment. Certificate of Environmental Accomplishment."'
+  - heading "Apollo Going Green" [level=1]
+  - paragraph: "Apollo recognizes the benefits of going green. We are a company with a conscience for a cleaner and healthier world and we strive to restore and maintain our fragile environment. We believe that if more companies embraced this increasingly popular movement we would reap the benefits of improved human health and living conditions for our world and the world of our children. We see it as very simple: Save the environment, save money!"
+  - paragraph: We have eliminated the use of copiers, fax machines and mass printing by incorporating the use of an MFP
+  - paragraph: Paper waste is probably the biggest item contributing to landfill and waste costs. Copiers, printers and fax machines are the fastest growing area of energy consumption. We store our records in digital filing cabinets searchable from our desktop. Faxes are sent from desktop to desktop or from application to desktop promoting easy recovery. By these simple implementations, we have reduced the use of ink, toner and electricity. Customer service has also benefited as response to inquiries is immediate with a much higher rate of accuracy.
+  - paragraph: Apollo is constantly striving to embrace the trends of today’s business world but when it comes to going green, we believe that it is not be a trend but a better way of conducting business and an improved way of life.
+  - paragraph: We are excited to take steps towards going green and we feel pride in knowing we are reducing waste, saving energy, reducing cost and increasing company productivity.
+  - img "Apollo-made baby oil, liquid hand soap, bubble bath, mouthwash and face scrub beside a green leaf"
+  - 'img "National Post article: Canada''s Best 50 Best Managed Companies, Vision. Passion. Achievement., listing Apollo among the 2009 winners"'
+  - img "Canada Green Building Council member"
+  - img "Health & Safety Ontario"
+  - img "Canada's Best Managed Companies 2025, 23 consecutive years, Platinum Member"
+  - paragraph:
+    - strong: Apollo augments its use of recycled materials
+    - text: Apollo's efforts to go green have yielded material improvements in recycled material usage. Greater than 50% of all Apollo processed plastics and corrugated carton stock is comprised of post recycled material..
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

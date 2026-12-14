@@ -1,0 +1,341 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - heading "Accessibility Policy" [level=1]
+  - paragraph: "Accessibility for Persons with Disabilities: Customer Service and IASR Standard"
+  - paragraph: "Last Updated: June 30, 2016"
+  - list:
+    - listitem:
+      - link "Accessibility Policy (PDF)":
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39d580_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer%20Service%20%26%20IASR%20Standard.pdf
+  - heading "1.0 Policy" [level=2]
+  - paragraph: Apollo strives to provide a barrier free work-environment through the provision of accessible customer service to people with disabilities in a manner that is consistent with the principles of independence, dignity, integration and equality. Furthermore, the Company is committed to meeting the objectives and requirements outlined in the IASR under the Accessibility for Ontarians with Disabilities Act, 2005 (AODA) and meeting the needs of people with disabilities in a timely manner through the implementation of the requirements of the AODA.
+  - heading "2.0 Purpose" [level=2]
+  - paragraph: The purpose of this standard is to act as a guide in establishing the requirement and responsibilities for all employees who have interactions with employees, candidates, external clients, contractors, vendors, and such, to ensure all services provided are in a manner that takes into account a persons disability. The guidelines outlined in this document represent acceptable service practices for Apollo. All employees are encouraged to take personal initiative in following the procedures outlined in this document and to continually contribute to a high level of exceptional customer service.
+  - heading "3.0 Scope" [level=2]
+  - paragraph: This Standard applies to all personnel of the Company with particular emphasis on those who have external facing relations on behalf of Apollo.
+  - heading "4.0 Terms" [level=2]
+  - paragraph: "For the purpose of this standard, the following terms will apply:"
+  - paragraph:
+    - strong: "AODA:"
+    - text: The Accessibility for Ontarians with Disabilities Act, 2005 was created with the goal of developing standards that would improve accessibility for people with disabilities across the Province. The Accessibility Standards for Customer Service are effective as of January 1, 2012.
+  - paragraph:
+    - strong: "Assistive Devices:"
+    - text: A technical aid, communication device, or medical aid modified or customized, that is used to increase, maintain, or improve the functional abilities of people with disabilities.
+  - paragraph:
+    - strong: "Barrier:"
+    - text: Anything that prevents a person with a disability from fully participating in all aspects of society because of his or her disability, including a physical barrier, an architectural barrier, an information or communications barrier, an attitudinal barrier, a technological barrier, a policy or practice.
+  - paragraph:
+    - strong: "Disability:"
+  - list:
+    - listitem: Any degree of physical disability, infirmity, malformation or disfigurement that is caused by bodily injury, birth defect, or illness and, without limiting the generality of the foregoing, includes diabetes, mellitus, epilepsy, a brain injury, any degree of paralysis, amputation, lack of physical co-ordination, blindness or visual impediment, deafness or hearing impediment, muteness or speech impediment, or physical reliance on a guide dog or other animal or on a wheelchair or remedial appliance or device,
+    - listitem: A condition of mental impairment or a developmental disability,
+    - listitem: A learning disability, or a dysfunction in one or more of the processes involved in understanding or using symbols or spoken language,
+    - listitem: A mental disorder, or
+    - listitem: An injury or disability for which benefits were claimed or received under the insurance plan established under the Workplace Safety and Insurance Act, 1997; (“handicap”)
+  - paragraph:
+    - strong: "IASR:"
+    - text: The Integrated Accessibility Standards Regulation (IASR) 191/11 establishes the accessibility standards and compliance timeframes for each requirement of information and communication, employment, transportation and the design of public spaces. The requirements in the standards set out in the IASR are not a replacement or substitution for the requirements established under the Human Rights Code.
+  - paragraph:
+    - strong: "JHSC:"
+    - text: The Joint Health and Safety Committee (JHSC) represents workers and employers in Ontario workplaces. At Apollo, the JHSC meetings monthly and participates in the creation and review of all health & safety related Standards, procedures, policies, protocols, etc.
+  - paragraph:
+    - strong: "Service Animal:"
+    - text: An animal is a service animal for a person with a disability if it is readily apparent that the animal is used by the person for reasons relating to his or her disability; or if the person provides a letter from a physician or nurse confirming that the person requires the animal for reasons relating to the disability.
+  - paragraph:
+    - strong: "Support Person:"
+    - text: A support person means, in relation to a person with a disability, another person who accompanies him or her in order to help with communication, mobility, personal care or medical needs or with access to goods or services.
+  - heading "5.0 Providing Goods and Services to People with Disabilities" [level=2]
+  - paragraph: "In accordance with the accessibility standards for customer service under the AODA and additionally with the IASR, the Company shall maintain the following:"
+  - heading "5.1 Communication" [level=3]
+  - paragraph: Employees of the Company will communicate with people with disabilities in ways that take into account their disability. Apollo employees who interact with external persons will receive training on how to interact and communicate with people with various types of disabilities.
+  - heading "5.2 Telephone Services" [level=3]
+  - paragraph: Apollo is committed to providing fully accessible telephone services to our customers. We will train employees to communicate with customers over the telephone in clear and plain language and to speak clearly and slowly, ensuring a person’s disability is taken into account. We will offer to communicate with customers by email if telephone communication is not suitable to their communication needs or is not available.
+  - heading "5.3 Assistive Devices" [level=3]
+  - paragraph: The Company will work with individuals with assistive devices to obtain, use or benefit from our goods and services. We will ensure that our employees are trained and familiar with various assistive devices that may be used by customers with disabilities while accessing our goods or services. Employees are expected to provide accommodations that meet the needs of the individual.
+  - heading "5.4 Support Persons" [level=3]
+  - paragraph: Apollo will continue to welcome people with disabilities who are accompanied by a support person. Any person with a disability who is accompanied by a support person will be allowed to enter Apollo’s premises with his or her support person. At no time will a person with a disability who is accompanied by a support person be prevented from having access to his or her support person while on our premises. All persons entering Apollo’s premises must be accompanied by Apollo employees, in accordance with our visitor’s policy.
+  - heading "5.5 Service Animals" [level=3]
+  - paragraph: Persons with disabilities may be accompanied by a service animal in the areas of our premises that are open to the public. This excludes GMP and GLP regulated areas. We will also ensure that all employees who interact with external persons are properly trained in how to interact with people with disabilities who are accompanied by a service animal. We will also ensure that employees are properly trained in how to interact with the service animal. Under no circumstances should employees interact with the service animal without prior consent from the individual in charge of or having ownership of the service animal. Service animals must be supervised by their owners and kept in control at all times while on Apollo property.
+  - heading "5.6 Notice of Temporary Disruption" [level=3]
+  - paragraph: In the event of a planned disruption to facilities and services, employees should notify any external contacts with disabilities to notify them in advance of the disruption by the most appropriate means. The notice should include information about the reason for the disruption, the anticipated duration and a description of alternate services that may be available. In the event of an unexpected disruption, notice shall be provided as soon as possible to prevent any hardships.
+  - heading "5.7 Feedback Process" [level=3]
+  - paragraph: The ultimate goal of Apollo is to meet and surpass customer expectations while serving persons with disabilities ensuring the processes are accessible to persons with disabilities or arranging for the provision of accessible formats and communication supports as soon as practicable upon request. Comments on our services regarding how well those expectations are being met are welcome and appreciated. Feedback can be made verbally in person or by telephone, through mail or email, or using the approved Visitor Feedback Form. Feedback that is received must be forwarded to Human Resources the day it is received so that any follow up that is required can be completed within 5 business days to the customer.
+  - heading "5.8 Accessible Website" [level=3]
+  - paragraph: "Apollo takes into consideration the variety of ways that people with disabilities navigate the web and understand web content and therefore shall strive to maintain an accessible website in accordance with legislative requirements. Apollo endeavours to ensure our website is usable by as wide an audience as possible as part of our commitment to excellent customer service. The Company shall assess our site to identify and remove barriers and implement improvements to account for accessibility best practices including but not limited to:"
+  - list:
+    - listitem: Writing web content in clear language
+    - listitem: Providing alternative text for images
+    - listitem: Making sure someone can navigate our website using just a keyboard
+  - paragraph: Apollo shall make its internet website and web content conform to World Wide Web Consortium Web Content Accessibility Guidelines (WCAG) 2.0 to the extent practicable.
+  - heading "5.9 Availability of Documents" [level=3]
+  - paragraph: All published documents of Apollo can be made available in hard copy, large print or email if required, upon request. If the Company is required to provide documents to a person with a disability the document or the information contained in the document will be provided in a format that takes into account the person’s disability. Reasonable efforts will be made to respond to requests for documents in alternate formats in a timely manner.
+  - heading "6.0 Recruitment, Assessment & Selection" [level=2]
+  - paragraph: Apollo will specify that accommodation is available for applicants with disabilities in its recruitment processes on our website and in our job postings. Additionally, Apollo will inform internal and external job applicants when they are individually selected to participate in an assessment or selection process that accommodations are available upon request in relation to the materials or processes to be used.
+  - paragraph: If a selected applicant requests an accommodation, the Company will consult with the applicant and provide or arrange for the provision of a suitable accommodation, having regard for the applicant’s accessibility needs. When making an offer of employment, Apollo will notify the successful applicant of the policies for accommodating workers with disabilities at the time of the offer and as soon as practicable after the new employee begins work (specifically, during orientation).
+  - heading "7.0 Performance Management, Career Development, Advancement" [level=2]
+  - paragraph: Apollo shall take into account the accessibility needs of employees with disabilities and IAPs in its performance management processes, when providing career development and advancement opportunities.
+  - heading "8.0 Employee Supports" [level=2]
+  - heading "8.1 Informing Employees of Supports" [level=3]
+  - paragraph: Apollo informs staff of policies used to support employees with disabilities including policies on the provision of job accommodation that take into account the employee’s accessibility needs. The information will be provided to new employees during their orientation period and any updated information shall be provided to all staff whenever there is a change to existing policies on the provision of job accommodations.
+  - heading "8.2 Accessible Formats and Communication Supports for Employees" [level=3]
+  - paragraph: When requested by an employee, Apollo will consult with the worker to provide or arrange for the provision of accessible formats and communication supports for information that is needed in order to perform the employee’s job and also for information generally available to employees in the workplace. Apollo will consult with the employee making the request in determining the suitability of an accessible format or communication support.
+  - heading "9.0 Workplace Emergency Response Information" [level=2]
+  - heading "9.1 Accessible Emergency Response Information" [level=3]
+  - paragraph: Emergency procedures, plans or public safety information that is publicly available shall be provided in an accessible format or with appropriate communication supports, as soon as practicable, upon request.
+  - heading "9.2 Individualized Workplace Emergency Response Information" [level=3]
+  - paragraph: Apollo will provide individualized workplace emergency response information to employees who have a disability, if the disability is such that the individualized information is necessary and Apollo is aware of the need for accommodation due to the disability. If an employee who receives individualized workplace emergency response information requires assistance and with the employee’s consent, Apollo will provide the workplace emergency response information to the person designated by Apollo to provide assistance to the employee. Individualized workplace emergency response information will be reviewed when an employee moves to a different location within the organization, when the employee’s overall accommodation needs or plans are reviewed/revised, and when Apollo reviews its general emergency response protocols.
+  - heading "10.0 Documented Individual Accommodation Plans & Work Reintegration" [level=2]
+  - heading "10.1 Individual Accommodation Plans" [level=3]
+  - paragraph: "Apollo shall maintain a written process for developing Individual Accommodation Plans (IAP) for employees with disabilities in accordance with IASR which shall include:"
+  - list:
+    - listitem: The manner in which an employee requesting accommodation can participate in the development of the IAP
+    - listitem: The means by which the employee is assessed on an individual basis
+    - listitem: The manner in which Apollo can request an evaluation by an outside medical or other expert, at Apollo’s expense, to assist in determining if accommodation can be achieved and, if so, how to achieve accommodation
+    - listitem: The manner in which the employee can request the participation of a workplace representative in the development of the accommodation plan
+    - listitem: The steps taken to the privacy of the employee’s personal information
+    - listitem: The frequency with which the IAP will be reviewed and updated
+    - listitem: The means of providing the individual accommodation plan in a format that takes into account the employee’s accessibility needs due to disability
+  - paragraph: Individual accommodation plans shall, if requested, include an information regarding accessible formats and communication supports provided; individual workplace emergency response information, and shall identify any other accommodation that is to be provided.
+  - heading "10.2 Work Reintegration" [level=3]
+  - paragraph: Apollo has a written Worker Reintegration Standard that is designed for employees who have been absent from work due to a medical injury/illness/disability and require accommodation to return to work. The process for integrating employees back to work includes steps that the Company shall take to facilitate the return to work of employees and uses documented IAPs as described above.
+  - heading "11.0 Design of Public Spaces" [level=2]
+  - paragraph: The Accessibility Standards for the built environment focus on removing barriers in public spaces and buildings. Apollo shall incorporate accessibility into public spaces that are newly constructed or redeveloped where practicable on and after January 1, 2017. Public spaces include exterior paths of travel, parking, service counters, waiting areas, and the maintenance of accessible parts of public spaces such as outdoor public eating areas.
+  - heading "12.0 Multi-Year Accessibility Plan & Reports" [level=2]
+  - heading "12.1 Assessment" [level=3]
+  - paragraph: "The Company shall conduct an assessment (gap analysis) of where the Company is now and where it needs to be by 2025 in order to comply with the AODA. It will then establish, implement, maintain and document a multi-year accessibility plan which outlines the organization’s strategy to prevent and remove barriers and meet its requirements under the Regulation. The Accessibility Plan shall outline the short and long term requirements that need to be met along with how the Company will accomplish the following:"
+  - list:
+    - listitem: Meet the accessibility requirements within the required timelines
+    - listitem: Address current accessibility barriers
+    - listitem: Prevent and remove future barriers
+  - heading "12.2 Multi-Year Accessibility Plan" [level=3]
+  - paragraph: The Multi-Year Accessibility Plan shall be posted publicly on the Company website and shall be reviewed and updated at least once every five (5) years in accordance with the requirements of the governing regulation. Apollo shall file an Accessibility Report with the Province annually or at such other times as may be specified. Accessibility reports shall be made publicly available.
+  - heading "13.0 Responsibilities" [level=2]
+  - heading "13.1 Senior Management" [level=3]
+  - paragraph: "Senior Management shall:"
+  - list:
+    - listitem: Plan for the necessary accommodations to ensure customer service standards are maintained and compliance achieved, through the provision of financial and resources support as required
+    - listitem: Encourage the consistent application of this policy to eliminate barriers
+  - heading "13.2 Supervisors and Managers" [level=3]
+  - paragraph: "Supervisors and Managers shall:"
+  - list:
+    - listitem: Ensure that elements of this Standard are being followed
+    - listitem: Ensure that each worker under their supervision is delivering an accessible and exceptional level of customer service in their dealings with any external persons with disabilities and providing service in a manner that is consistent with principles of independence, dignity, integration and equality
+    - listitem: Be aware and incorporate this Standard into recruitment, assessment, selection and performance management practices accordingly
+    - listitem: Participate in identifying and removing barriers
+    - listitem: Initiate corrective action for violations of this standard
+  - heading "13.3 Information Technology Department" [level=3]
+  - paragraph: "The Information Technology Department shall:"
+  - list:
+    - listitem: Ensure that Apollo’s website and content complies with S. 14 of the Regulation relating to the World Wide Web Consortium Web Content Accessibility Guidelines at Level AA.
+  - heading "13.4 Human Resources Department" [level=3]
+  - paragraph: "The Human Resources Department shall:"
+  - list:
+    - listitem: Ensure that the requirements of this Standard are implemented and remain current with the applicable legislative requirements
+    - listitem: Maintain all documentation associated with this Standard
+    - listitem: Assist in providing accommodations as required upon request
+    - listitem: Prepare and submit annual reports as required under current Provincial requirements
+    - listitem: Prepare and deliver training as required under this Standard
+  - heading "13.5 Employees" [level=3]
+  - paragraph: "Employees shall:"
+  - list:
+    - listitem: Follow the requirements of this Standard
+    - listitem: Obtain any accommodation information from contacts prior to them coming to Apollo’s premises, and notify the Human Resources Department of the accommodations required so necessary arrangements can be made
+    - listitem: Participate in training initiatives that support this Standard as required
+    - listitem: Notify Supervisor or Manager of any issues identified or needs for accommodation necessary
+  - heading "14.0 Communication" [level=2]
+  - paragraph: The Company shall make this Policy and its Accessibility Plan publicly available (for example at Reception), and shall provide them in an accessible format upon request. Filing of Accessibility Reports shall be completed as required by the Regulation.
+  - paragraph: "This Standard will be communicated to affected employees and the JHSC through the most appropriate means for the audience which may include, but are not limited to, options such as: Employee or JHSC Meetings, New Hire Orientation, Email, Apollo TV, Apollo Times Newsletter, Memo, Safety Talk, Department Meeting, or by any other means as deemed appropriate. This Standard will be posted on the Company’s website and available on the Company’s U/Public drive for quick access and reference by staff."
+  - heading "15.0 Training" [level=2]
+  - paragraph: "Apollo will provide training to applicable employees, volunteers, and other staff on the requirements of the accessibility standards in the IASR and in compliance with the Ontario Human Rights Code as it relates to persons with disabilities. Training sessions or refresher training sessions on recommended customer service practices will be held to ensure expected standards are communicated to all affected parties. Training will be provided as soon as practicable during onboarding or during refresher sessions as needed to reflect updates and amendments to changes in legislation or to this Standard, and records of training will be maintained by the Company for each participant. Training topics shall include but not be limited to:"
+  - list:
+    - listitem: Review of the purposes of the AODA and the requirements of Ontario Regulation 429/07
+    - listitem: How to interact and communicate with people with various types of disabilities
+    - listitem: How to interact with people with disabilities who use an assistive device, service animal or support person
+    - listitem: What action to take if a person with a particular type of disability is having difficulty accessing goods or services
+    - listitem: Instruction on Apollo’s customer service policies, practices and procedures governing the provision of goods or services to people with disabilities
+  - paragraph: "Training on this Standard will be delivered to affected staff through the most appropriate means for the audience which may include, but is not limited to, options such as: Worker/Supervisor Training sessions, Employee or JHSC Meetings, New Hire Orientation, Internal Document Training (IDT), or self-directed learning initiatives, or by any other means deemed appropriate. Records of training completion on this Standard may take the form of either a Record of Training (ROT), or by completing a Test, or by supplying a certificate, or by any other means deemed appropriate."
+  - heading "16.0 Evaluation" [level=2]
+  - paragraph: The Company’s Multi-Year Accessibility Plan will be reviewed and updated at least once every five (5) years.
+  - paragraph: "This Standard shall be reviewed at least once every five (5) years by the Company and reviewed or amended as required when additional accessibility related regulations are enacted by the provincial government. Evaluation for compliance to this standard may include options such as: a review of applicable legislation or organizational data, or; a review of training and communication records, or; an employee survey to gauge knowledge and understanding of this Standard, or; any other means deemed appropriate."
+  - heading "17.0 Acknowledge Success & Make Improvements" [level=2]
+  - paragraph: "Improvements to this Standard will be made when deficiencies or opportunities for improvement are identified or when amendments to legislation are introduced or recommended. This Standard will be deemed successful when the Company achieves compliance with current legislative requirements and/or when positive feedback is received on the Company’s ability to accommodate persons with disabilities. Success will be formally acknowledged using a minimum of one (1) of the following means: Employee Meetings, Apollo Times Newsletter, Memo, Apollo TV, or any other means as deemed appropriate."
+  - heading "18.0 Forms" [level=2]
+  - list:
+    - listitem: Customer Feedback Form
+    - listitem: Multi-Year Accessibility Plan
+    - listitem: Individual Accommodation Plan (IAP)
+    - listitem: Individualized Workplace Emergency Response Information
+  - heading "19.0 References" [level=2]
+  - list:
+    - listitem: Ontarians with Disabilities Act, 2001
+    - listitem: Accessibility for Ontarians with Disabilities Act, 2005
+    - listitem: Ontario Regulation 191/11 – Integrated Accessibility Standards
+    - listitem: Ontario Regulation 429/07 – Accessibility Standards for Customer Service
+    - listitem: Ontario Regulation 165/16
+    - listitem: Ontario Human Rights Code
+    - listitem: Workplace Safety and Insurance Act, 1997
+    - listitem: World Wide Web Consortium Web Content Accessibility Guidelines at Level AA
+    - listitem: HSS.010 – Emergency Response Standard
+    - listitem: HSS.011 – Work Reintegration Standard
+    - listitem: HRS.004 – Recruitment Standard
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

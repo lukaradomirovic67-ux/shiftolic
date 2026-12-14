@@ -1,0 +1,195 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - heading "Accessibility" [level=1]
+  - heading "Accessibility at Apollo Health and Beauty Care" [level=2]
+  - paragraph: Apollo Health and Beauty Care is committed to providing an accessible environment for all persons with disabilities in a way that respects their dignity and independence. Apollo is committed to identifying, removing and preventing barriers to accessibility and meeting its obligations under the Accessibility for Ontarians with Disabilities Act, 2005 (AODA) and the Integrated Accessibility Standards Regulation.
+  - paragraph: "Read our accessibility policy and multi-year accessibility plan:"
+  - list:
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Accessibility Policy (PDF)":
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39d580_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer%20Service%20%26%20IASR%20Standard.pdf
+    - listitem:
+      - link "Multi-Year Accessibility Plan":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Multi-Year Accessibility Plan (PDF)":
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9ce1d934761ef550b_Multi-Year%20Accessibility%20Plan%202013-2018.pdf
+  - heading "Accessible Formats and Communication Supports" [level=2]
+  - paragraph: Apollo Health and Beauty Care will, upon request, provide or arrange for the provision of accessible formats and communication supports for persons with disabilities. We will consult with the individual making the request to determine the suitability of the accessible format or communication support.
+  - heading "Accessibility Assistance" [level=2]
+  - paragraph: "If you require information in an accessible format, require a communication support, or have questions regarding accessibility at Apollo Health and Beauty Care, please contact Human Resources:"
+  - paragraph: Apollo Health and Beauty Care 1 Apollo Place Toronto, Ontario M3J 0H2
+  - paragraph:
+    - text: "Telephone:"
+    - link "416-758-3700":
+      - /url: tel:+14167583700
+    - text: "Email:"
+    - link "accessibility@apollocorp.com":
+      - /url: mailto:accessibility@apollocorp.com
+  - heading "Accessibility Feedback" [level=2]
+  - paragraph: Apollo welcomes feedback regarding the accessibility of our goods, services, facilities and communications. Feedback regarding accessibility, including the manner in which Apollo provides goods or services to persons with disabilities, may be provided to Human Resources.
+  - paragraph: Upon request, Apollo will provide or arrange for accessible formats and communication supports for the feedback process.
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

@@ -1,0 +1,203 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - img "Body wash bottles with a water splash"
+  - paragraph: Body Wash
+  - paragraph: Moisoturization studies are routinely performed using standard emollients to improve our formulations.
+  - heading "Body Wash" [level=1]
+  - paragraph: Apollo has analyzed trends in body wash usage and realizes that fragrance and colour play a significant role in the acceptance of the body wash.
+  - paragraph: To generate superior moisturization, skin feel and foam compared to the National Brands, we have developed a new revolution of Body Washes geared to out-perform the competition.
+  - img "Five bottles of Apollo-made body wash in different scents"
+  - paragraph: Moisturization studies are routinely performed using several standard emollients to support and perpetually improve our formulations.
+  - paragraph: Apollo has analyzed the trends in Body Wash usage and realizes that fragrance and colour play a significant role in the acceptance of the Body Wash. To further enhance our customer's approval, colours and fragrance have been specifically selected based upon consumer studies and their responses to these specific fragrances.
+  - paragraph: Our body washes will leave your skin feeling soft and silky due to our innovative formulation that will not strip the skin of it natural oils and will only wash away the dirt and grime. We believe in superseding the standards in order to ensure the highest standard of quality.
+  - navigation "Our Product Line":
+    - heading "Our Product Line" [level=2]
+    - list:
+      - listitem:
+        - link "Liquid Soap & Sanitizers":
+          - /url: /liquid-soap-sanitizers
+      - listitem:
+        - link "Body Wash":
+          - /url: /body-wash
+      - listitem:
+        - link "Hair Care":
+          - /url: /hair-care
+      - listitem:
+        - link "Skin Care":
+          - /url: /skin-care
+      - listitem:
+        - link "Specialty Bath":
+          - /url: /specialty-bath
+      - listitem:
+        - link "Kids & Baby":
+          - /url: /kids-baby
+      - listitem:
+        - link "Nutraceuticals":
+          - /url: /nutraceuticals
+      - listitem:
+        - link "Gift & Seasonal":
+          - /url: /gift-seasonal
+      - listitem:
+        - link "MSDS Information":
+          - /url: /msds-information
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

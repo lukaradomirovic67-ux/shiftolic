@@ -1,0 +1,269 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - 'img "Apollo Health & Beauty Care: largest Private Label & Control Label Personal Care Manufacturer in Canada."'
+  - heading "Compliance" [level=1]
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - text: HRS 014 - AODA Customer Service Standard
+      - 'link "Read More: HRS 014 - AODA Customer Service Standard (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b4379c287c39d580_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer%20Service%20%26%20IASR%20Standard.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: Multi-Year Accessibility Plan 2013-2018
+      - 'link "Read More: Multi-Year Accessibility Plan 2013-2018 (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9ce1d934761ef550b_Multi-Year%20Accessibility%20Plan%202013-2018.pdf
+        - text: Read More > (PDF)
+  - heading "Health & Safety" [level=2]
+  - list:
+    - listitem:
+      - text: HSS 001-Environmental Health & Safety Policy
+      - 'link "Read More: HSS 001-Environmental Health & Safety Policy (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b932f8e0f5923d5986_HSS%20001-Environmental%20Health%20%26%20Safety%20Policy-revision%206.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 45999 Antibacterial Liquid Hand Soap
+      - 'link "Read More: SDS SAM 45999 Antibacterial Liquid Hand Soap (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b54d8162bf803771cd_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 51211 Clean and Clear Deep Cleaning Astringent
+      - 'link "Read More: SDS SAM 51211 Clean and Clear Deep Cleaning Astringent (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b5ce1d934761ef5398_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 52228 Skin Relief Lotion
+      - 'link "Read More: SDS SAM 52228 Skin Relief Lotion (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b51752fef77094c17a_SDS_SAM_52228_Skin_Relief_Lotion.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 54075 Hand Sanitizer
+      - 'link "Read More: SDS SAM 54075 Hand Sanitizer (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b5c9fcd059356bd4ef_SDS_SAM_54075_Hand_Sanitizer.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 54646 Antibacterial Liquid Hand Soap
+      - 'link "Read More: SDS SAM 54646 Antibacterial Liquid Hand Soap (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b584b7275cc7a164ec_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 55530 Anti Dandruff Shampoo
+      - 'link "Read More: SDS SAM 55530 Anti Dandruff Shampoo (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b6fcb485bca452d3f0_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: SDS SAM 55790 Itchy Scalp Care Anti Dandruff Shampoo
+      - 'link "Read More: SDS SAM 55790 Itchy Scalp Care Anti Dandruff Shampoo (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b69558554e0a5acd42_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf
+        - text: Read More > (PDF)
+  - heading "Environmental" [level=2]
+  - list:
+    - listitem:
+      - text: Sustainability Report 2016
+      - 'link "Read More: Sustainability Report 2016 (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9ce1d934761ef5521_Sustainability%20Report%202016.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: Sustainability Report 2015
+      - 'link "Read More: Sustainability Report 2015 (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1f00b9b5040300e8907cc6_Sustainability%20Report%20Final%20May%2012%202015.pdf
+        - text: Read More > (PDF)
+  - heading "CDFT" [level=2]
+  - list:
+    - listitem:
+      - text: Cleansing Dandruff (Pyrithione Zinc) Shampoo 400 ml (DIN 02479079)
+      - 'link "Read More: Cleansing Dandruff (Pyrithione Zinc) Shampoo 400 ml (DIN 02479079) (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f3fa92d05ad5389368_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: Cleansing Dandruff (Pyrithione Zinc) Shampoo 700 ml (DIN 02479079)
+      - 'link "Read More: Cleansing Dandruff (Pyrithione Zinc) Shampoo 700 ml (DIN 02479079) (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f42d6df66a48e57fd4_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479079.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: Cleansing Dandruff (Pyrithione Zinc) Shampoo 950 ml (DIN 02479079)
+      - 'link "Read More: Cleansing Dandruff (Pyrithione Zinc) Shampoo 950 ml (DIN 02479079) (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f42d6df66a48e57ff7_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_950ml_DIN_02479079.pdf
+        - text: Read More > (PDF)
+    - listitem:
+      - text: Green Apple Dandruff (Pyrithione Zinc) Shampoo & Conditioner 400 ml (DIN 02479095)
+      - 'link "Read More: Green Apple Dandruff (Pyrithione Zinc) Shampoo & Conditioner 400 ml (DIN 02479095) (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f47c5d8da4c58196cf_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_Conditioner_400ml_DIN_02479095.pdf
+        - text: Read More (PDF)
+    - listitem:
+      - text: Green Apple Dandruff (Pyrithione Zinc) Shampoo 700 ml (DIN 02479052)
+      - 'link "Read More: Green Apple Dandruff (Pyrithione Zinc) Shampoo 700 ml (DIN 02479052) (PDF)"':
+        - /url: https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f424ac250d490a467e_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479052.pdf
+        - text: Read More > (PDF)
+  - 'img "National Post article: Canada''s Best 50 Best Managed Companies, Vision. Passion. Achievement., listing Apollo among the 2009 winners"'
+  - img "Canada Green Building Council member"
+  - img "Health & Safety Ontario"
+  - img "Canada's Best Managed Companies 2025, 23 consecutive years, Platinum Member"
+  - heading "What does Apollo do?" [level=2]
+  - paragraph:
+    - strong: Apollo tailors
+    - text: programs and client services specific to demographic trends as well as to the sophistication and consumer preferences of our cherished Clients.
+  - paragraph:
+    - strong: Apollo will always
+    - text: perform above and beyond any means necessary to achieve complete customer satisfaction.
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"

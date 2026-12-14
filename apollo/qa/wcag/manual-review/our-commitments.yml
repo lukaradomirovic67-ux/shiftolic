@@ -1,0 +1,206 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - navigation "Utility":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Compliance":
+          - /url: /compliance
+      - listitem:
+        - link "Login (opens in a new tab)":
+          - /url: http://dev.icon1.net/apollobenefit/login.aspx
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Products":
+          - /url: /products
+        - button "Products submenu"
+      - listitem:
+        - link "Services":
+          - /url: /services
+      - listitem:
+        - link "R&D":
+          - /url: /research-development
+      - listitem:
+        - link "Distribution":
+          - /url: /distribution
+      - listitem:
+        - link "Mission":
+          - /url: /mission
+      - listitem:
+        - link "Our Commitments":
+          - /url: /our-commitments
+        - button "Our Commitments submenu"
+      - listitem:
+        - link "Offices & Locations":
+          - /url: /offices-locations
+- main:
+  - img "ANJAC Health & Beauty logo"
+  - heading "A 5-YEAR CSR STRATEGY, 2021-2026" [level=1]
+  - paragraph: PRAGMATIC AND EFFECTIVE, A DUAL ENVIRONMENTAL AND SOCIETAL PERSPECTIVE THAT BENEFITS BOTH PEOPLE AND THE PLANET
+  - heading "Our Commitments" [level=2]
+  - heading "1. INNOVATE" [level=3]
+  - paragraph: "to transform and improve the sustainability of our offering:"
+  - paragraph: 100% of ANJAC innovations featuring at least one sustainable objective by 2026
+  - paragraph: 100% of ANJAC purchases being Ecovadis rated with one TOP100 progress plan by 2026
+  - heading "2. SAVE" [level=3]
+  - paragraph: "resources and reduce our environmental footprint:"
+  - paragraph: "-15% energy consumption (in KwH/KU) by 2026, equivalent to the annual consumption of 4,500 French households"
+  - paragraph: "-20% bulk water consumption (in m3/metric ton) by 2026, equivalent to 1.3 million 1.5L bottles"
+  - heading "3. ENSURE" [level=3]
+  - paragraph: "the safety and development of our employees:"
+  - paragraph: « Zero-accident » policy 4 values shared by our 3000 + employees
+  - list:
+    - listitem:
+      - paragraph: Human story
+    - listitem:
+      - paragraph: Pragmatic and bold innovation
+    - listitem:
+      - paragraph: Industry standards
+    - listitem:
+      - paragraph: Applied agility
+  - heading "4. BRING" [level=3]
+  - paragraph: "a societal commitment to overall health in our territories:"
+  - list:
+    - listitem:
+      - paragraph: Fight against cancer
+    - listitem:
+      - paragraph: Access to 1st hygiene gestures
+    - listitem:
+      - paragraph: Health and condition of women
+  - img "CEW France Entreprise Bienfaiteur logo"
+  - img "Gustave Roussy Cancer Campus Grand Paris logo"
+  - img "La Maison des Femmes, Centre Hospitalier de Saint-Denis logo"
+  - img "Epic Foundation logo"
+  - paragraph:
+    - text: "OUR COMMITMENT: TO BE AWARDED THE"
+    - img "EcoVadis"
+    - text: GOLD MEDAL BY 2026 SEE THE GROUP’S FIRST CSR 2021 REPORT ON
+    - link "WWW.ANJAC.COM (opens in a new tab)":
+      - /url: https://www.anjac.com/
+- contentinfo:
+  - link "Apollo Health & Beauty Care home":
+    - /url: /
+    - img "Apollo Health & Beauty Care home"
+  - heading "Accessibility" [level=2]
+  - list:
+    - listitem:
+      - link "Accessibility at Apollo":
+        - /url: /accessibility
+    - listitem:
+      - link "Accessibility Policy":
+        - /url: /accessibility-policy
+    - listitem:
+      - link "Multi-Year Accessibility Plan 2026⁠–⁠2031":
+        - /url: /multi-year-accessibility-plan
+    - listitem:
+      - link "Contact Us":
+        - /url: /accessibility#accessibility-assistance
+  - heading "Menu" [level=2]
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Products":
+        - /url: /products
+    - listitem:
+      - link "Mission":
+        - /url: /mission
+    - listitem:
+      - link "Services":
+        - /url: /services
+    - listitem:
+      - link "Distribution":
+        - /url: /distribution
+    - listitem:
+      - link "R&D":
+        - /url: /research-development
+    - listitem:
+      - link "Offices & Location":
+        - /url: /offices-locations
+  - heading "Products" [level=2]
+  - list:
+    - listitem:
+      - link "Liquid Soap & Sanitizers":
+        - /url: /liquid-soap-sanitizers
+    - listitem:
+      - link "Body Wash":
+        - /url: /body-wash
+    - listitem:
+      - link "Hair Care":
+        - /url: /hair-care
+    - listitem:
+      - link "Skin Care":
+        - /url: /skin-care
+    - listitem:
+      - link "Specialty Bath":
+        - /url: /specialty-bath
+    - listitem:
+      - link "Kids & Baby":
+        - /url: /kids-baby
+    - listitem:
+      - link "Nutraceuticals":
+        - /url: /nutraceuticals
+    - listitem:
+      - link "Gift & Seasonal":
+        - /url: /gift-seasonal
+    - listitem:
+      - link "MSDS Information":
+        - /url: /msds-information
+  - heading "Location" [level=2]
+  - list:
+    - listitem: 1 Apollo Place
+    - listitem: Toronto, ON
+    - listitem: M3J 0H2
+    - listitem: Canada
+  - heading "Contact Us" [level=2]
+  - list:
+    - listitem:
+      - link "info@apollocorp.com":
+        - /url: mailto:info@apollocorp.com
+    - listitem: "T: 416-758-3700"
+    - listitem: "F: 416-758-3701"
+  - paragraph: Copyright 2026 Apollo Health Care Corporation Inc. All rights reserved.
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+      - text: "|"
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+      - text: "|"
+    - listitem:
+      - link "Careers":
+        - /url: /careers
+      - text: "|"
+    - listitem:
+      - link "Site Map":
+        - /url: /site-map
+      - text: "|"
+    - listitem:
+      - link "Login (opens in a new tab)":
+        - /url: http://dev.icon1.net/apollobenefit/login.aspx
+      - text: "|"
+    - listitem:
+      - link "Apollo Health and Beauty Care on LinkedIn (opens in a new tab)":
+        - /url: https://www.linkedin.com/company/apollo-health-and-beauty-care
+- link "Made in Webflow":
+  - /url: https://webflow.com?utm_campaign=brandjs
+  - img "Made in Webflow"
