@@ -1,0 +1,10 @@
+# Ručni test pristupačnosti (WCAG 2.0 AA): rezultati
+
+Tester radi korak po korak po uputstvu iz chata; rezultati se beleže ovde i na kraju idu u zapisnik audita.
+Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
+
+## Zajedničko
+
+| # | Provera | Datum | Rezultat | Napomena |
+|---|---|---|---|---|
+| 1 | Skip link (Home): Tab pokaže "Skip to main content"; Enter pa Tab → fokus na "Pause slideshow" u slajderu, ne u meniju | 15. 12. 2026 | OK | Snimak: plavi okvir oko dugmeta za pauzu |
