@@ -276,3 +276,10 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Mission baner alt | Dodata 4 logoa sa banera (isto kao Careers baner): Canada's Best Managed Companies, PAYE, Workplace Safety & Prevention Services, Certificate of Environmental Accomplishment. Objavljeno; strana piksel-ista na 1440 i 375 |
 | Nasleđeno sa originala (pitanje za klijenta) | MSDS: dva linka "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel" vode na dva fajla istog sadržaja; link "SDS - SAM 40996 Liquid Hand Soap - Light Moisturizing Antibacterial" otvara SDS za SAM 46034 Spring Fresh |
 | Ručni test (lista) | `tools/mk-manual-checklist.py` pravi tabelu (Uputstvo, Zajedničko, Strane, PDF, iPhone; spisak "već poznato"). Ponašanje menija, slajdera i footera iz uputstva provereno skriptom na stagingu. Google Sheet v2 "Apollo ručni test pristupačnosti (WCAG 2.0 AA) v2" |
+
+## Izmene 15. 12. 2026 (pristupačnost; sajt vizuelno isti)
+
+| Izmena | Detalji |
+|---|---|
+| Offices & Locations: tabele kontakata | Dve tabele (E-mail / Telephone / Fax uz adresu u Torontu i Vašingtonu) nisu imale zaglavlja, pa ih je čitač najavljivao kao tabele podataka. Pošto su to samo parovi naziv/vrednost, obe tabele su dobile `role="presentation"` i čitaju se kao običan tekst ("E-mail: info@apollocorp.com"). WCAG 1.3.1. Objavljeno; strana piksel-ista na 1440 i 375; axe (2.0 A/AA + best practice) bez nalaza osim poznatog Webflow bedža |
+| Ručni test | Koraci 1–17 (zajednički deo: tastatura, meni, slajder, footer, PDF linkovi, Site Map, VoiceOver) OK; rezultati u `qa/wcag/manual-results.md` |
