@@ -44,3 +44,9 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 30 | 25/27 Accessibility Policy | Tastatura (meni → Accessibility Policy (PDF) → footer), Naslovi (H1, 1.0–19.0 kao H2, potpoglavlja kao H3, redom bez rupa), Čitanje redom (podnaslov, datum, PDF link, poglavlja, pojmovi u 4.0), Sadržaj = PDF, Naslov taba. Zoom 200%: skriptom | 15. 12. 2026 | OK | Verzija iz 2016; nova (HRS 014 - 2022) čeka klijenta |
 | 31 | 26/27 Multi-Year Accessibility Plan | Tastatura (meni → PDF → Accessibility Policy → accessibility@ u tekstu → accessibility@ i telefon na dnu → footer), Naslovi (H1, 9× H2, stavke kao H3), Čitanje redom (podnaslov, lista 2 linka, Statement of Commitment; zahtevi sa statusom i koracima), Sadržaj = PDF, Naslov taba. Zoom 200%: skriptom | 15. 12. 2026 | OK | Plan 2013-2018 (novi čeka HR), faks 3703 vs 3701 i "5 business days" su poznati |
 | 32 | 27/27 Site Map | Tastatura (meni → 26 linkova redom → footer), Naslovi (samo H1 Site Map + 5 u footeru), Čitanje redom ("list, 13 items", ugnežđene liste kod Products (9), Our Commitments (2) i Accessibility (2) najavljene kao liste), Naslov taba. Zoom 200%: skriptom | 15. 12. 2026 | OK | |
+
+## PDF
+
+| # | Šta | Datum | Rezultat | Napomena |
+|---|---|---|---|---|
+| — | Pregled pre ručnog PDF testa (skripta, svih 39 živih PDF-ova) | 15. 12. 2026 | Nalaz | 22 od 39 PDF-ova ima tagovane tabele bez zaglavlja (TH), ukupno 116 tabela. Primer: SDS SAM 20000, tabela sastava "Chemical Name / CAS-No. / Weight %" tagovana kao obične ćelije (TD) + 4 prazna reda. veraPDF to ne prijavljuje (nije mašinski proverljivo), WCAG 1.3.1. Deo tabela su samo okviri za raspored (jedna ćelija). Na listi "PDF tabele" (odloženo); ručni PDF test posle popravke, jer se fajlovi menjaju |
