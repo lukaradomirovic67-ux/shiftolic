@@ -16,3 +16,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 7 | Slajder (Home), strelice i tačkice: Tab/Enter na ‹ i › menja slajd, tačke redom prikazuju slajd 1–3, dok je fokus u slajderu ne menja se sam, posle izlaska fokusa ponovo krene | 15. 12. 2026 | OK | Miš van slike (hover namerno pauzira, kao original) |
 | 8 | Citati (Home): Tab do ← i →, Enter menja citat, citati se ne menjaju sami, Tab izlazi na Learn more (Private Label Services) | 15. 12. 2026 | OK | |
 | 9 | Footer tastaturom: redom kolona Accessibility (4) → Menu (7) → Products (9) → e-mail → donji red → LinkedIn, okvir vidljiv; LinkedIn otvara novu karticu | 15. 12. 2026 | OK | |
+| 10 | Footer kolona Accessibility: 4 linka vode na Accessibility, Accessibility Policy, Multi-Year Accessibility Plan i (Contact Us) na sekciju Accessibility Assistance | 15. 12. 2026 | OK | Plan 2013–2018 je poznat (novi čeka HR) |
