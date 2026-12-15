@@ -17,3 +17,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 8 | Citati (Home): Tab do ← i →, Enter menja citat, citati se ne menjaju sami, Tab izlazi na Learn more (Private Label Services) | 15. 12. 2026 | OK | |
 | 9 | Footer tastaturom: redom kolona Accessibility (4) → Menu (7) → Products (9) → e-mail → donji red → LinkedIn, okvir vidljiv; LinkedIn otvara novu karticu | 15. 12. 2026 | OK | |
 | 10 | Footer kolona Accessibility: 4 linka vode na Accessibility, Accessibility Policy, Multi-Year Accessibility Plan i (Contact Us) na sekciju Accessibility Assistance | 15. 12. 2026 | OK | Plan 2013–2018 je poznat (novi čeka HR) |
+| 11 | PDF linkovi: MSDS (23) i Compliance (17) svi vidljivo kažu "(PDF)"; SAM 20000 otvara novu karticu, SAM 29743 istu (kao original); otvara se tačan dokument; naslov PDF-a u traci je ime dokumenta | 15. 12. 2026 | OK | Snimci: SAM 20000, SAM 29743, Compliance |
