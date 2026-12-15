@@ -49,4 +49,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 
 | # | Šta | Datum | Rezultat | Napomena |
 |---|---|---|---|---|
-| — | Pregled pre ručnog PDF testa (skripta, svih 39 živih PDF-ova) | 15. 12. 2026 | Nalaz | 22 od 39 PDF-ova ima tagovane tabele bez zaglavlja (TH), ukupno 116 tabela. Primer: SDS SAM 20000, tabela sastava "Chemical Name / CAS-No. / Weight %" tagovana kao obične ćelije (TD) + 4 prazna reda. veraPDF to ne prijavljuje (nije mašinski proverljivo), WCAG 1.3.1. Deo tabela su samo okviri za raspored (jedna ćelija). Na listi "PDF tabele" (odloženo); ručni PDF test posle popravke, jer se fajlovi menjaju |
+| — | Pregled pre ručnog PDF testa (skripta, svih 39 živih PDF-ova) | 15. 12. 2026 | Nalaz | 22 od 39 PDF-ova ima tagovane tabele bez zaglavlja (TH), ukupno 121 tabela. Primer: SDS SAM 20000, tabela sastava "Chemical Name / CAS-No. / Weight %" tagovana kao obične ćelije (TD) + 4 prazna reda. veraPDF to ne prijavljuje (nije mašinski proverljivo), WCAG 1.3.1. Deo tabela su samo okviri za raspored (jedna ćelija). Na listi "PDF tabele" (odloženo); ručni PDF test posle popravke, jer se fajlovi menjaju |
