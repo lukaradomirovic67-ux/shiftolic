@@ -15,3 +15,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 6 | Slajder (Home): menja se na ~6 s (nikad brže od 5 s), stoji dok je fokus na dugmetu, Pause → ikonica ▶ i stoji i kad se fokus skloni, ▶ ponovo pokreće | 15. 12. 2026 | OK | |
 | 7 | Slajder (Home), strelice i tačkice: Tab/Enter na ‹ i › menja slajd, tačke redom prikazuju slajd 1–3, dok je fokus u slajderu ne menja se sam, posle izlaska fokusa ponovo krene | 15. 12. 2026 | OK | Miš van slike (hover namerno pauzira, kao original) |
 | 8 | Citati (Home): Tab do ← i →, Enter menja citat, citati se ne menjaju sami, Tab izlazi na Learn more (Private Label Services) | 15. 12. 2026 | OK | |
+| 9 | Footer tastaturom: redom kolona Accessibility (4) → Menu (7) → Products (9) → e-mail → donji red → LinkedIn, okvir vidljiv; LinkedIn otvara novu karticu | 15. 12. 2026 | OK | |
