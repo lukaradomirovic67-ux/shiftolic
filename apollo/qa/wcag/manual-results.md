@@ -31,3 +31,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | # | Strana | Provere | Datum | Rezultat | Napomena |
 |---|---|---|---|---|---|
 | 19 | 1/27 Home | Linkovi (rotor: imena smislena, oba "Learn more" imaju pun naziv), Slike (opisi odgovaraju, pozadine ukrasne), Zoom 200% (MENU, ništa odsečeno, bez skrolovanja u stranu), Naslov taba. Tastatura, Naslovi i Čitanje redom pokriveni koracima 1–9, 14, 16, 17 | 15. 12. 2026 | OK | |
+| 20 | 2/27 About | Tastatura (meni → footer, nema linkova u sadržaju; Shift+Tab isto), Naslovi (H1 About Apollo, H2 What does Apollo do? + 5 u footeru), Linkovi (samo meni/footer, About = current page), Čitanje redom i Slike (baner, tekst, zgrada, 4 logoa, What does Apollo do?), Zoom 200%, Izgled = original, Naslov taba | 15. 12. 2026 | OK | |
