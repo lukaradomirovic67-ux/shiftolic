@@ -11,3 +11,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 2 | Gornji red menija (Home): Tab redom Skip → logo → Home → Privacy → Careers → Compliance → Login, okvir vidljiv; Enter na Login otvara novu karticu | 15. 12. 2026 | OK | |
 | 3 | Podmeni Products: strelica ▼ posle linka, Enter otvara 9 stavki, Tab ide redom pa izlazi na Services, Esc zatvara i vraća fokus na strelicu, Enter na linku otvara Products | 15. 12. 2026 | OK | |
 | 4 | Podmeni Our Commitments: strelica ▼, 2 stavke, Tab izlazi na Offices & Locations, Esc vraća fokus na strelicu | 15. 12. 2026 | OK | Radi isto kao Products |
+| 5 | Mobilni meni pri uvećanju: MENU se pojavi, Tab do MENU, Enter otvara 8 stavki (sadržaj se pomeri nadole), podmeni Products radi, Esc zatvara meni i vraća fokus na MENU | 15. 12. 2026 | OK | |
