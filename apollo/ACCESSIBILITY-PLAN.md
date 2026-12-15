@@ -36,8 +36,9 @@ Sajt: apollo-corp-v2.webflow.io · Rok za AODA: 31. 12. 2026 · Plan napisan: 13
 | veraPDF, svih 39 živih PDF-ova | Ostale su samo 2 stavke koje nisu WCAG: fontovi nisu ugrađeni (7.21.4.1) i nema PDF/UA oznake (5) | veraPDF PDF/UA-1 |
 | 2.5.8 klikabilne površine | Providne površine 24 px (hero strelice/tačkice, footer linkovi); piksel-isto na 11 širina | `build/webflow/site-head.html`, `qa/tools/targetsize-*.js` |
 | Footer "@ 2026" | Vidljivo ostaje "@"; čitač ekrana čuje "Copyright 2026" (skriven tekst) | Footer komponenta |
+| Tabele u 21 PDF-u (15. 12.) | Zaglavlja kolona i redova (TH, Scope) u tabelama podataka; okviri, tabele od jedne kolone i raspored strana u novijem SDS šablonu čitaju se kao tekst; prazni redovi su artefakti. 0 tabela bez zaglavlja, piksel-identično, veraPDF bez novih nalaza; 24 linka prebačena | `tools/pdftag/tblfix.py`, `qa/wcag/pdf-vera-tables-2026-12-15.json` |
 
-Stari PDF asseti (29) su još u Webflow Assets, nigde nisu linkovani. Brišu se samo uz potvrdu.
+Stari PDF asseti: 39 obrisano 15. 12. uz potvrdu (nigde linkovani). 21 verzija od 13. 12. koje su danas zamenjene još je u Webflow Assets; brišu se samo uz potvrdu.
 
 ## 2. Plan rada
 

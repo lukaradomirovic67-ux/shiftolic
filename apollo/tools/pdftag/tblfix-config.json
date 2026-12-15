@@ -1,0 +1,58 @@
+{
+ "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf": [
+  {
+   "*": "layout"
+  },
+  {
+   "26": "row",
+   "49": "text"
+  }
+ ],
+ "SAM 49506 Foaming Hand sanitizer.pdf": [
+  {
+   "*": "layout"
+  },
+  {
+   "26": "row",
+   "49": "text"
+  }
+ ],
+ "SAM 48986 and 49115 Vit E Hand sanitizer.pdf": {
+  "*": "layout"
+ },
+ "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf": [
+  {
+   "*": "layout"
+  },
+  {
+   "5": "both"
+  }
+ ],
+ "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf": [
+  {
+   "*": "layout"
+  },
+  {
+   "26": "row",
+   "49": "text"
+  }
+ ],
+ "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf": {
+  "*": "layout"
+ },
+ "SDS- SAM 49119 OTC Hand sanitizer.pdf": [
+  {
+   "*": "layout"
+  },
+  {
+   "25": "row",
+   "48": "text"
+  }
+ ],
+ "Multi-Year Accessibility Plan 2013-2018.pdf": {
+  "0": "both",
+  "1": "merge",
+  "2": "merge",
+  "3": "merge"
+ }
+}
