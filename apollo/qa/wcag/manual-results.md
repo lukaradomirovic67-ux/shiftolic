@@ -8,3 +8,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | # | Provera | Datum | Rezultat | Napomena |
 |---|---|---|---|---|
 | 1 | Skip link (Home): Tab pokaže "Skip to main content"; Enter pa Tab → fokus na "Pause slideshow" u slajderu, ne u meniju | 15. 12. 2026 | OK | Snimak: plavi okvir oko dugmeta za pauzu |
+| 2 | Gornji red menija (Home): Tab redom Skip → logo → Home → Privacy → Careers → Compliance → Login, okvir vidljiv; Enter na Login otvara novu karticu | 15. 12. 2026 | OK | |
