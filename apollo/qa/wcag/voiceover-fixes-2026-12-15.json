@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-15",
+ "site": "https://apollo-corp-v2.webflow.io",
+ "found_by": "manual iPhone VoiceOver test (step 33)",
+ "fixes": [
+  {
+   "issue": "VoiceOver says 'current item' every time the hero slide changes by itself",
+   "cause": "aria-current moved between the 3 hero dots every 5 s during autoplay",
+   "change": "build/webflow/home-footer.html (Home page footer code): dots get aria-current only while the slider is stopped (Pause, mouse hover, keyboard focus inside, reduced motion); autoplay no longer changes it",
+   "behaviour_before": "autoplay: aria-current true,, -> ,true, (changes every 5 s)",
+   "behaviour_after": {
+    "autoplay_12s": "none set on any dot",
+    "after_pause": "on active dot",
+    "after_next_while_paused": "moves to new dot",
+    "after_play": "removed",
+    "mouse_hover": "on active dot",
+    "keyboard_focus": "on active dot",
+    "reduced_motion": "on active dot"
+   }
+  },
+  {
+   "issue": "VoiceOver reads 'vertical line' between footer bottom links (Home | Privacy | Careers | Site Map | Login | LinkedIn)",
+   "cause": "Webflow style .ft-sub-item:after{content:'|'} is read as text",
+   "change": "build/webflow/site-head.html: .ft-sub-item:after{content:'|';content:'|' / '';alt:''} (CSS alt text: same bar on screen, empty for screen readers; browsers without support keep the plain rule)",
+   "a11y_tree": "'|' text nodes in footer list: 45 before, 0 after (home, privacy, accessibility x 1440/768/375)"
+  }
+ ],
+ "verification": {
+  "published_html": "only the two custom code blocks differ from the pre-publish HTML",
+  "pixels": "full-page screenshots identical before/after: home, privacy, accessibility at 1440, 768, 375 (reduced motion, real fonts). Two captures showed the desktop menu text not yet painted (font timing, also seen between two before-captures); repeated captures identical",
+  "axe_2.0_2.1_2.2_best_practice": "home/privacy/accessibility, desktop + iPhone 13: only known items (Webflow badge 'region', hero dots 'target-size' via Equivalent exception), same as 13-14 Dec",
+  "manual_recheck": "pending (iPhone VoiceOver)"
+ },
+ "tools": [
+  "qa/tools/hero-current.js"
+ ]
+}

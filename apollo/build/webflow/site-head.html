@@ -52,6 +52,8 @@ main:focus{outline:none}
 .ft-sub-link:focus-visible::before{content:"";position:absolute;left:0;right:0;top:11px;bottom:0;outline:2px solid #004c8f;outline-offset:2px;box-shadow:0 0 0 4px #fff;pointer-events:none;z-index:-1}
 .ft-sub-item.is-wrapped .ft-sub-link:focus-visible::before{top:0;bottom:11px}
 .ft-sub-link.is-linkedin:focus-visible::before,.ft-sub-item.is-wrapped .ft-sub-link.is-linkedin:focus-visible::before{left:3px;right:3px;top:0;bottom:0}
+/* Footer "|" separators: same on screen, skipped by screen readers (CSS alt text; older browsers keep plain "|") */
+.ft-sub-item:after{content:"|";content:"|" / "";alt:""}
 /* Hero Previous/Next scale with the viewport (10px on phones): 24px minimum pointer area, grown inward/upward.
    With these at 24px the slide dots meet 2.5.8 through the "equivalent control" exception. */
 .hero-arrow::after{content:"";position:absolute;bottom:0;width:max(100%,24px);height:max(100%,24px)}

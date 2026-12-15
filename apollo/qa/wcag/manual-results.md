@@ -45,6 +45,13 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 31 | 26/27 Multi-Year Accessibility Plan | Tastatura (meni → PDF → Accessibility Policy → accessibility@ u tekstu → accessibility@ i telefon na dnu → footer), Naslovi (H1, 9× H2, stavke kao H3), Čitanje redom (podnaslov, lista 2 linka, Statement of Commitment; zahtevi sa statusom i koracima), Sadržaj = PDF, Naslov taba. Zoom 200%: skriptom | 15. 12. 2026 | OK | Plan 2013-2018 (novi čeka HR), faks 3703 vs 3701 i "5 business days" su poznati |
 | 32 | 27/27 Site Map | Tastatura (meni → 26 linkova redom → footer), Naslovi (samo H1 Site Map + 5 u footeru), Čitanje redom ("list, 13 items", ugnežđene liste kod Products (9), Our Commitments (2) i Accessibility (2) najavljene kao liste), Naslov taba. Zoom 200%: skriptom | 15. 12. 2026 | OK | |
 
+## iPhone (VoiceOver + Safari)
+
+| # | Provera | Datum | Rezultat | Napomena |
+|---|---|---|---|---|
+| 33 | Home na iPhone-u, stavka po stavka: VoiceOver uključen prečicom; logo "Apollo Health & Beauty Care home"; MENU "collapsed" → dupli tap "expanded", About; "Products submenu" collapsed → expanded, 9 linkova do MSDS Information; MENU zatvara; H1, "Apollo highlights", "Pause slideshow" → "Play slideshow" i slajd stoji; opis slike; "Next slide" menja slajd i čita novi opis; 3 tačkice "Show slide N of 3"; slika proizvoda, H2 Health & Wellness Products, pun naziv "Learn more"; citat + Previous/Next quote (novi citat se pročita); H2 Private Label Services; H2 Awards & Recognition + 4 opisa slika; futer (logo, H2 Accessibility + 4 linka, Menu, Products, Location, Contact Us); donji linkovi, Login i LinkedIn "opens in a new tab" | 15. 12. 2026 | OK, 2 nalaza | (1) Na svaku promenu slajda VoiceOver kaže "current item". (2) Između donjih linkova u futeru čita "vertikalna crta". Oba popravljena (red ispod) |
+| — | Popravka nalaza iz koraka 33 | 15. 12. 2026 | Popravljeno | (1) Tačkice slajdera imaju `aria-current` samo dok slajder stoji (pauza, miš, fokus tastature, smanjeno kretanje); dok se sam vrti, ništa se ne menja za čitač. (2) Crta "\|" ostaje na ekranu, a čitač je preskače (CSS alt tekst). Objavljeno; HTML se razlikuje samo u ta 2 bloka koda, piksel-isto (Home, Privacy, Accessibility na 1440/768/375), axe bez novih nalaza. `qa/wcag/voiceover-fixes-2026-12-15.json`. Sledi ponovna provera na iPhone-u |
+
 ## PDF
 
 | # | Šta | Datum | Rezultat | Napomena |

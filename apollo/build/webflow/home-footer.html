@@ -22,11 +22,14 @@
   function render(i){
     cur=i;
     slides.forEach(function(s,k){var on=k===i;reset(s);s.classList.toggle('is-active',on);s.setAttribute('aria-hidden',on?'false':'true');});
-    dots.forEach(function(d,k){var on=k===i;d.classList.toggle('is-active',on);if(on){d.setAttribute('aria-current','true');}else{d.removeAttribute('aria-current');}});
+    dots.forEach(function(d,k){d.classList.toggle('is-active',k===i);});
+    marks();
   }
+  /* aria-current only while the slider stands still: during autoplay it would be announced every 5s */
+  function marks(){var s=!running();dots.forEach(function(d,k){if(s&&k===cur){d.setAttribute('aria-current','true');}else{d.removeAttribute('aria-current');}});}
   function running(){return !userPaused&&!hovering&&!focusInside&&!document.hidden;}
   function schedule(){
-    clearTimeout(timer);timer=null;
+    clearTimeout(timer);timer=null;marks();
     track.setAttribute('aria-live',(userPaused||focusInside)?'polite':'off');
     if(running()&&!busy&&!drag){timer=setTimeout(function(){go(cur+1,1);},INTERVAL);}
   }
