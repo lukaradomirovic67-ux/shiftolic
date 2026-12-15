@@ -25,3 +25,9 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 16 | VoiceOver slajder (Home): "Apollo highlights" → "Pause slideshow, button" (VO+razmak → "Play slideshow"); "1 of 3, slide" + opis slike + "end of 1 of 3"; skriveni slajdovi se ne čitaju; "Previous slide" / "Next slide" po imenu; Next → novi slajd se pročita; "Show slide 3 of 3" → treći slajd | 15. 12. 2026 | OK | VoiceOver posebno javlja ulaz i izlaz iz slajda (grupe), to je očekivano |
 | 17 | VoiceOver footer i naslovi (Home): rotor Landmarks (banner, Utility/Main navigation, main, Apollo highlights, About Apollo, content information) → skok na footer; logo link, H2 Accessibility + 4 linka, H2 Menu/Products/Location/Contact Us; "Copyright 2026 …" (na ekranu "@ 2026" kao original); donji linkovi sa "(opens in a new tab)" za Login i LinkedIn; rotor Headings: 1× H1 + 8× H2, nema praznih | 15. 12. 2026 | OK | |
 | 18 | VoiceOver Offices & Locations (posle popravke tabela): H1 "Contact Us", H2 "Locations:", adrese kao liste; "E-mail:" / "Telephone:" / "Fax:" + link čitaju se kao običan tekst, bez "table/row/column"; mapa "Google map: Apollo Health and Beauty Care, 1 Apollo Place, Toronto" | 15. 12. 2026 | OK | Potvrđuje popravku `role="presentation"` od 15. 12. |
+
+## Strane
+
+| # | Strana | Provere | Datum | Rezultat | Napomena |
+|---|---|---|---|---|---|
+| 19 | 1/27 Home | Linkovi (rotor: imena smislena, oba "Learn more" imaju pun naziv), Slike (opisi odgovaraju, pozadine ukrasne), Zoom 200% (MENU, ništa odsečeno, bez skrolovanja u stranu), Naslov taba. Tastatura, Naslovi i Čitanje redom pokriveni koracima 1–9, 14, 16, 17 | 15. 12. 2026 | OK | |
