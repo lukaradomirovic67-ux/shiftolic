@@ -13,3 +13,4 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 4 | Podmeni Our Commitments: strelica ▼, 2 stavke, Tab izlazi na Offices & Locations, Esc vraća fokus na strelicu | 15. 12. 2026 | OK | Radi isto kao Products |
 | 5 | Mobilni meni pri uvećanju: MENU se pojavi, Tab do MENU, Enter otvara 8 stavki (sadržaj se pomeri nadole), podmeni Products radi, Esc zatvara meni i vraća fokus na MENU | 15. 12. 2026 | OK | |
 | 6 | Slajder (Home): menja se na ~6 s (nikad brže od 5 s), stoji dok je fokus na dugmetu, Pause → ikonica ▶ i stoji i kad se fokus skloni, ▶ ponovo pokreće | 15. 12. 2026 | OK | |
+| 7 | Slajder (Home), strelice i tačkice: Tab/Enter na ‹ i › menja slajd, tačke redom prikazuju slajd 1–3, dok je fokus u slajderu ne menja se sam, posle izlaska fokusa ponovo krene | 15. 12. 2026 | OK | Miš van slike (hover namerno pauzira, kao original) |
