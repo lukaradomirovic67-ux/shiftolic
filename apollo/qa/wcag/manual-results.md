@@ -67,3 +67,6 @@ Sajt: https://apollo-corp-v2.webflow.io · Pregledač: Chrome (tastatura)
 | 35.5 | Drug Facts: Cleansing Dandruff 400 ml (Compliance), otvoren u Acrobat Readeru | 16. 12. 2026 | OK | U naslovu kartice naslov dokumenta "Drug Facts: Cleansing Dandruff…", ne ime fajla |
 | 35.6 | Read Out Loud, Drug Facts 400 ml | 16. 12. 2026 | OK | Naziv proizvoda, pa cela leva kolona (Drug Facts, Active ingredient, Uses, Warnings…), pa desna od "Drug Facts (continued)"; kolone se ne mešaju |
 | 35.7 | Sustainability Report 2016 (Compliance), otvoren u Acrobat Readeru | 16. 12. 2026 | OK | Naslov kartice "Apollo Health and Beauty Care 2016 Sustainability Report". Redosled čitanja ovog izveštaja se testira posle popravke (otvoreno) |
+| 35.8 | Sustainability 2016, strana 4, Read Out Loud | 16. 12. 2026 | OK | Fotografije se čitaju kao "Photo of Charles Wachsberg" i "Photo of Richard Wachsberg"; linije i pozadine se ne čitaju |
+| 35.9 | Sustainability 2016, strana 16, Read Out Loud | 16. 12. 2026 | OK | Dva tortna grafikona i dijagram se čitaju kao opisi sa brojkama ("Pie chart, GHG emissions by source: waste generation 41%…") |
+| 35.10 | Reflow strana 5–9, Sustainability 2016 | — | Čeka | Posle popravke redosleda čitanja u izveštajima 2016 i 2015 |
