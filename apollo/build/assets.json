@@ -327,10 +327,11 @@
   "order_recheck": "2026-12-16"
  },
  "pdf:SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf": {
-  "id": "6b1ed8f54e5ede99992805fe",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f54e5ede99992805fe_SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+  "id": "6b23040141030b32faf381cd",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b23040141030b32faf381cd_SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
   "tagged": "2026-12-13",
-  "replaces": "6b1c908a8b1d570b8a14cd5f"
+  "replaces": "6b1ed8f54e5ede99992805fe",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:SDS_SAM_48629_Hand_Sanitizer_BZK.PDF": {
   "id": "6b1ed8f5b58a957e85905e54",
@@ -396,10 +397,11 @@
   "replaces": "6b1c90a932848fb23efd7001"
  },
  "pdf:SDS - SAM 48709 Hand Sanitizer_Ethanol_70.pdf": {
-  "id": "6b1ed8f424ac250d490a46a7",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b1ed8f424ac250d490a46a7_SDS%20-%20SAM%2048709%20Hand%20Sanitizer_Ethanol_70.pdf",
+  "id": "6b2304010a961acc3191e7f7",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b2304010a961acc3191e7f7_SDS%20-%20SAM%2048709%20Hand%20Sanitizer_Ethanol_70.pdf",
   "tagged": "2026-12-13",
-  "replaces": "6b1c90aaa56d05266f71a062"
+  "replaces": "6b1ed8f424ac250d490a46a7",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf": {
   "id": "6b22fc7092d8ceeae655405d",
@@ -457,19 +459,20 @@
   "order_recheck": "2026-12-16"
  },
  "pdf:SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf": {
-  "id": "6b22fc52037b2771fb56a983",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52037b2771fb56a983_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+  "id": "6b230401653d50df236b039b",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401653d50df236b039b_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
   "repaired": "2026-12-13",
-  "replaces": "6b22ee2434ebf0809495b8a9",
+  "replaces": "6b22fc52037b2771fb56a983",
   "order_fixed": "2026-12-16",
-  "order_recheck": "2026-12-16"
+  "order_recheck": "2026-12-16",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf": {
-  "id": "6b22fc523312d01731775b99",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc523312d01731775b99_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+  "id": "6b2304012a591a21c605e66c",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b2304012a591a21c605e66c_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
   "repaired": "2026-12-13",
-  "replaces": "6b22ee25fc661b339e6e0061",
-  "tables_fixed": "2026-12-15",
+  "replaces": "6b22fc523312d01731775b99",
+  "tables_fixed": "2026-12-16",
   "order_fixed": "2026-12-16",
   "order_recheck": "2026-12-16"
  },
@@ -482,36 +485,40 @@
   "order_recheck": "2026-12-16"
  },
  "pdf:SDS_SAM_54075_Hand_Sanitizer.pdf": {
-  "id": "6b22fc52f0980118fdab66ff",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52f0980118fdab66ff_SDS_SAM_54075_Hand_Sanitizer.pdf",
+  "id": "6b23040253b883a734ac2298",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b23040253b883a734ac2298_SDS_SAM_54075_Hand_Sanitizer.pdf",
   "repaired": "2026-12-13",
-  "replaces": "6b22ee25bc1ca4d6e422e1b7",
+  "replaces": "6b22fc52f0980118fdab66ff",
   "order_fixed": "2026-12-16",
-  "order_recheck": "2026-12-16"
+  "order_recheck": "2026-12-16",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf": {
-  "id": "6b22fc52037b2771fb56a993",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52037b2771fb56a993_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+  "id": "6b230401653d50df236b03a9",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401653d50df236b03a9_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
   "repaired": "2026-12-13",
-  "replaces": "6b22ee2437964f908fa2fab9",
+  "replaces": "6b22fc52037b2771fb56a993",
   "order_fixed": "2026-12-16",
-  "order_recheck": "2026-12-16"
+  "order_recheck": "2026-12-16",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf": {
-  "id": "6b22fc52ec5ef7bdc9114e4d",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52ec5ef7bdc9114e4d_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+  "id": "6b230401b70cc0ab91ae813b",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401b70cc0ab91ae813b_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
   "repaired": "2026-12-13",
-  "replaces": "6b22ee2503fb65d6da1a4c97",
+  "replaces": "6b22fc52ec5ef7bdc9114e4d",
   "order_fixed": "2026-12-16",
-  "order_recheck": "2026-12-16"
+  "order_recheck": "2026-12-16",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf": {
-  "id": "6b22fc52d94b58128ee0ddf9",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52d94b58128ee0ddf9_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+  "id": "6b230401e0a3f24ff224f96c",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401e0a3f24ff224f96c_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
   "repaired": "2026-12-13",
-  "replaces": "6b22ee259bf80d45a276e61f",
+  "replaces": "6b22fc52d94b58128ee0ddf9",
   "order_fixed": "2026-12-16",
-  "order_recheck": "2026-12-16"
+  "order_recheck": "2026-12-16",
+  "tables_fixed": "2026-12-16"
  },
  "pdf:Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf": {
   "id": "6b1ed8f3fa92d05ad5389368",

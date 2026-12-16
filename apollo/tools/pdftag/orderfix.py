@@ -1,6 +1,6 @@
 """Fix the reading order of tagged PDFs (WCAG 1.3.2) by moving structure elements only.
 
-The page content is not touched (except marked-content tags in artifact and split_inline), so the file
+The page content is not touched (except marked-content tags in artifact, split_inline and split_lines), so the file
 looks exactly the same; only the structure tree changes (the order screen readers, Read Out Loud and
 Reflow follow).
 
@@ -25,6 +25,10 @@ Operations (per file, in orderfix-config.json; regexes match the element's text,
   artifact {"artifact": {"text": rx, "page": n}}  or  {"artifact": {"fig": alt-rx, "page": n, "nth": k}}
            tagged text that cannot be seen (white text drawn over other text), or a decorative picture
            tagged as a Figure, becomes an Artifact (only the marked-content tag changes)
+  split_lines {"split_lines": {"page": n, "from": rx, "to": rx}}
+           paragraphs from..to that are ONE marked-content sequence over several lines (a label/value list
+           merged by the original tagging) are split at every new line (EMC/BDC pairs, drawing unchanged);
+           each line after the first becomes its own paragraph right after the original
   alt      {"alt": {"fig": alt-rx, "page": n, "nth": k, "text": "new Alt"}}
            correct the Alt text of one Figure
   sort_page {"sort_page": {"page": n}}
@@ -475,6 +479,130 @@ def op_split_inline(t, o, log):
     log.append('split_inline %r into %s after %r' % (str(fig.get('/Alt', ''))[:20], owner.S, first[-20:]))
 
 
+def op_split_lines(t, o, log):
+    """paragraphs between `from` and `to` on page `page` whose ONE marked-content sequence covers several
+    lines of a label/value list (the original tagging merged "Physical state / Appearance / Odor" into one
+    P): each such sequence is split at the start of every new line (an EMC/BDC pair between two text pieces;
+    no drawing operator changes) and every line after the first becomes a paragraph of its own, right after
+    the original, so a later rows/flatten op can pair each label with its value."""
+    pdf, pg = t.pdf, o['page']
+    p = pg - 1
+    a, b = t.find(o['from'], page=pg), t.find(o['to'], page=pg)
+    seq = t.order()
+    i0 = next(i for i, e in enumerate(seq) if e.objgen == a.objgen)
+    i1 = next(i for i, e in enumerate(seq) if e.objgen == b.objgen)
+    page = pdf.pages[p]
+    props = page.Resources.get('/Properties', {}) if '/Resources' in page else {}
+    nums = read_parent_tree(t.root)
+    arr = nums[int(page.StructParents)]
+    res, opsets, _ = analyze(pdf)
+    ops = opsets[p]
+
+    def bdc_mcid(ins):
+        d = ins.operands[1]
+        d = d if isinstance(d, Dictionary) else (props.get(d) if props else None)
+        return (int(d.MCID) if d is not None and '/MCID' in d else None), d
+
+    starts = {}
+    for i, ins in enumerate(ops):
+        if str(ins.operator) == 'BDC':
+            m, _ = bdc_mcid(ins)
+            if m is not None:
+                starts[m] = i
+    used = set(range(len(arr))) | set(starts)
+    nxt = max(used) + 1
+    cuts = []                                   # (op index, mcid, props dict, owner)
+    for e in seq[min(i0, i1):max(i0, i1) + 1]:
+        ks = kids_of(e)
+        ms = [int(k) for k in ks if isinstance(k, int)]
+        if len(ms) != 1 or len(ks) != 1:
+            continue                            # only a paragraph that is exactly one sequence
+        m = ms[0]
+        if m not in starts:
+            continue
+        start = starts[m]
+        depth, end = 0, None
+        for i in range(start + 1, len(ops)):
+            op = str(ops[i].operator)
+            if op in ('BDC', 'BMC'):
+                depth += 1
+            elif op == 'EMC':
+                if depth == 0:
+                    end = i
+                    break
+                depth -= 1
+        lines = []                              # (first text op index, top)
+        for i in range(start + 1, end):
+            info = res[p].get(i)
+            if str(ops[i].operator) in TEXTOPS and info and info.get('bbox') and info.get('text', '').strip():
+                top, bot = info['bbox'][1], info['bbox'][3]
+                if not lines or top >= lines[-1][2] - 1:      # below the line before: a new line
+                    lines.append([i, top, bot])
+                else:
+                    lines[-1][2] = max(lines[-1][2], bot)
+        if len(lines) < 2:
+            continue
+        for hit, _, _ in lines[1:]:
+            qd, inbt, piece = 0, False, None
+            for i in range(start + 1, hit + 1):
+                op = str(ops[i].operator)
+                if op == 'q':
+                    if qd == 0 and not inbt:
+                        piece = i
+                    qd += 1
+                elif op == 'Q':
+                    qd -= 1
+                elif op == 'BT':
+                    if qd == 0:
+                        piece = i
+                    inbt = True
+                elif op == 'ET':
+                    inbt = False
+                elif op in ('BDC', 'BMC'):
+                    piece = None
+            assert piece is not None, 'split_lines: no clean place to split MCID %d' % m
+            for i in range(piece, hit):         # the new part must not take text of the line before
+                info = res[p].get(i)
+                assert not (str(ops[i].operator) in TEXTOPS and info and info.get('text', '').strip()), \
+                    'split_lines: line %r shares a text piece with the line before' % res[p][hit]['text']
+            cuts.append((piece, m, bdc_mcid(ops[start])[1], e, ops[start].operands[0]))
+    if not cuts:
+        log.append('split_lines: nothing to split')
+        return
+    cuts.sort(key=lambda c: c[0])
+    assert len({c[0] for c in cuts}) == len(cuts), 'split_lines: two cuts at one place'
+    new_ops, last, made = [], 0, {}
+    for piece, m, d0, owner, tag in cuts:
+        nd = Dictionary({k: v for k, v in d0.items()})
+        nd.MCID = nxt
+        new_ops += ops[last:piece] + [pikepdf.ContentStreamInstruction([], pikepdf.Operator('EMC')),
+                                      pikepdf.ContentStreamInstruction([tag, nd], pikepdf.Operator('BDC'))]
+        last = piece
+        made.setdefault(owner.objgen, (owner, []))[1].append(nxt)
+        nxt += 1
+    new_ops += ops[last:]
+    page.Contents = pdf.make_stream(pikepdf.unparse_content_stream(new_ops))
+    n = 0
+    for owner, mids in made.values():
+        par = owner.P
+        pos = t.index(par, owner) + 1
+        items = []
+        for mid in mids:
+            ne = pdf.make_indirect(Dictionary(Type=Name.StructElem, S=owner.S, P=par, K=mid))
+            if '/Pg' in owner:
+                ne.Pg = owner.Pg
+            else:
+                ne.Pg = page.obj
+            while len(arr) <= mid:
+                arr.append(None)
+            arr[mid] = ne
+            items.append(ne)
+            n += 1
+        t.insert(par, pos, items)
+    write_parent_tree(pdf, t.root, nums)
+    log.append('split_lines page %d: %d sequences, %d new lines' % (pg, len(made), n))
+
+
 CONTAINER = {Name('/Part'), Name('/Div'), Name('/Sect'), Name('/Textbox'), Name('/TextBox'), Name('/Art'),
              Name('/NonStruct')}
 
@@ -545,7 +673,7 @@ def op_alt(t, o, log):
     log.append('alt p%s %r -> %r' % (o.get('page'), old[:25], o['text']))
 
 
-OPS = {'alt': op_alt, 'split_inline': op_split_inline, 'artifact': op_artifact, 'sort_page': op_sort_page, 'inline': op_inline, 'move': op_move, 'rows': op_rows, 'rows_in': op_rows_in, 'flatten': op_flatten, 'table': op_table}
+OPS = {'alt': op_alt, 'split_inline': op_split_inline, 'split_lines': op_split_lines, 'artifact': op_artifact, 'sort_page': op_sort_page, 'inline': op_inline, 'move': op_move, 'rows': op_rows, 'rows_in': op_rows_in, 'flatten': op_flatten, 'table': op_table}
 
 
 def fix(ops, src, dst):

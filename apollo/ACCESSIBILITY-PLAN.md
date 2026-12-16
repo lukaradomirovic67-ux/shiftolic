@@ -100,6 +100,7 @@ Već postoji na /accessibility: kontakt, "Accessibility Feedback" i "Accessible 
 | 9 | PDF: svih 39 kroz veraPDF PDF/UA-1 | `vera.sh -f ua1` | samo fontovi i PDF/UA oznaka |
 | 10 | PDF: piksel-identično originalu, 0 neoznačenog sadržaja | `tools/pdftag/check.py` | svih 39 |
 | 10a | PDF: redosled čitanja prati izgled strane (dodato 16. 12. posle nalaza iz ručnog testa; `check.py` ovo nije merio) | `tools/pdftag/order.py` | 0 skokova; 39/39 (Sustainability 2016: 2 ručno proverene oznake, namerne) |
+| 10b | PDF: svaka ćelija tabele izgovara pravi naslov reda/kolone (dodato 16. 12. umesto ručnog koraka 35.12/35.13; veraPDF ovo ne meri). Brojač hvata samo nedostajuće naslove, pa se izlaz i čita | `tools/pdftag/tblread.py` | 0 problema i ispravni naslovi; 39/39 (8 popravljeno 16. 12.) |
 | 11 | Svaki PDF link na sajtu vodi na popravljenu verziju (md5) + 301 sa starih adresa | curl + `tools/check-redirects.py` | 39/39 |
 | 12 | Baneri: piksel-poređenje sa originalom | `qa/tools/pxcmp.js` | vizuelno isto, tekst je pravi tekst |
 

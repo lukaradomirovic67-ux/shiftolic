@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-16",
+ "what": "Manual QA step 35.12/35.13 (screen reader announces table headers) was run by simulation instead of VoiceOver: tools/pdftag/tblread.py builds each tagged table the way a screen reader does (TH with Scope Column/Both above a cell in the same column, TH with Scope Row/Both to its left, or the cell's Headers IDs) and prints what is announced for every cell. All 39 linked PDFs were read; 31 were fine, 8 announced wrong headers.",
+ "cause": "The client's own SDS files (45999/54646/55790/55530 template) already had THead/TH in the wrong places. Our 13 Dec fix_tables gave those TH cells a Scope by position, and the 15 Dec tblfix pass skipped tables that already had TH. 51211, 48709, 48774 (old Rapidgel) and 54075 were header-row mistakes from the client tagging that the earlier checks (veraPDF, PAC-style rules) do not detect, because a TH is present.",
+ "note_on_counter": "tblread's 'problems' count only flags missing headers, empty rows and uneven rows. Wrong-but-present headers were found by reading its output; before the fix 7 of the 8 counted 0 problems (55530 counted 1).",
+ "tools": [
+  "tools/pdftag/tblread.py",
+  "tools/pdftag/tblfix2.py",
+  "tools/pdftag/tblfix2-config.json",
+  "tools/pdftag/orderfix.py (new op split_lines)"
+ ],
+ "files": [
+  {
+   "file": "SDS - SAM 48709 Hand Sanitizer_Ethanol_70.pdf",
+   "page": "msds-information",
+   "link_type": "url",
+   "old_asset": "6b1ed8f424ac250d490a46a7",
+   "new_asset": "6b2304010a961acc3191e7f7",
+   "md5": "60243d00b1cfd4cb51f221365b79c198",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b2304010a961acc3191e7f7_SDS%20-%20SAM%2048709%20Hand%20Sanitizer_Ethanol_70.pdf",
+   "before": "Table 2 (p4, exposure limits) had a second header row inside the body: values were read with the first header row ('Chemical name, Chemical name | ACGIH TLV, Alberta British Columbia ...').",
+   "after": "Now read: 'Chemical name, Ethyl alcohol | Alberta British Columbia, TWA: 1000 ppm STEL: 1000 ppm | Ontario TWAEV, STEL: 1000 ppm'.",
+   "plan": "T2:split",
+   "counts": {
+    "th": 8,
+    "split": 1
+   }
+  },
+  {
+   "file": "SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+   "page": "msds-information",
+   "link_type": "url",
+   "old_asset": "6b1ed8f54e5ede99992805fe",
+   "new_asset": "6b23040141030b32faf381cd",
+   "md5": "c743f667095ee958b44689bafe4cc131",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b23040141030b32faf381cd_SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+   "before": "Same template and same defect as 48709 (second header row inside table 2, p4).",
+   "after": "Split after row 2: two tables, each with its own column header row.",
+   "plan": "T2:split",
+   "counts": {
+    "th": 8,
+    "split": 1
+   }
+  },
+  {
+   "file": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "page": "compliance",
+   "link_type": "file",
+   "old_asset": "6b22fc52037b2771fb56a983",
+   "new_asset": "6b230401653d50df236b039b",
+   "md5": "bdf32b405ddbb794e0b29f882d9adc62",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401653d50df236b039b_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "before": "Label/value tables used their first label/value pair as column headers, so every later answer was announced with the first one (e.g. 'Skin contact:, Hold eyelids open and flush ..., Rinse with water.'); composition header split over two rows; section 9 grid and section 11/12 mixed tables.",
+   "after": "Label/value rows now have the label as row header ('Skin contact:, Rinse with water.'); composition reads '13463-41-7, Name of the Ingredient, ...'; section 12 ecology data is a real table with column headers; the rest of the layout grids read as text.",
+   "plan": "T1:keep T2:rebuild T3:row T4:row T5:row T6:row T7:row T8:text T9:row T10:layout T11:layout T12:row T13:row T14:row T15:text",
+   "counts": {
+    "th": 59,
+    "lifted": 5,
+    "rebuilt": 1,
+    "table_to_text": 2,
+    "layout_rows": 19,
+    "sub_tables": 2,
+    "table_to_layout": 2
+   }
+  },
+  {
+   "file": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "page": "compliance",
+   "link_type": "file",
+   "old_asset": "6b22fc52037b2771fb56a993",
+   "new_asset": "6b230401653d50df236b03a9",
+   "md5": "05a322a440bdd3ab32a697b5aaeed8f9",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401653d50df236b03a9_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "before": "Same template and defects as 45999.",
+   "after": "Same fix as 45999.",
+   "plan": "T1:keep T2:rebuild T3:row T4:row T5:row T6:row T7:row T8:text T9:row T10:layout T11:layout T12:row T13:row T14:row T15:text",
+   "counts": {
+    "th": 60,
+    "lifted": 5,
+    "rebuilt": 1,
+    "table_to_text": 2,
+    "layout_rows": 19,
+    "sub_tables": 2,
+    "table_to_layout": 2
+   }
+  },
+  {
+   "file": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "page": "compliance",
+   "link_type": "file",
+   "old_asset": "6b22fc523312d01731775b99",
+   "new_asset": "6b2304012a591a21c605e66c",
+   "md5": "513ee7b58631181b940b186175537efc",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b2304012a591a21c605e66c_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "before": "Table 1 (classification) used its first row as column headers: 'Serious eye damage/eye irritation, Category 2, Category 2'.",
+   "after": "Now 'Serious eye damage/eye irritation, Category 2' (hazard class is the row header).",
+   "plan": "T1:row",
+   "counts": {
+    "th": 2
+   }
+  },
+  {
+   "file": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "page": "compliance",
+   "link_type": "file",
+   "old_asset": "6b22fc52d94b58128ee0ddf9",
+   "new_asset": "6b230401e0a3f24ff224f96c",
+   "md5": "b505c92306908c4cb92e1ee0ac03c7b2",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401e0a3f24ff224f96c_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "before": "Same template as 45999: '13463-41-7, Ingredients: Specific chemica..., Zinc Pyrithione'; 'Skin contact:, Hold eyelids open and flush t..., Rinse with water.'",
+   "after": "'13463-41-7, Name of the Ingredient, Zinc Pyrithione'; 'Skin contact:, Rinse with water.'; 'Health, HMIS Rating, 1'; LD50 values are a real sub-table.",
+   "plan": "T1:keep T2:rebuild T3:row T4:row T5:row T6:row T7:row T8:text T9:row T10:layout T11:layout T12:row T13:row T14:row",
+   "counts": {
+    "th": 47,
+    "lifted": 5,
+    "rebuilt": 1,
+    "table_to_text": 1,
+    "layout_rows": 19,
+    "sub_tables": 1,
+    "table_to_layout": 2
+   }
+  },
+  {
+   "file": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "page": "compliance",
+   "link_type": "file",
+   "old_asset": "6b22fc52ec5ef7bdc9114e4d",
+   "new_asset": "6b230401b70cc0ab91ae813b",
+   "md5": "2770aad4e3e5e6bbdc629f2db2804d39",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b230401b70cc0ab91ae813b_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "before": "Same template and defects as 55790 (plus 1 filled cell with no header).",
+   "after": "Same fix as 55790.",
+   "plan": "T1:keep T2:rebuild T3:row T4:row T5:row T6:row T7:row T8:text T9:row T10:layout T11:layout T12:row T13:row T14:row",
+   "counts": {
+    "th": 48,
+    "lifted": 5,
+    "rebuilt": 1,
+    "table_to_text": 1,
+    "layout_rows": 18,
+    "sub_tables": 1,
+    "table_to_layout": 2
+   }
+  },
+  {
+   "file": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "page": "compliance",
+   "link_type": "file",
+   "old_asset": "6b22fc52f0980118fdab66ff",
+   "new_asset": "6b23040253b883a734ac2298",
+   "md5": "ca75828ded9fbeb40da5ed9525339a30",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b23040253b883a734ac2298_SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "before": "Table 1 header layout read as data; table 5 (physical properties) had several property lines merged into one cell ('Property pH Melting / freezing point'); table 13 (NFPA/HMIS) had an empty row header and empty values.",
+   "after": "Tables 1, 5 and 13 now read as text in visual order: 'Physical state, Gel; Liquid, Appearance, Clear Liquid, ... Property, Values, Remarks Method, pH, 4.0-7.0 ...'. Section 9 lines were split into their own paragraphs (8 new marked-content tags on p5, same drawing); 'Particle Size Distribution' moved before heading 10, where it is on the page.",
+   "plan": "T1:text T5:text T13:text",
+   "counts": {
+    "table_to_text": 3,
+    "order": [
+     "split_lines page 5: 7 sequences, 8 new lines",
+     "flatten 63 items after '9. PHYSICAL AND CHEMICAL PROPE', 37 empty groups removed",
+     "move 'Particle Size Distribution No ' before '10. STABILITY AND REACTIVITY'"
+    ]
+   }
+  }
+ ],
+ "checks_old_vs_new": {
+  "pixels_100dpi_identical": "8/8",
+  "drawing_operators_identical": "8/8 (only BDC/EMC marked-content operators differ, on 54075 p5)",
+  "mcids_lost": 0,
+  "mcids_added": "54075: 8 (section 9 lines), others 0",
+  "links_same_by_page_rect_uri_parent": "8/8 (OBJR object numbers change on rewrite; compared by page, Rect, URI and parent tag)",
+  "metadata_same": "8/8",
+  "ParentTree_errors": 0,
+  "paragraphs_without_parent": 0,
+  "veraPDF_PDF_UA_1": "identical before and after on all 8: only 5-1 (PDF/UA identification) and 7.21.4.1-1 (font embedding in the client file), both pre-existing",
+  "order_py": "0 flags on all 8 before and after"
+ },
+ "after_publish": {
+  "pages_compared": "27 pages; HTML identical before/after except the 8 PDF asset ids (Last Published comment ignored)",
+  "old_ids_left_on_site": 0,
+  "pdf_links": "39 unique PDF links, all HTTP 200; the 8 new files match the local md5",
+  "tblread_all_39": "problems 0 on all 39",
+  "order_py_all_39": "38 files 0 flags; Sustainability Report 2016 keeps the 2 flags already reviewed and accepted in pass 2 (same md5 a217e139e484241dc79c2fef2044c5e5)"
+ },
+ "not_done": "No human check with VoiceOver + Acrobat on Mac or NVDA + Acrobat on Windows for the tables; the simulation follows the PDF/UA table header rules but does not prove what a given reader version announces.",
+ "old_assets": "The 8 old assets stay in Webflow Assets, unlinked, until the owner approves deletion."
+}
