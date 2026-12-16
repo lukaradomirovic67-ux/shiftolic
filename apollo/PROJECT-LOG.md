@@ -21,7 +21,7 @@
 | 8 | AODA strane | Gotove i QA prošle: /accessibility (tekst iz dopisa savetnika), /accessibility-policy (HTML verzija PDF-a iz 2016), /multi-year-accessibility-plan (HTML verzija plana 2013–2018), Careers "Accommodation during Recruitment", footer kolona ACCESSIBILITY. Čeka od klijenta: potvrda email-a, plan 2026–2031, aktuelna HRS 014 (doc stavke 1–3) |
 | 9 | Responsive i animacije | Cela početna: bez horizontalnog skrola na 320–1440px i zoom 200%; fade-in, carousel i parallax isključeni uz reduced motion |
 | 10 | Forme | Provereno: nijedna od 23 strane originala nema formu. Jedina polja su u alatnoj traci starog PDF pregledača /ViewerJS/, koji je zamenjen direktnim PDF linkovima. Nema šta da se pravi |
-| 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap toggle i favicon ručno (doc "Ručno u Webflow-u" 4 i 5; API 403) |
+| 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap uključen i favicon/webclip postavljeni 16. 12. (ručno u Site settings; `/sitemap.xml` ima 27 adresa) |
 | 12 | 301 redirecti | Spisak gotov: `build/redirects-301.csv`, 67 redova (23 .html strane, 39 PDF putanja, /ViewerJS/, /CDFT/Dandruff, /CDFT, /news.html), pravi ga `tools/mkredirects.py`. Svi ciljevi vraćaju 200 na stagingu. API traži Enterprise plan (403 `not_enterprise_plan_site`), pa se unosi ručno (doc "Ručno u Webflow-u" 2). Provera posle objave: `python3 tools/check-redirects.py https://www.apollocorp.com` |
 | 13 | Audit | Gotovo: WCAG 2.0 A/AA tabela ispod (sekcija "WCAG 2.0 AA audit"). axe-core 0 prekršaja na 27 strana × 2 širine, tastatura prošla na svih 27, validator čist osim `lang` (ručna stavka). Otvoreno: 1.4.5 (12 banera sa tekstom u slici, čeka izvorne fajlove od klijenta) |
 | 14 | Publish | Gotovo: https://apollo-corp-v2.webflow.io objavljen 12. 12. 2026, svih 27 strana vraća 200. Za apollocorp.com: plaćeni Site plan, domen, lang, sitemap, favicon i 301 lista (doc "Ručno u Webflow-u" 1–5) |
@@ -197,7 +197,7 @@ Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
 | 2.4.2 Page Titled | A | Ispunjeno | 27 jedinstvenih naslova "Strana \| Apollo Health & Beauty Care" (original: isti naslov na svim stranama) |
 | 2.4.3 Focus Order | A | Ispunjeno | Redosled prati DOM: skip → header → sadržaj → footer; hero: Pause → Previous → Next → tačkice |
 | 2.4.4 Link Purpose (In Context) | A | Ispunjeno | Opisni tekstovi, PDF linkovi sa "(PDF)", nova kartica najavljena skrivenim tekstom, "Learn more"/"Read More" imaju `aria-label` koji počinje vidljivim tekstom |
-| 3.1.1 Language of Page | A | Ispunjeno (ručna stavka) | `lang="en"` u DOM-u na svih 27 (axe html-has-lang prošao); u statičnom HTML-u posle Site settings → Localization (dokument, Ručno 1) |
+| 3.1.1 Language of Page | A | Ispunjeno | `lang="en"` direktno u HTML-u na svih 27 (primarni jezik English podešen u Webflow-u 16. 12.); axe html-has-lang prošao |
 | 3.2.1 On Focus | A | Ispunjeno | Fokus ne menja kontekst (samo pauzira hero i uključuje `aria-live`) |
 | 3.2.2 On Input | A | Nije primenljivo | Nema formi ni polja |
 | 3.3.1 Error Identification | A | Nije primenljivo | Nema formi |
@@ -222,7 +222,7 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 
 ## Otvorena pitanja za klijenta / Luku
 
-1. **Localization → primarni jezik English** u Webflow Site settings, da `lang="en"` ide direktno u HTML (sada ga dodaje skripta).
+1. ~~**Localization → primarni jezik English**~~ Urađeno 16. 12.: `lang="en"` je u HTML-u na svih 27 strana.
 2. **HR / accessibility email** (zajednički, ne lični) za /accessibility. Privremeno stoji accessibility@apollocorp.com iz plana 2013–2018: potvrditi da radi.
 3. **Multi-Year Accessibility Plan 2026–2031**: tekst ili PDF (na sajtu postoji samo 2013–2018; /multi-year-accessibility-plan je za sada HTML tog plana).
 4. **HRS 014 policy PDF**: potvrditi da je isti dokument kao "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf" (2016). Ako postoji verzija iz 2022 (pominje je dopis), poslati je.
@@ -292,3 +292,12 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | VoiceOver: "current item" na svakom slajdu | Tačkice slajdera su menjale `aria-current` na svakih 5 s dok se slajder sam vrti, pa je iPhone to stalno izgovarao. Sada tačkica dobija `aria-current` samo dok slajder stoji (pauza, miš, fokus tastature, smanjeno kretanje). `build/webflow/home-footer.html` (Home footer code, 9.8k od 10k znakova); test `qa/tools/hero-current.js` |
 | VoiceOver: "vertikalna crta" u futeru | Crta između donjih linkova je Webflow `.ft-sub-item:after{content:"\|"}`. Dodato `content:"\|" / ""` (CSS alt tekst): na ekranu ista crta, čitač je preskače; stariji pregledači zadržavaju običnu crtu. `build/webflow/site-head.html`. U stablu pristupačnosti 45 → 0 crta |
 | Provera posle objave | HTML Home strane isti kao pre objave osim 2 bloka koda; snimci cele strane identični (Home, Privacy, Accessibility × 1440/768/375); axe 2.0/2.1/2.2 + best practice: samo poznati Webflow bedž i tačkice (`target-size`). `qa/wcag/voiceover-fixes-2026-12-15.json`. Ponovna provera na iPhone-u sledi |
+
+## Izmene 16. 12. 2026 (Webflow podešavanja; sajt vizuelno isti)
+
+| Izmena | Detalji |
+|---|---|
+| Jezik strane (WCAG 3.1.1) | Primarni jezik u Webflow-u postavljen na English: `<html lang="en">` je sada u statičnom HTML-u na svih 27 strana (ranije ga je dodavala samo skripta) |
+| Sitemap | Auto-generate sitemap uključen: `/sitemap.xml` vraća 200 i ima svih 27 strana (bez plaćenog plana radi; API za kontrolu po strani i dalje 403) |
+| Favicon i webclip | Favicon = originalni sa starog sajta (`build/og/favicon-32.png`, piksel-isti kao `favicon.ico`); webclip 256 px od Apollo logoa (`build/og/webclip-256.png`), jer stari sajt ga nema (apple-touch-icon 404), a bez njega bi stajao Webflow logo. Oba fajla na CDN-u vraćaju 200, linkovi na svih 27 strana |
+| Provera | Snimci cele strane posle objave identični ranijim (Home, Privacy, Accessibility × 1440/768/375). 301 preusmerenja čekaju plaćeni plan (Webflow ih ne pušta bez plana) |

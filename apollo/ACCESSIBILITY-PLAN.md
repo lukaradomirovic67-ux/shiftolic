@@ -10,7 +10,7 @@ Sajt: apollo-corp-v2.webflow.io · Rok za AODA: 31. 12. 2026 · Plan napisan: 13
 | Stranice, WCAG 2.1/2.2 (nije obavezno) | 1 vrsta problema: premale klikabilne površine (2.5.8). Hero tačkice su 12.7 px (Home); na mobilnom footer link "Home" i LinkedIn ikonica (26 strana) | isti fajl |
 | Tastatura, kontrast, zoom 200%, 320 px, validator | Prošlo na svih 27 (12. 12.) | `PROJECT-LOG.md`, sekcija WCAG |
 | 1.4.5 Tekst u slici | **Otvoreno**: 12 banera ima natpis u slici | PROJECT-LOG |
-| 3.1.1 Jezik strane | `lang="en"` dodaje skripta; u HTML-u ga nema dok se ne podesi Localization | PROJECT-LOG |
+| 3.1.1 Jezik strane | **Rešeno 16. 12.**: `lang="en"` direktno u HTML-u na svih 27 (Localization → English) | PROJECT-LOG |
 | 10 PDF-ova koji nisu bili tagovani | **Tagovani i objavljeni** (piksel-identični, veraPDF čist osim fontova) | `tools/pdftag/` |
 | 29 PDF-ova koje je klijent već tagovao | **Popravljeni i objavljeni** 13. 12. (vidi "Urađeno" ispod). Pre popravke: tabela ispod | `qa/wcag/pdf-vera-baseline-2026-12-13.json` |
 
@@ -72,7 +72,7 @@ Stari PDF asseti: 39 obrisano 15. 12. uz potvrdu (nigde linkovani). 21 verzija o
 
 | Stavka | Ko |
 |---|---|
-| Site settings → Localization → primarni jezik English (da `lang="en"` bude u HTML-u) | Luka (1 klik) |
+| ~~Site settings → Localization → primarni jezik English~~ Urađeno 16. 12. (+ sitemap, favicon, webclip) | Luka |
 | Potvrda emaila accessibility@apollocorp.com | Klijent |
 | Multi-Year Accessibility Plan 2026–2031 | Klijent |
 | HRS 014 (verzija 2022, ako postoji) | Klijent |
