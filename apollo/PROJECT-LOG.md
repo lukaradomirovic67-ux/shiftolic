@@ -349,7 +349,7 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | 3. Tastatura (27 strana) | Skip link prvi i vodi u main, svaki korak ima vidljiv okvir, bez nevidljivih koraka i zamki, padajući meniji i mobilni meni rade. Test je dopunjen: okvir footer linkova crta se na `::before` (od 14. 12.), stari test ga nije video; fotografijom potvrđeno 12/12. Na 24 strane jedan Tab korak više nego 13. 12, a linkovi u HTML-u su isti; svaki korak je vidljiv |
 | 4. Kontrast | axe 0; snimci Home/Privacy/Accessibility × 1440/768/375 pikselski isti kao 15. 12; ostale strane iste osim adresa PDF-ova, pa važe merenja od 13–14. 12 (piksel-merenje nije ponovo pokretano) |
 | 5. Zoom 200% i 320 px | 27/27 bez horizontalnog skrola; 1 H1, 0 slika bez alt-a, 1 main, lang en |
-| 6. Razmak teksta 1.4.12 (nova provera u `tools/a11ychk.js`) | 1280 px: 27/27. 320 px: 25/27; na Offices & Locations ("mginsberg@usapollo.net", "202.352.1995") i Multi-Year Plan ("accessibility@apollocorp.com") dugačak niz bez razmaka izlazi 6–13 px van ivice. Na 375 px u redu. To je WCAG 2.1, nije deo WCAG 2.0 / AODA; otvoreno, opciono |
+| 6. Razmak teksta 1.4.12 (nova provera u `tools/a11ychk.js`) | 1280 px: 27/27. 320 px: 25/27; na Offices & Locations ("mginsberg@usapollo.net", "202.352.1995") i Multi-Year Plan ("accessibility@apollocorp.com") dugačak niz bez razmaka izlazi 6–13 px van ivice. Na 375 px u redu. To je WCAG 2.1, nije deo WCAG 2.0 / AODA. **Popravljeno isti dan, vidi ispod: sada 320 px 27/27** |
 | 7. HTML validator | 0 grešaka (27 strana) |
 | 8. `lang="en"` u statičnom HTML-u | 27/27 (ranije samo preko skripte) |
 | 9. veraPDF PDF/UA-1 (39) | Samo poznate stavke 5-1 i 7.21.4.1-1 (fontovi u klijentovim fajlovima) |
@@ -357,3 +357,15 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | 11. Linkovi i preusmerenja | 39/39 PDF linkova 200 sa očekivanim md5; svih 62 cilja iz liste 301 vraća 200; svih 27 unutrašnjih linkova 200. Sama 301 preusmerenja mogu da se testiraju tek posle unosa (plaćeni plan) |
 | 12. Baneri | Bez promene od piksel-poređenja 13–14. 12 |
 | Zapis | `qa/wcag/final-regression-2026-12-16.json`, `qa/wcag/keyboard-results-2026-12-16.json`. Lighthouse nije ponovo pokretan (14. 12: 100 na 26 strana, Home 96) |
+
+### Popravka 1.4.12 (razmak teksta na 320 px), 16. 12. 2026
+
+| Stavka | Opis |
+|---|---|
+| Problem | Kad korisnik poveća razmak slova, na 320 px dugačka e-mail adresa izlazi 6–13 px van ivice: Offices & Locations i Multi-Year Plan |
+| Zašto ne samo CSS | `overflow-wrap:anywhere` bi na Offices & Locations promenio širinu kolona tabele na svim širinama (ćelije su 50%, kolona sa e-mailom je šira samo zbog dužine adrese) |
+| Rešenje | U head kodu klasa `.a11y-wrap{overflow-wrap:anywhere}`. U footer skripti: na stranama sa `.loc-link`/`.text-link` skripta gleda razmak slova; samo kad je veći od normalnog (korisnikov razmak), linku dodaje tu klasu i adresa može da pređe u novi red. Inače se ništa ne dešava |
+| Provera pre objave | Kod ubačen na staging u testu: 120/120 snimaka isto (5 strana × 24 širine 280–1920); sa razmakom na 320 px sečenje 1 → 0 na obe strane, i kad je razmak uključen pre skripte; 0 grešaka u skripti |
+| Provera posle objave | Novi kod na 27/27 strana; 88/88 snimaka isto pre i posle (11 strana × 8 širina); Home/Privacy/Accessibility isto kao osnovni snimci, footer za čitač ekrana isti; 1.4.12: 1280 27/27, 320 27/27, ostali rezultati iz `a11ychk` isti; axe WCAG 2.0: 0 na 54 pokretanja |
+| Napomena | Na 280 px (ispod granice od 320) veliki naslov "Accessibility" na Multi-Year strani i dalje malo izlazi uz razmak; to je van testa, ostavljeno |
+| Fajlovi | `build/webflow/site-head.html`, `build/webflow/site-footer.html`, `qa/wcag/final-regression-2026-12-16.json` (stavka 6, "fix") |

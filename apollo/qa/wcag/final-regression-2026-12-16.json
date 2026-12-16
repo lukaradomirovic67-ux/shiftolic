@@ -43,7 +43,20 @@
   "6_text_spacing_1_4_12": {
    "tool": "tools/a11ychk.js (new check: WCAG spacing CSS, reports clipping or horizontal scroll caused by it), 1280 and 320 px",
    "result": "1280: 27/27 pass. 320: 25/27 pass; 2 pages clip a long unbreakable string by 6-13 px: Offices & Locations ('mginsberg@usapollo.net', '202.352.1995') and Multi-Year Accessibility Plan ('accessibility@apollocorp.com'). At 375 px both pass.",
-   "wcag": "1.4.12 is WCAG 2.1 AA, not part of WCAG 2.0 AA / AODA. Not fixed: open, optional."
+   "wcag": "1.4.12 is WCAG 2.1 AA, not part of WCAG 2.0 AA / AODA. Fixed the same day (see fix).",
+   "fix": {
+    "date": "2026-12-16",
+    "what": "Site head: .a11y-wrap{overflow-wrap:anywhere}. Site footer script: on pages with .loc-link/.text-link, a ResizeObserver on body checks each link's computed letter-spacing; only when it is above 0 (the user's own spacing) the link gets .a11y-wrap and a long e-mail may break. Normal view: letter-spacing is 'normal', the class is never set.",
+    "why_not_css_only": "overflow-wrap:anywhere alone lowers the min-content width of the table cell on Offices & Locations; the cells are width:50% and the e-mail column is wider only because of its min-content, so the columns would change at every width (tested: 320 [139,151] -> [145,145]).",
+    "tests_before_deploy": "Code injected on staging: 120/120 full-page screenshots identical (5 pages x 24 widths 280-1920); with spacing at 320 px clipping 1 -> 0 on both pages, also when spacing is on before the script runs; removing spacing removes the class; 0 script errors.",
+    "tests_after_publish": {
+     "code_live": "27/27 pages carry the new head and footer code verbatim (same as build/webflow/site-head.html and site-footer.html)",
+     "pixels": "88/88 full-page screenshots identical before vs after publish (11 pages x 320/360/375/414/768/992/1280/1440); Home/Privacy/Accessibility x 1440/768/375 identical to the earlier baseline, footer accessibility tree unchanged",
+     "a11ychk": "1.4.12 now 1280 27/27 and 320 27/27; every other a11ychk line unchanged",
+     "axe_wcag2a_aa": "0 violations on 54 runs"
+    },
+    "note": "At 280 px (below the 320 px criterion) the large H1 word 'Accessibility' on the Multi-Year plan still exceeds its box under spacing; outside the test width, left as is."
+   }
   },
   "7_html_validator": {
    "tool": "html-validate (close-order, close-attr, no-dup-attr, no-dup-id, unrecognized-char-ref, element-name) on the 27 published pages",
@@ -90,5 +103,5 @@
  "not_rerun": [
   "Lighthouse/PageSpeed (last run 14 Dec: 100 on 26 pages, Home 96 for the slider dots); nothing visible or structural changed since"
  ],
- "summary": "All WCAG 2.0 AA tests pass. One optional WCAG 2.1 finding (1.4.12 at 320 px on 2 pages)."
+ "summary": "All WCAG 2.0 AA tests pass. The one optional WCAG 2.1 finding (1.4.12 at 320 px on 2 pages) was fixed the same day without any visible change."
 }

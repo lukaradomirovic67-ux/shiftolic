@@ -94,7 +94,7 @@ Već postoji na /accessibility: kontakt, "Accessibility Feedback" i "Accessible 
 | 3 | Tastatura: skip link, vidljiv fokus, bez zamki, meniji Enter/Esc, mobilni meni | `tools/kbaudit.js` | svih 27 prolazi |
 | 4 | Kontrast pikselima (i tekst preko novih banera) | `tools/cmcontrast2.js` | 0 ispod 4.5:1 (3:1 veliki tekst), 1440/768/375 |
 | 5 | Zoom 200% (640 px) i 320 px: bez horizontalnog skrola i sečenja | `tools/a11ychk.js` | svih 27 |
-| 6 | Razmak teksta 1.4.12 (line-height 1.5, letter 0.12em, word 0.16em) | `tools/a11ychk.js` (napravljeno 16. 12.: prijavljuje samo sečenje i skrol koje razmak izazove, 1280 i 320 px) | ništa se ne seče i ne preklapa (16. 12: 1280 27/27; 320 25/27, dve e-mail adrese i telefon izlaze 6–13 px; WCAG 2.1, opciono) |
+| 6 | Razmak teksta 1.4.12 (line-height 1.5, letter 0.12em, word 0.16em) | `tools/a11ychk.js` (napravljeno 16. 12.: prijavljuje samo sečenje i skrol koje razmak izazove, 1280 i 320 px) | ništa se ne seče i ne preklapa (16. 12: 1280 27/27; 320 bilo 25/27, dve e-mail adrese izlazile 6–13 px; popravljeno isti dan bez vidljive promene, sada 320 27/27) |
 | 7 | HTML validator (4.1.1) | html-validate | 0 grešaka |
 | 8 | `lang="en"` u statičnom HTML-u (bez JS) | curl | svih 27 |
 | 9 | PDF: svih 39 kroz veraPDF PDF/UA-1 | `vera.sh -f ua1` | samo fontovi i PDF/UA oznaka |

@@ -59,4 +59,7 @@ main:focus{outline:none}
 .hero-arrow::after{content:"";position:absolute;bottom:0;width:max(100%,24px);height:max(100%,24px)}
 .hero-arrow.is-prev::after{left:0}
 .hero-arrow.is-next::after{right:0}
+/* WCAG 1.4.12 Text Spacing: a long e-mail may break inside the address only when the user's own letter spacing
+   is on (class set by the footer script). Normal view: class never set, layout unchanged. */
+.a11y-wrap{overflow-wrap:anywhere}
 </style>

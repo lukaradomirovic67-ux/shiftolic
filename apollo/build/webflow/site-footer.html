@@ -54,6 +54,14 @@
     var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{rootMargin:'0px 0px -10% 0px'});
     items.forEach(function(el){el.classList.add('js-fade');io.observe(el);});
   }
+  /* WCAG 1.4.12: when the user turns on wider letter spacing, long e-mail links may break so nothing is cut off
+     on narrow screens (Offices & Locations, AODA pages). Letter spacing is "normal" otherwise: nothing changes. */
+  var wl=d.querySelectorAll('.loc-link,.text-link');
+  if(wl.length&&'ResizeObserver' in window){
+    var chk=function(){wl.forEach(function(a){a.classList.toggle('a11y-wrap',parseFloat(getComputedStyle(a).letterSpacing)>0);});};
+    new ResizeObserver(function(){window.requestAnimationFrame(chk);}).observe(d.body);
+    chk();
+  }
 })();
 </script>
 <script>
