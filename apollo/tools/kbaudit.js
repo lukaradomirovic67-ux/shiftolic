@@ -10,7 +10,10 @@ const info = () => {
   if (!a || a === document.body) return { tag: 'BODY' };
   const cs = getComputedStyle(a);
   const r = a.getBoundingClientRect();
-  const ring = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) || (cs.boxShadow && cs.boxShadow !== 'none');
+  const drawn = s => (s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) > 0) || (s.boxShadow && s.boxShadow !== 'none');
+  // A ring may be drawn on ::before/::after (footer links since 14 Dec: ring at the old link box).
+  const pseudo = p => { const s = getComputedStyle(a, p); return s.content !== 'none' && s.content !== 'normal' && s.display !== 'none' && drawn(s); };
+  const ring = drawn(cs) || pseudo('::before') || pseudo('::after');
   return { tag: a.tagName, cls: String(a.className || '').split(' ')[0], txt: (a.getAttribute('aria-label') || a.textContent || '').trim().slice(0, 30),
     href: a.getAttribute('href'), ring, w: Math.round(r.width), h: Math.round(r.height),
     inView: r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth, hidden: cs.visibility === 'hidden' || cs.opacity === '0' };

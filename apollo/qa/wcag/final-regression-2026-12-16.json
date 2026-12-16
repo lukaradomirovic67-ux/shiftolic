@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-16",
+ "site": "https://apollo-corp-v2.webflow.io (staging, after the PDF table fix and deleting 78 old PDF assets)",
+ "tests": {
+  "1_axe_wcag20_A_AA": {
+   "tool": "tools/axeall.js",
+   "runs": "27 pages x 1280/375 = 54",
+   "violations": 0,
+   "needs_review": "color-contrast on text over images/gradients only (covered by pixel checks)",
+   "result": "pass"
+  },
+  "2_axe_wcag21_22_best_practice": {
+   "tool": "TAGS=wcag2a,wcag2aa,wcag21a,wcag21aa,wcag22aa,best-practice tools/axeall.js",
+   "runs": 54,
+   "violations": {
+    "region": "54 runs: Webflow staging badge, gone with a Site plan",
+    "target-size": "2 runs (Home hero dots, 1280 and 375): known, WCAG 2.2 'Equivalent' exception via the arrows"
+   },
+   "result": "pass (same as 13-14 Dec)"
+  },
+  "3_keyboard": {
+   "tool": "tools/kbaudit.js",
+   "file": "qa/wcag/keyboard-results-2026-12-16.json",
+   "skip_link_first_and_to_main": "27/27",
+   "focus_ring": "27/27 (every stop)",
+   "invisible_stops": 0,
+   "traps": 0,
+   "dropdowns_enter_esc": "27/27",
+   "mobile_menu_and_esc": "27/27",
+   "tool_fix": "kbaudit now also accepts a ring drawn on ::before/::after; since 14 Dec the footer links draw their ring there. Pixel check: all 6 footer links at 1440 and 375 show the ring when focused (12/12).",
+   "note": "24 pages count one more tab stop than on 13 Dec. The focusable elements in the HTML are the same (Compliance compared 13 Dec vs now, also rendered: 62 = 62); every stop is visible and has a ring, so nothing hidden became reachable.",
+   "result": "pass"
+  },
+  "4_contrast": {
+   "how": "axe color-contrast 0 violations on 54 runs; full-page screenshots of Home, Privacy, Accessibility at 1440/768/375 are pixel-identical to 15 Dec, and the HTML of all 27 pages is unchanged except PDF addresses, so the 13-14 Dec pixel contrast results still hold",
+   "pixel_contrast_rerun": false,
+   "result": "pass"
+  },
+  "5_zoom_200_and_320": {
+   "tool": "tools/a11ychk.js",
+   "result": "27/27 no horizontal scroll at 640 and 320 px; 1 H1, 0 images without alt, 1 main, lang en on every page"
+  },
+  "6_text_spacing_1_4_12": {
+   "tool": "tools/a11ychk.js (new check: WCAG spacing CSS, reports clipping or horizontal scroll caused by it), 1280 and 320 px",
+   "result": "1280: 27/27 pass. 320: 25/27 pass; 2 pages clip a long unbreakable string by 6-13 px: Offices & Locations ('mginsberg@usapollo.net', '202.352.1995') and Multi-Year Accessibility Plan ('accessibility@apollocorp.com'). At 375 px both pass.",
+   "wcag": "1.4.12 is WCAG 2.1 AA, not part of WCAG 2.0 AA / AODA. Not fixed: open, optional."
+  },
+  "7_html_validator": {
+   "tool": "html-validate (close-order, close-attr, no-dup-attr, no-dup-id, unrecognized-char-ref, element-name) on the 27 published pages",
+   "errors": 0,
+   "result": "pass"
+  },
+  "8_static_lang": {
+   "result": "27/27 published pages have lang=\"en\" on <html> in the static HTML (earlier only set by script)"
+  },
+  "9_veraPDF_PDF_UA_1": {
+   "files": 39,
+   "failed_rules": {
+    "5-1": "39 (PDF/UA identifier)",
+    "7.21.4.1-1": "39 (fonts not embedded in the client files)"
+   },
+   "other": 0,
+   "result": "pass (same as before)"
+  },
+  "10_pdf_pixels_and_marking": {
+   "tool": "tools/pdftag/check.py original vs live",
+   "pixel_identical_to_client_original": "39/39",
+   "result": "pass"
+  },
+  "10a_pdf_reading_order": {
+   "tool": "tools/pdftag/order.py",
+   "result": "38 files 0 flags; Sustainability 2016: the 2 reviewed and accepted flags"
+  },
+  "10b_pdf_table_headers": {
+   "tool": "tools/pdftag/tblread.py",
+   "result": "39/39, 0 problems"
+  },
+  "11_pdf_links_and_redirects": {
+   "pdf_links": "39/39 return 200 with the expected md5",
+   "redirect_targets": "62 unique targets of the 67 rows in build/redirects-301.csv return 200",
+   "redirects_themselves": "not testable until the 301s are entered (needs a paid Webflow plan): tools/check-redirects.py after go-live",
+   "internal_links": "27/27 internal link targets return 200",
+   "result": "pass"
+  },
+  "12_banners": {
+   "how": "no banner change since the 13-14 Dec pixel comparison; pages pixel-identical (see 4)",
+   "result": "pass"
+  }
+ },
+ "not_rerun": [
+  "Lighthouse/PageSpeed (last run 14 Dec: 100 on 26 pages, Home 96 for the slider dots); nothing visible or structural changed since"
+ ],
+ "summary": "All WCAG 2.0 AA tests pass. One optional WCAG 2.1 finding (1.4.12 at 320 px on 2 pages)."
+}

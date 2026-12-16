@@ -339,3 +339,21 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Nije urađeno | Ljudska provera tabela čitačem (VoiceOver + Acrobat na Mac-u ili NVDA na Windows-u). Simulacija prati PDF/UA pravila za naslove, ali ne dokazuje šta tačno izgovara određena verzija čitača |
 | Stari asseti | Još 8 nelinkovanih verzija (ukupno 21 + 23 + 26 + 8). Brišu se samo uz potvrdu |
 | Brisanje starih PDF-ova | Uz potvrdu vlasnika obrisano svih 78 zamenjenih PDF asseta iz Webflow Assets. Pre brisanja: od 117 PDF-ova 39 je linkovano na 27 objavljenih strana (nijedna nije nacrt), ostalih 78 nigde (ni 404, ni kod sajta, ni redirect lista) i svaki ima živu verziju istog imena. Posle: 107 asseta, 39 PDF-ova; svih 39 linkova 200, isti md5. Webflow briše "meko": stare direktne adrese su odmah posle brisanja još otvarale fajl, ali ih sajt nigde ne linkuje. `tools/mk-manual-checklist.py` sada pokazuje na trenutne verzije (4 linka). Spisak: `qa/wcag/pdf-assets-deleted-2026-12-16.json` |
+
+## Završna automatska provera 16. 12. 2026 (staging, posle svih izmena)
+
+| Test | Rezultat |
+|---|---|
+| 1. axe WCAG 2.0 A/AA (27 × 1280/375) | **0 prekršaja** na 54 pokretanja |
+| 2. axe 2.1/2.2 + best practice | Samo poznato: Webflow bedž (`region`, nestaje uz plan) i tačkice slajdera na Home (`target-size`, izuzetak "Equivalent") |
+| 3. Tastatura (27 strana) | Skip link prvi i vodi u main, svaki korak ima vidljiv okvir, bez nevidljivih koraka i zamki, padajući meniji i mobilni meni rade. Test je dopunjen: okvir footer linkova crta se na `::before` (od 14. 12.), stari test ga nije video; fotografijom potvrđeno 12/12. Na 24 strane jedan Tab korak više nego 13. 12, a linkovi u HTML-u su isti; svaki korak je vidljiv |
+| 4. Kontrast | axe 0; snimci Home/Privacy/Accessibility × 1440/768/375 pikselski isti kao 15. 12; ostale strane iste osim adresa PDF-ova, pa važe merenja od 13–14. 12 (piksel-merenje nije ponovo pokretano) |
+| 5. Zoom 200% i 320 px | 27/27 bez horizontalnog skrola; 1 H1, 0 slika bez alt-a, 1 main, lang en |
+| 6. Razmak teksta 1.4.12 (nova provera u `tools/a11ychk.js`) | 1280 px: 27/27. 320 px: 25/27; na Offices & Locations ("mginsberg@usapollo.net", "202.352.1995") i Multi-Year Plan ("accessibility@apollocorp.com") dugačak niz bez razmaka izlazi 6–13 px van ivice. Na 375 px u redu. To je WCAG 2.1, nije deo WCAG 2.0 / AODA; otvoreno, opciono |
+| 7. HTML validator | 0 grešaka (27 strana) |
+| 8. `lang="en"` u statičnom HTML-u | 27/27 (ranije samo preko skripte) |
+| 9. veraPDF PDF/UA-1 (39) | Samo poznate stavke 5-1 i 7.21.4.1-1 (fontovi u klijentovim fajlovima) |
+| 10. PDF isti kao original | 39/39 pikselski isto kao klijentov original, 0 neoznačenog sadržaja; redosled 38/39 bez napomena (2016: 2 prihvaćene); tabele 39/39 |
+| 11. Linkovi i preusmerenja | 39/39 PDF linkova 200 sa očekivanim md5; svih 62 cilja iz liste 301 vraća 200; svih 27 unutrašnjih linkova 200. Sama 301 preusmerenja mogu da se testiraju tek posle unosa (plaćeni plan) |
+| 12. Baneri | Bez promene od piksel-poređenja 13–14. 12 |
+| Zapis | `qa/wcag/final-regression-2026-12-16.json`, `qa/wcag/keyboard-results-2026-12-16.json`. Lighthouse nije ponovo pokretan (14. 12: 100 na 26 strana, Home 96) |
