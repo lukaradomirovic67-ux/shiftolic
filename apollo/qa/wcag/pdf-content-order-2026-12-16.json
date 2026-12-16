@@ -1,0 +1,1155 @@
+{
+ "date": "2026-12-16",
+ "issue": "QA 36.5-36.7: VoiceOver on iPhone (Apple PDF view) reads PDF text in content-stream order, not tag order; SDS SAM 55790 read \"Name of the product:\" at the end of the page.",
+ "tool": "tools/pdftag/cofix.py (reorder), tools/pdftag/corder.py (check)",
+ "method": "Page content split into marked-content units and re-emitted in tag order where no overlap is crossed; each unit replays its graphics/text state. Kept only if MuPDF render is pixel-identical; otherwise the move is undone.",
+ "totals": {
+  "files": 39,
+  "changed": 35,
+  "moved_before": 2956,
+  "moved_after": 4,
+  "all_pixel_identical": true,
+  "all_tags_same": true,
+  "all_verapdf_same": true
+ },
+ "remaining": [
+  {
+   "file": "SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "count": 2,
+   "why": "section 9 heading bar is drawn over the first text lines; moving them would change the page"
+  },
+  {
+   "file": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "count": 1,
+   "why": "table cell \"-0.32\" touches a cell border"
+  },
+  {
+   "file": "Sustainability Report Final May 12 2015.pdf",
+   "count": 1,
+   "why": "page 28 \"Energy\" overlaps a drawn shape"
+  }
+ ],
+ "webflow": {
+  "pages_relinked": {
+   "MSDS Information": 22,
+   "Compliance": 14
+  },
+  "links_changed": 36,
+  "after_publish": "27 pages identical to the pre-change snapshot except the 35 asset ids; no old id left; 39/39 PDF links 200 and new files match md5; 37 PDF redirect targets 200"
+ },
+ "files": [
+  {
+   "file": "Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf",
+   "moved_before": 59,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b1ed8f3fa92d05ad5389368",
+   "new_asset": "6b231b65045c8a7501333557",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b65045c8a7501333557_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf",
+   "md5": "aaba34d6e058948c6b77c44aae1d4b8c",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    43837,
+    44840
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479052.pdf",
+   "moved_before": 50,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b1ed8f424ac250d490a467e",
+   "new_asset": "6b231b66c1e7c2249b3a4605",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66c1e7c2249b3a4605_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479052.pdf",
+   "md5": "f392fab969bdf03ded5dcb6c6121c2b5",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    43056,
+    44324
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479079.pdf",
+   "moved_before": 47,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b1ed8f42d6df66a48e57fd4",
+   "new_asset": "6b231b66d514061153cd8cbd",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66d514061153cd8cbd_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_700ml_DIN_02479079.pdf",
+   "md5": "2b203368bc3120362df2106a6f6e29b0",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    43260,
+    44498
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_950ml_DIN_02479079.pdf",
+   "moved_before": 51,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b1ed8f42d6df66a48e57ff7",
+   "new_asset": "6b231b66826015f3b04b7c6f",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66826015f3b04b7c6f_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_950ml_DIN_02479079.pdf",
+   "md5": "e5e659777abdf70de66c33649d7af6cc",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    46877,
+    48130
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 43087 Hand Sanitizer.pdf",
+   "moved_before": 1641,
+   "moved_after": 0,
+   "pages_changed": 11,
+   "old_asset": "6b1ed8f44e5ede99992805e6",
+   "new_asset": "6b231b66826015f3b04b7c7d",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66826015f3b04b7c7d_SDS%20-%20SAM%2043087%20Hand%20Sanitizer.pdf",
+   "md5": "075c5f7af37508db8533164f79dfd89e",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    128243,
+    164369
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_Conditioner_400ml_DIN_02479095.pdf",
+   "moved_before": 52,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b1ed8f47c5d8da4c58196cf",
+   "new_asset": "6b231b66c6729c460afae8f8",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66c6729c460afae8f8_Green_Apple_Dandruff_Pyrithione_Zinc_Shampoo_Conditioner_400ml_DIN_02479095.pdf",
+   "md5": "e5dd49b8ff0df22f6a25d6a5ba5791f0",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    43117,
+    44429
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 25487 Non-alcohol Foaming Hand Sanitizer.pdf",
+   "moved_before": 172,
+   "moved_after": 0,
+   "pages_changed": 8,
+   "old_asset": "6b1ed8f47c5d8da4c58196dd",
+   "new_asset": "6b231b6693403628b34c7b53",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b6693403628b34c7b53_SDS%20-%20SAM%2025487%20Non-alcohol%20Foaming%20Hand%20Sanitizer.pdf",
+   "md5": "a1a3a1f2bbc583a5ce89e19886a8b327",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    39950,
+    41227
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "HSS 001-Environmental Health & Safety Policy-revision 6.pdf",
+   "moved_before": 0,
+   "moved_after": 0,
+   "pages_changed": 0,
+   "unchanged": "already in tag order"
+  },
+  {
+   "file": "SDS- SAM 49119 OTC Hand sanitizer.pdf",
+   "moved_before": 0,
+   "moved_after": 0,
+   "pages_changed": 0,
+   "unchanged": "already in tag order"
+  },
+  {
+   "file": "Multi-Year Accessibility Plan 2013-2018.pdf",
+   "moved_before": 0,
+   "moved_after": 0,
+   "pages_changed": 0,
+   "unchanged": "already in tag order"
+  },
+  {
+   "file": "SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "moved_before": 17,
+   "moved_after": 2,
+   "pages_changed": 6,
+   "old_asset": "6b22fc519183a80d96a79c57",
+   "new_asset": "6b231b6693403628b34c7b6e",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b6693403628b34c7b6e_SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "md5": "f3a15eec131d6d752e90cbe2af905093",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    100873,
+    101481
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf",
+   "moved_before": 0,
+   "moved_after": 0,
+   "pages_changed": 0,
+   "unchanged": "already in tag order"
+  },
+  {
+   "file": "SAM 49506 Foaming Hand sanitizer.pdf",
+   "moved_before": 2,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc5345f32f49d43ea880",
+   "new_asset": "6b231b66ee6437c3cc531ae6",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66ee6437c3cc531ae6_SAM%2049506%20Foaming%20Hand%20sanitizer.pdf",
+   "md5": "3ecf346a48a55e33a3271f0468514ca0",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    436938,
+    437044
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "moved_before": 15,
+   "moved_after": 1,
+   "pages_changed": 5,
+   "old_asset": "6b22fc53650cf63c8187a959",
+   "new_asset": "6b231b66d9de2cfa570dea81",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66d9de2cfa570dea81_SAM%2048986%20and%2049115%20Vit%20E%20Hand%20sanitizer.pdf",
+   "md5": "d46c3d19a22b932f735ffc6f26237aef",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    469544,
+    470991
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "moved_before": 1,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc537a56ba3663573632",
+   "new_asset": "6b231b66ee6437c3cc531b36",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b66ee6437c3cc531b36_SAM_49435_49431_49428_Hand%20sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "md5": "8c48745c529a51d168784e638f4e22f5",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    442713,
+    442819
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 29743 Hand Sanitizer-Vitamin E.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc53b4276b56fcdc7153",
+   "new_asset": "6b231b6693403628b34c7b95",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b6693403628b34c7b95_SDS%20-%20SAM%2029743%20Hand%20Sanitizer-Vitamin%20E.pdf",
+   "md5": "06ad806bf6e5baf944bfb87245fb320b",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68668,
+    69106
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 20000 Hand Sanitizer.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc53c9db787ec8fc1a4f",
+   "new_asset": "6b231b85045c8a750133434b",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b85045c8a750133434b_SDS%20-%20SAM%2020000%20Hand%20Sanitizer.pdf",
+   "md5": "6aca1d9aeea331ad906410f215f05161",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68461,
+    68908
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 39010 White Tea AB Liquid Hand Soap.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6f415c882c0e312f3d",
+   "new_asset": "6b231b861d0bc3894e0f31d9",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b861d0bc3894e0f31d9_SDS%20-%20SAM%2039010%20White%20Tea%20AB%20Liquid%20Hand%20Soap.pdf",
+   "md5": "5ab0bf3c27288399f40c3d37414f9d1e",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    69292,
+    69768
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38028 Advanced Hand Sanitizer.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6f5cd85e9843c5aa2a",
+   "new_asset": "6b231b861d0bc3894e0f31e7",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b861d0bc3894e0f31e7_SDS%20-%20SAM%2038028%20Advanced%20Hand%20Sanitizer.pdf",
+   "md5": "9c286e32b43c47771a9ab60afedd639a",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68681,
+    69101
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 29744  Hand Sanitizer - Aloe.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6f650cf63c8187b3e8",
+   "new_asset": "6b231b86d6f7cc2b4b5e68b5",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b86d6f7cc2b4b5e68b5_SDS%20-%20SAM%2029744%20%20Hand%20Sanitizer%20-%20Aloe.pdf",
+   "md5": "bdd5d5194bcd853659afb4d9421b4dbe",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68781,
+    69207
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38723 Antibacterial Liquid Hand Soap-Moisturizers.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6f6551d5659a8ebb8a",
+   "new_asset": "6b231b868872d24f8d87a5a0",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b868872d24f8d87a5a0_SDS%20-%20SAM%2038723%20Antibacterial%20Liquid%20Hand%20Soap-Moisturizers.pdf",
+   "md5": "27ba0c2a45ecf0a104ab53650e9baa70",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68644,
+    69064
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38840 Spring Water AB Hand Soap.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6f886a8aefaf3a4f7d",
+   "new_asset": "6b231b86d6f7cc2b4b5e68eb",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b86d6f7cc2b4b5e68eb_SDS%20-%20SAM%2038840%20Spring%20Water%20AB%20Hand%20Soap.pdf",
+   "md5": "ea4c033af839cabe407152bfa8d415af",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68809,
+    69253
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38849 Antibacterial Moisturizing Body Wash.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6f9183a80d96a7aa03",
+   "new_asset": "6b231b8654b7d88cc88ac766",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b8654b7d88cc88ac766_SDS%20-%20SAM%2038849%20Antibacterial%20Moisturizing%20Body%20Wash.pdf",
+   "md5": "3b5e734b2a2785421c453717aa4a122e",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68773,
+    69211
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf",
+   "moved_before": 6,
+   "moved_after": 0,
+   "pages_changed": 3,
+   "old_asset": "6b22fc6fd94b58128ee0ea95",
+   "new_asset": "6b231b86faa46f6021d0c59e",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b86faa46f6021d0c59e_SDS-%20SAM%2046034-%20Antibacterial%20Hand%20Soap%20-%20Spring%20Fresh.pdf",
+   "md5": "5bad3ee0459af734af97aedbe61a3921",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    421313,
+    421785
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38428 Advanced Aloe Hand Sanitizer.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc6fdc3aa28693277b2a",
+   "new_asset": "6b231b865a456daddcb53cc0",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b865a456daddcb53cc0_SDS%20-%20SAM%2038428%20Advanced%20Aloe%20Hand%20Sanitizer.pdf",
+   "md5": "548653888313aeca1aafee5e4f9d959f",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68597,
+    69033
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Sustainability Report Final May 12 2015.pdf",
+   "moved_before": 42,
+   "moved_after": 1,
+   "pages_changed": 17,
+   "old_asset": "6b22fc700a961acc3190f456",
+   "new_asset": "6b231b8793403628b34c8c9b",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b8793403628b34c8c9b_Sustainability%20Report%20Final%20May%2012%202015.pdf",
+   "md5": "57617ae5fb66169a6b26efb5bb67cd3c",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    2184037,
+    2185580
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "Sustainability Report 2016.pdf",
+   "moved_before": 59,
+   "moved_after": 0,
+   "pages_changed": 20,
+   "old_asset": "6b22fc707f4d6dcbd1515a61",
+   "new_asset": "6b231b87ceadb897a880bd6b",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b87ceadb897a880bd6b_Sustainability%20Report%202016.pdf",
+   "md5": "2356ab88b9ad83ba0d9f7026adc02caf",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    2534902,
+    2537032
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf",
+   "moved_before": 1,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc708896df78bf544e6b",
+   "new_asset": "6b231b871d3608a68ea0f7d0",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231b871d3608a68ea0f7d0_SDS%20-%20SAM%2038428%20Hand%20Sanitizer%20-%20Aloe%20Rev%202.pdf",
+   "md5": "75e3d8a09502dbf4e96253ca5594f52f",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    530381,
+    530468
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf",
+   "moved_before": 20,
+   "moved_after": 0,
+   "pages_changed": 9,
+   "old_asset": "6b22fc7092d8ceeae655405d",
+   "new_asset": "6b231ba44db013839f93260c",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba44db013839f93260c_SDS%20-%20SAM%2048774_48776_48833_Hand%20Sanitizer_Rapidgel.pdf",
+   "md5": "bf34c44c390ea5f7eb332c3514bf45e2",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    89306,
+    91168
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 38892 Spring Fresh Foaming Hand Soap.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b22fc70f0980118fdab743c",
+   "new_asset": "6b231ba4ee6437c3cc53339f",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba4ee6437c3cc53339f_SDS%20-%20SAM%2038892%20Spring%20Fresh%20Foaming%20Hand%20Soap.pdf",
+   "md5": "e5fd62318027f132cb8880429c34a826",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    68926,
+    69381
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS - SAM 48709 Hand Sanitizer_Ethanol_70.pdf",
+   "moved_before": 145,
+   "moved_after": 0,
+   "pages_changed": 10,
+   "old_asset": "6b2304010a961acc3191e7f7",
+   "new_asset": "6b231ba46020206ac1b93284",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba46020206ac1b93284_SDS%20-%20SAM%2048709%20Hand%20Sanitizer_Ethanol_70.pdf",
+   "md5": "97058f6cfb719c29fb334aec6516b828",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    141087,
+    183540
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "moved_before": 10,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b2304012a591a21c605e66c",
+   "new_asset": "6b231ba44db013839f93264b",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba44db013839f93264b_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "md5": "696885e3ac7f4b7cb7031ecd120e4b1d",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    181341,
+    181452
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+   "moved_before": 176,
+   "moved_after": 0,
+   "pages_changed": 10,
+   "old_asset": "6b23040141030b32faf381cd",
+   "new_asset": "6b231ba44db013839f932669",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba44db013839f932669_SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+   "md5": "6d4fea4849c8e278b545e1ec14746b47",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    142660,
+    185301
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "moved_before": 12,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b230401653d50df236b039b",
+   "new_asset": "6b231ba5d38f5041c400e5a0",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba5d38f5041c400e5a0_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "md5": "1ce928d20c9f4b6a506b9c2d2e7994e1",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    235374,
+    235560
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "moved_before": 12,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b230401653d50df236b03a9",
+   "new_asset": "6b231ba58872d24f8d87b498",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba58872d24f8d87b498_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "md5": "e9129bd5e573c219647f963436a38e32",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    236507,
+    236681
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "moved_before": 12,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b230401b70cc0ab91ae813b",
+   "new_asset": "6b231ba58872d24f8d87b4dc",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba58872d24f8d87b4dc_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "md5": "d40cd34d0cbc241ee3051ff9265dd822",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    250155,
+    250341
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "moved_before": 12,
+   "moved_after": 0,
+   "pages_changed": 1,
+   "old_asset": "6b230401e0a3f24ff224f96c",
+   "new_asset": "6b231ba55c4a83e2a40d4460",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba55c4a83e2a40d4460_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "md5": "b3143c4a4f0f22d734c47e479d3cc6dd",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    229913,
+    230116
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "moved_before": 63,
+   "moved_after": 0,
+   "pages_changed": 10,
+   "old_asset": "6b23040253b883a734ac2298",
+   "new_asset": "6b231ba5ceadb897a880c614",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba5ceadb897a880c614_SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "md5": "0de2f9ffd495cd4b7b16e90f3f6abb60",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    106323,
+    107762
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "file": "SDS_SAM_48629_Hand_Sanitizer_BZK.PDF",
+   "moved_before": 179,
+   "moved_after": 0,
+   "pages_changed": 6,
+   "old_asset": "6b1ed8f5b58a957e85905e54",
+   "new_asset": "6b231ba6dd6b81dfec9dd6be",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b231ba6dd6b81dfec9dd6be_SDS_SAM_48629_Hand_Sanitizer_BZK.PDF",
+   "md5": "6a2663e80c6d0b5c8028cc89fd9ac1a5",
+   "pixels_vs_live": {
+    "mupdf_72dpi": true,
+    "mupdf_150dpi": true,
+    "poppler_100dpi": true
+   },
+   "mcids_same": true,
+   "mcid_text_same": true,
+   "structure_same": true,
+   "vs_client_original": [
+    "pixel-identical: True []",
+    "unmarked painting ops: 0"
+   ],
+   "size_bytes": [
+    97529,
+    119838
+   ],
+   "verapdf_ua1_failed_rules_same": true,
+   "verapdf_ua1_failed_rules": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  }
+ ]
+}

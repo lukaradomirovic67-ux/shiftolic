@@ -369,3 +369,16 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Provera posle objave | Novi kod na 27/27 strana; 88/88 snimaka isto pre i posle (11 strana × 8 širina); Home/Privacy/Accessibility isto kao osnovni snimci, footer za čitač ekrana isti; 1.4.12: 1280 27/27, 320 27/27, ostali rezultati iz `a11ychk` isti; axe WCAG 2.0: 0 na 54 pokretanja |
 | Napomena | Na 280 px (ispod granice od 320) veliki naslov "Accessibility" na Multi-Year strani i dalje malo izlazi uz razmak; to je van testa, ostavljeno |
 | Fajlovi | `build/webflow/site-head.html`, `build/webflow/site-footer.html`, `qa/wcag/final-regression-2026-12-16.json` (stavka 6, "fix") |
+
+## Izmene 16. 12. 2026, četvrti prolaz (redosled teksta u PDF fajlu za iPhone; sajt vizuelno isti)
+
+| Izmena | Detalji |
+|---|---|
+| Nalaz | QA 36.5–36.7: VoiceOver na iPhone-u u SDS SAM 55790 preskače "Name of the product:" i čita ga na kraju strane. Apple-ov PDF prikaz ne koristi tagove, nego čita tekst redom kojim je upisan u fajl. Word izvoz je oznake upisao posle cele strane |
+| Provera svih 39 | `tools/pdftag/corder.py`: redosled teksta u fajlu prema redosledu tagova. 35 od 39 PDF-ova je imalo tekst van reda (ukupno 2956 komada); 4 su bila u redu (HSS 001, SAM 49119, Multi-Year Plan 2013, Accessibility Policy) |
+| Popravka | `tools/pdftag/cofix.py`: sadržaj strane se deli na označene delove i ponovo upisuje po redosledu tagova kad god se time ne prelazi preko nečega što se preklapa. Svaki deo ponavlja svoje stanje (cm, Tm/Td lanac, boje, isečak), pa se crta isto. Svaka strana se poredi pikselima; potez koji menja i jedan piksel se vraća |
+| Rezultat | Tekst van reda 2956 → 4. SAM 55790 u fajlu: "SECTION 1 -- IDENTIFICATION", "Name of the product:", "Date of Issue:", "Date of Revision:", "Manufactured by:". Ostalo: 52228 (2, naslovna traka sekcije 9 preko teksta), Vit E (1, ćelija "-0.32" dodiruje okvir), Sustainability 2015 (1, str. 28 "Energy") — pomeranje bi promenilo izgled |
+| Provera | Svih 35: MuPDF 72 i 150 dpi i poppler 100 dpi isto kao živa verzija; isti MCID-jevi i isti tekst po MCID-u; struktura tagova, `order.py` i `tblread.py` isti; prema klijentovom originalu pikselski isto i 0 neoznačenog sadržaja; veraPDF PDF/UA-1 isti (samo poznate 5-1 i 7.21.4.1-1) |
+| Upload i linkovi | 35 novih asseta (ista imena), md5 na CDN-u = lokalni. 36 linkova prebačeno: MSDS 22 (SAM 46034 dva puta, kao original), Compliance 14; tip linka, `target`, `rel`, `aria-label` isti. Posle objave svih 27 strana isto kao pre osim 35 ID-jeva; nijedan stari ID nije ostao. 39/39 PDF linkova 200; 37 PDF ciljeva u `build/redirects-301.csv` ažurirano i vraća 200. `build/assets.json`: `content_order`, `replaces` |
+| Zapis | `qa/wcag/pdf-content-order-2026-12-16.json` |
+| Čeka | Ručna potvrda na iPhone-u (36.8). Stari asseti: 35 nelinkovanih verzija, brišu se samo uz potvrdu |

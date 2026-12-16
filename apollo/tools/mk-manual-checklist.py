@@ -90,10 +90,10 @@ COMMON = [
 ]
 
 PDFS = [
-    ("SDS - SAM 20000 Hand Sanitizer", "MSDS Information", CDN + "6b22fc53c9db787ec8fc1a4f_SDS%20-%20SAM%2020000%20Hand%20Sanitizer.pdf"),
-    ("SDS SAM 48629 Hand Sanitizer BZK", "MSDS Information", CDN + "6b1ed8f5b58a957e85905e54_SDS_SAM_48629_Hand_Sanitizer_BZK.PDF"),
-    ("Cleansing Dandruff Shampoo 400 ml (Drug Facts)", "Compliance", CDN + "6b1ed8f3fa92d05ad5389368_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf"),
-    ("Sustainability Report 2016", "Compliance", CDN + "6b22fc707f4d6dcbd1515a61_Sustainability%20Report%202016.pdf"),
+    ("SDS - SAM 20000 Hand Sanitizer", "MSDS Information", CDN + "6b231b85045c8a750133434b_SDS%20-%20SAM%2020000%20Hand%20Sanitizer.pdf"),
+    ("SDS SAM 48629 Hand Sanitizer BZK", "MSDS Information", CDN + "6b231ba6dd6b81dfec9dd6be_SDS_SAM_48629_Hand_Sanitizer_BZK.PDF"),
+    ("Cleansing Dandruff Shampoo 400 ml (Drug Facts)", "Compliance", CDN + "6b231b65045c8a7501333557_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf"),
+    ("Sustainability Report 2016", "Compliance", CDN + "6b231b87ceadb897a880bd6b_Sustainability%20Report%202016.pdf"),
     ("Accessibility Policy (Customer Service & IASR Standard)", "Accessibility Policy", CDN + "6b22fc5245f32f49d43ea79c_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer%20Service%20%26%20IASR%20Standard.pdf"),
     ("Multi-Year Accessibility Plan 2013-2018", "Multi-Year Accessibility Plan", CDN + "6b21c7d974ec8997b5b392c3_Multi-Year%20Accessibility%20Plan%202013-2018.pdf"),
 ]
