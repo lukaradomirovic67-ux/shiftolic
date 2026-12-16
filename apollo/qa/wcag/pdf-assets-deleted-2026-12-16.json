@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-16",
+ "approved_by": "site owner, in chat (\"Obriši stare PDF-ove\")",
+ "what": "78 superseded PDF assets deleted from Webflow Assets (soft delete via Data API): versions replaced on 13 Dec (first repair), 15 Dec (table headers), 16 Dec (reading order passes 1 and 2) and 16 Dec (table headers pass 3).",
+ "checks_before": [
+  "asset list: 117 PDFs, 39 linked on the 27 published pages, 78 not linked",
+  "all 27 pages are published, none is a draft; the 404 page, site head code and build/redirects-301.csv hold none of the 78",
+  "each of the 78 is recorded in the repo as a replaced version and has a live, linked version with the same file name"
+ ],
+ "checks_after": [
+  "asset list: 107 assets, 39 PDFs, none of the 78 listed",
+  "all 39 linked PDFs return 200 with the same md5 as before",
+  "every asset id referenced in the published pages (99) still exists"
+ ],
+ "note": "Webflow deletes softly: old direct CDN addresses still returned 200 right after deletion. Nothing on the site links to them.",
+ "deleted": [
+  {
+   "id": "6b1ed8f424ac250d490a46a7",
+   "name": "SDS - SAM 48709 Hand Sanitizer_Ethanol_70.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1ed8f54e5ede99992805fe",
+   "name": "SDS_SAM_48774_48776_48833_Hand_Sanitizer_Rapidgel.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b54d8162bf803771cd",
+   "name": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b5ce1d934761ef5398",
+   "name": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b51752fef77094c17a",
+   "name": "SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b5c9fcd059356bd4ef",
+   "name": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b584b7275cc7a164ec",
+   "name": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b6fcb485bca452d3f0",
+   "name": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b69558554e0a5acd42",
+   "name": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b6f9810ae89697ca1b",
+   "name": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b69558554e0a5acd5c",
+   "name": "SAM 49506 Foaming Hand sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b67c5d8da4c587224a",
+   "name": "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b677f1448270b5d05e",
+   "name": "SDS - SAM 20000 Hand Sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b632f8e0f5923d5857",
+   "name": "SDS - SAM 29743 Hand Sanitizer-Vitamin E.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b747bd4f764c1b67eb",
+   "name": "SDS - SAM 29744  Hand Sanitizer - Aloe.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b7fd1d30f753d486ec",
+   "name": "SDS - SAM 38028 Advanced Hand Sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b7fd1d30f753d486fa",
+   "name": "SDS - SAM 38428 Advanced Aloe Hand Sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b8ce1d934761ef5454",
+   "name": "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b87c5d8da4c58722fe",
+   "name": "SDS - SAM 38723 Antibacterial Liquid Hand Soap-Moisturizers.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b8324727c95a9e22ec",
+   "name": "SDS - SAM 38840 Spring Water AB Hand Soap.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b8324727c95a9e22fa",
+   "name": "SDS - SAM 38849 Antibacterial Moisturizing Body Wash.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b8ce1d934761ef548a",
+   "name": "SDS - SAM 38892 Spring Fresh Foaming Hand Soap.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b82b13d1653aa6bcac",
+   "name": "SDS - SAM 39010 White Tea AB Liquid Hand Soap.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b8fa92d05ad53bb072",
+   "name": "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b87c5d8da4c587232f",
+   "name": "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b97c5d8da4c587233e",
+   "name": "SDS- SAM 49119 OTC Hand sanitizer.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b9b4379c287c39d580",
+   "name": "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b9ce1d934761ef550b",
+   "name": "Multi-Year Accessibility Plan 2013-2018.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b9ce1d934761ef5521",
+   "name": "Sustainability Report 2016.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b1f00b9b5040300e8907cc6",
+   "name": "Sustainability Report Final May 12 2015.pdf",
+   "created": "2026-12-13"
+  },
+  {
+   "id": "6b21c7b1ae8caf367fc63b79",
+   "name": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7b2ae8caf367fc63b90",
+   "name": "SDS - SAM 29743 Hand Sanitizer-Vitamin E.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7b2a28712a2fa23a4b9",
+   "name": "SDS - SAM 20000 Hand Sanitizer.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7b2899dc1296975f56d",
+   "name": "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7b2c77bc7673bc62ae3",
+   "name": "SAM 49506 Foaming Hand sanitizer.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7b2ddc9fc59a5c8eb37",
+   "name": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7b2e6bbbad6f82933ea",
+   "name": "SDS - SAM 29744  Hand Sanitizer - Aloe.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c5ef387848d6f23bc4",
+   "name": "SDS - SAM 38028 Advanced Hand Sanitizer.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c5ef387848d6f23bd2",
+   "name": "SDS - SAM 38428 Advanced Aloe Hand Sanitizer.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c5fee2d8472a1e586f",
+   "name": "SDS - SAM 39010 White Tea AB Liquid Hand Soap.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c6fee2d8472a1e5896",
+   "name": "SDS - SAM 38840 Spring Water AB Hand Soap.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c6c7e080dc77205675",
+   "name": "SDS - SAM 38849 Antibacterial Moisturizing Body Wash.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c6844c4b9e5c0595a1",
+   "name": "SDS - SAM 38723 Antibacterial Liquid Hand Soap-Moisturizers.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7c6fee2d8472a1e591d",
+   "name": "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7d7efe413bfa7d6a19a",
+   "name": "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7d7809adb21392fcd17",
+   "name": "SDS - SAM 38892 Spring Fresh Foaming Hand Soap.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7d7988849c5453330a6",
+   "name": "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7d9f0f48bc6208a1393",
+   "name": "Sustainability Report Final May 12 2015.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b21c7d9cc668b06b12941e2",
+   "name": "Sustainability Report 2016.pdf",
+   "created": "2026-12-15"
+  },
+  {
+   "id": "6b22ee2459255b2363f1b45d",
+   "name": "SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee2434ebf0809495b8a9",
+   "name": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee2437964f908fa2fab9",
+   "name": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee25bc1ca4d6e422e1b7",
+   "name": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee259bf80d45a276e61f",
+   "name": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee2503fb65d6da1a4c97",
+   "name": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee25fc661b339e6e0061",
+   "name": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee25fc661b339e6e006f",
+   "name": "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3b5c04181d7095fd07",
+   "name": "SDS - SAM 20000 Hand Sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3c7db2e30cac87d820",
+   "name": "SDS - SAM 29743 Hand Sanitizer-Vitamin E.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3c9971fbf41b91e623",
+   "name": "SAM 49506 Foaming Hand sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3ceaaef88df2a336b7",
+   "name": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3df92a638c72554606",
+   "name": "SDS - SAM 29744  Hand Sanitizer - Aloe.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3d03f0a8384eeaf8e8",
+   "name": "SDS - SAM 38028 Advanced Hand Sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3d03f0a8384eeaf8ff",
+   "name": "SDS - SAM 38428 Advanced Aloe Hand Sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee3e60c277b296ec6c7a",
+   "name": "SDS - SAM 39010 White Tea AB Liquid Hand Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee5237964f908fa30598",
+   "name": "SDS - SAM 38723 Antibacterial Liquid Hand Soap-Moisturizers.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee524f8ffd8c5b43e2e2",
+   "name": "SDS - SAM 38849 Antibacterial Moisturizing Body Wash.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee52a80f9cfaea7660e7",
+   "name": "SDS - SAM 38840 Spring Water AB Hand Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee52db51caa4215d3868",
+   "name": "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee526b1ae69848a9ebbf",
+   "name": "SDS - SAM 38892 Spring Fresh Foaming Hand Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee526b1ae69848a9ebce",
+   "name": "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22ee53a34e324f5872d09f",
+   "name": "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22fc52037b2771fb56a983",
+   "name": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22fc52037b2771fb56a993",
+   "name": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22fc52f0980118fdab66ff",
+   "name": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22fc52d94b58128ee0ddf9",
+   "name": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22fc52ec5ef7bdc9114e4d",
+   "name": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "created": "2026-12-16"
+  },
+  {
+   "id": "6b22fc523312d01731775b99",
+   "name": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "created": "2026-12-16"
+  }
+ ]
+}
