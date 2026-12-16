@@ -301,3 +301,14 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Sitemap | Auto-generate sitemap uključen: `/sitemap.xml` vraća 200 i ima svih 27 strana (bez plaćenog plana radi; API za kontrolu po strani i dalje 403) |
 | Favicon i webclip | Favicon = originalni sa starog sajta (`build/og/favicon-32.png`, piksel-isti kao `favicon.ico`); webclip 256 px od Apollo logoa (`build/og/webclip-256.png`), jer stari sajt ga nema (apple-touch-icon 404), a bez njega bi stajao Webflow logo. Oba fajla na CDN-u vraćaju 200, linkovi na svih 27 strana |
 | Provera | Snimci cele strane posle objave identični ranijim (Home, Privacy, Accessibility × 1440/768/375). 301 preusmerenja čekaju plaćeni plan (Webflow ih ne pušta bez plana) |
+
+## Izmene 16. 12. 2026 (PDF redosled čitanja; sajt vizuelno isti)
+
+| Izmena | Detalji |
+|---|---|
+| Nalaz iz ručnog testa | Korak 35.3 (Acrobat Read Out Loud, SDS SAM 20000): posle "1 – Product and Company Identification" čita sekciju 2, a "Product Identifier: Hand Sanitizer" tek na kraju strane. Uzrok je u originalnim Word oznakama: okvir sekcije 1 je tagovan na kraju strane. WCAG 1.3.2. Ranije PDF provere redosled nisu merile |
+| Provera svih 39 PDF-ova | Novi alat `tools/pdftag/order.py`: prolazi kroz oznake redom i prijavljuje skok unazad (viši tekst u istoj koloni, tekst levo u istom redu, ranija strana). Redovi tabela se ne broje. `tools/pdftag/orderviz.py` crta redosled na strani za ručnu proveru |
+| Popravka 23 SDS-a | `tools/pdftag/orderfix.py` + `orderfix-config.json`: samo premeštanje oznaka (move, rows, flatten, table). Okvir sekcije 1 posle naslova sekcije (11 fajlova); parovi naziv/vrednost i HMIS tabela u novijem šablonu (45999, 54646, 55790, 55530); sekcije gde su se nazivi i vrednosti čitali po kolonama (49435, 49506, 38428 Rev 2, 46034, 52228); tabela bioakumulacije u 48986 složena kao tabela sa zaglavljem; "Flammable liquids" pre "Category 3" (54075, Rapidgel klijenta). Provera: isti skup sadržaja, bajt-isti sadržaj strana, isti pikseli na 100 dpi, isti Title i Lang; veraPDF PDF/UA-1 isti kao pre (samo fontovi i PDF/UA oznaka); 0 skokova |
+| Upload i linkovi | 23 nova asseta, md5 na CDN-u = lokalni. Prebačena 24 linka: MSDS 17 (SAM 46034 dvaput, i za SAM 40996), Compliance 7. Posle objave HTML obe strane isti kao pre osim adresa PDF-ova. Svih 39 PDF linkova 200; 37 od 39 bez skokova. `build/assets.json` (`order_fixed`, `replaces`) i 23 cilja u `build/redirects-301.csv` ažurirani. Dokazi: `qa/wcag/pdf-reading-order-2026-12-16.json` |
+| Otvoreno | Sustainability Report 2016 (40 skokova) i 2015 (25): naslovi se čitaju posle svojih tačaka, bočni okviri i brojevi strana usred teksta. Treba ručno po stranama |
+| Stari asseti | Nelinkovano u Webflow Assets: 21 verzija zamenjena 15. 12. + 23 zamenjene danas. Brišu se samo uz potvrdu |

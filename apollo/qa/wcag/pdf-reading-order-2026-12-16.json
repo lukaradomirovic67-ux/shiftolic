@@ -1,0 +1,491 @@
+{
+ "date": "2026-12-16",
+ "criterion": "WCAG 2.0 1.3.2 Meaningful Sequence (PDF tag order)",
+ "method": "tools/pdftag/order.py on every linked PDF; fixes by tools/pdftag/orderfix.py (struct tree order only); verify = same MCIDs, byte-identical content streams, identical pixels at 100 dpi, same Title/Lang, valid /P links",
+ "fixed": [
+  {
+   "name": "SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "old_asset": "6b1f00b51752fef77094c17a",
+   "new_asset": "6b22ee2459255b2363f1b45d",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee2459255b2363f1b45d_SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "jumps_before": 2,
+   "examples_before": [
+    "up p5: after \"14.6 Special Provisions None\" (y 590) comes \"14.2 Proper shipping name Not regulated\" (y 280)",
+    "up p5: after \"14.5 Special Provisions Not regulated\" (y 311) comes \"DOT\" (y 259)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:False contents:True pixels:True meta:True badP:0 n=281",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "old_asset": "6b1f00b54d8162bf803771cd",
+   "new_asset": "6b22ee2434ebf0809495b8a9",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee2434ebf0809495b8a9_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "jumps_before": 3,
+   "examples_before": [
+    "left p1: after \"Antibacterial Liquid Hand Soap\" (y 70) comes \"Name of the product:\" (y 71)",
+    "grid p1: after \"Manufactured by:\" (y 106) comes \"Dec 09, 2020\" (y 82)",
+    "up p1: after \"0\" (y 260) comes \"Classification SGH:\" (y 205)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=431",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "old_asset": "6b1f00b584b7275cc7a164ec",
+   "new_asset": "6b22ee2437964f908fa2fab9",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee2437964f908fa2fab9_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "jumps_before": 3,
+   "examples_before": [
+    "left p1: after \"Antibacterial Liquid Hand Soap\" (y 70) comes \"Name of the product:\" (y 71)",
+    "grid p1: after \"Manufactured by:\" (y 106) comes \"October 10, 2024\" (y 82)",
+    "up p1: after \"0\" (y 260) comes \"Classification SGH:\" (y 205)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=437",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "old_asset": "6b1f00b5c9fcd059356bd4ef",
+   "new_asset": "6b22ee25bc1ca4d6e422e1b7",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee25bc1ca4d6e422e1b7_SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "left p1: after \"3\" (y 503) comes \"Flammable\" (y 503)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=689",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "old_asset": "6b1f00b69558554e0a5acd42",
+   "new_asset": "6b22ee259bf80d45a276e61f",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee259bf80d45a276e61f_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "jumps_before": 3,
+   "examples_before": [
+    "left p1: after \"Itchy Scalp Care Anti-Dandruff Shampoo (OTC)\" (y 71) comes \"Name of the product:\" (y 71)",
+    "grid p1: after \"Manufactured by:\" (y 106) comes \"Oct 29, 2025\" (y 82)",
+    "up p1: after \"0\" (y 260) comes \"Classification SGH:\" (y 205)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=345",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "old_asset": "6b1f00b6fcb485bca452d3f0",
+   "new_asset": "6b22ee2503fb65d6da1a4c97",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee2503fb65d6da1a4c97_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "jumps_before": 3,
+   "examples_before": [
+    "left p1: after \"Anti-Dandruff Shampoo\" (y 71) comes \"Name of the product:\" (y 71)",
+    "grid p1: after \"Manufactured by:\" (y 106) comes \"July 16, 2025\" (y 82)",
+    "up p1: after \"0\" (y 260) comes \"Classification SGH:\" (y 205)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=340",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "old_asset": "6b21c7b1ae8caf367fc63b79",
+   "new_asset": "6b22ee25fc661b339e6e0061",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee25fc661b339e6e0061_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"<1.0\" (y 713) comes \"Product Identifier: Clean and Clear Deep Cleaning Astringent\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=460",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "old_asset": "6b21c7b2899dc1296975f56d",
+   "new_asset": "6b22ee25fc661b339e6e006f",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee25fc661b339e6e006f_SAM_49435_49431_49428_Hand%20sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "grid p4: after \"Suitable Extinguishing Media\" (y 273) comes \"Flammable in the presence of a source of ignition when the t\" (y 242)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:False contents:True pixels:True meta:True badP:0 n=984",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 20000 Hand Sanitizer.pdf",
+   "old_asset": "6b21c7b2a28712a2fa23a4b9",
+   "new_asset": "6b22ee3b5c04181d7095fd07",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3b5c04181d7095fd07_SDS%20-%20SAM%2020000%20Hand%20Sanitizer.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 2 Flammability 3 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Hand Sanitizer\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=283",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 29743 Hand Sanitizer-Vitamin E.pdf",
+   "old_asset": "6b21c7b2ae8caf367fc63b90",
+   "new_asset": "6b22ee3c7db2e30cac87d820",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3c7db2e30cac87d820_SDS%20-%20SAM%2029743%20Hand%20Sanitizer-Vitamin%20E.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 3 Flammability 3 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Hand Sanitizer –Vitamin E\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=283",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SAM 49506 Foaming Hand sanitizer.pdf",
+   "old_asset": "6b21c7b2c77bc7673bc62ae3",
+   "new_asset": "6b22ee3c9971fbf41b91e623",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3c9971fbf41b91e623_SAM%2049506%20Foaming%20Hand%20sanitizer.pdf",
+   "jumps_before": 2,
+   "examples_before": [
+    "grid p4: after \"Suitable Extinguishing Media\" (y 143) comes \"Flammable in the presence of a source of ignition when the t\" (y 112)",
+    "grid p4: after \"Specific extinguishing methods\" (y 358) comes \"In the event of fire, wear personal protective equipment..\" (y 328)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:False contents:True pixels:True meta:True badP:0 n=947",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "old_asset": "6b21c7b2ddc9fc59a5c8eb37",
+   "new_asset": "6b22ee3ceaaef88df2a336b7",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3ceaaef88df2a336b7_SAM%2048986%20and%2049115%20Vit%20E%20Hand%20sanitizer.pdf",
+   "jumps_before": 3,
+   "examples_before": [
+    "left p8: after \"0.05 (Weight of evidence approach, 25 °C)\" (y 562) comes \"Isopropyl Alcohol\" (y 564)",
+    "left p8: after \"-0.32\" (y 548) comes \"Ethyl Alcohol\" (y 550)",
+    "left p8: after \"Log Pow\" (y 536) comes \"Chemical Name\" (y 536)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=1031",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 29744  Hand Sanitizer - Aloe.pdf",
+   "old_asset": "6b21c7b2e6bbbad6f82933ea",
+   "new_asset": "6b22ee3df92a638c72554606",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3df92a638c72554606_SDS%20-%20SAM%2029744%20%20Hand%20Sanitizer%20-%20Aloe.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 3 Flammability 3 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Hand Sanitizer- Aloe\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=283",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38028 Advanced Hand Sanitizer.pdf",
+   "old_asset": "6b21c7c5ef387848d6f23bc4",
+   "new_asset": "6b22ee3d03f0a8384eeaf8e8",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3d03f0a8384eeaf8e8_SDS%20-%20SAM%2038028%20Advanced%20Hand%20Sanitizer.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 3 Flammability 3 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Hand Sanitizer-Advanced\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=283",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38428 Advanced Aloe Hand Sanitizer.pdf",
+   "old_asset": "6b21c7c5ef387848d6f23bd2",
+   "new_asset": "6b22ee3d03f0a8384eeaf8ff",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3d03f0a8384eeaf8ff_SDS%20-%20SAM%2038428%20Advanced%20Aloe%20Hand%20Sanitizer.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 3 Flammability 3 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Aloe Hand Sanitizer-Advanced\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=283",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 39010 White Tea AB Liquid Hand Soap.pdf",
+   "old_asset": "6b21c7c5fee2d8472a1e586f",
+   "new_asset": "6b22ee3e60c277b296ec6c7a",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee3e60c277b296ec6c7a_SDS%20-%20SAM%2039010%20White%20Tea%20AB%20Liquid%20Hand%20Soap.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 1 Flammability 0 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: White Tea Antibacterial Liquid Hand Soap\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=292",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38723 Antibacterial Liquid Hand Soap-Moisturizers.pdf",
+   "old_asset": "6b21c7c6844c4b9e5c0595a1",
+   "new_asset": "6b22ee5237964f908fa30598",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee5237964f908fa30598_SDS%20-%20SAM%2038723%20Antibacterial%20Liquid%20Hand%20Soap-Moisturizers.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 1 Flammability 0 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Antibacterial Liquid Hand Soap with Mois\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=287",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38849 Antibacterial Moisturizing Body Wash.pdf",
+   "old_asset": "6b21c7c6c7e080dc77205675",
+   "new_asset": "6b22ee524f8ffd8c5b43e2e2",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee524f8ffd8c5b43e2e2_SDS%20-%20SAM%2038849%20Antibacterial%20Moisturizing%20Body%20Wash.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 1 Flammability 0 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Antibacterial Moisturizing Body Wash\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=286",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38840 Spring Water AB Hand Soap.pdf",
+   "old_asset": "6b21c7c6fee2d8472a1e5896",
+   "new_asset": "6b22ee52a80f9cfaea7660e7",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee52a80f9cfaea7660e7_SDS%20-%20SAM%2038840%20Spring%20Water%20AB%20Hand%20Soap.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 1 Flammability 0 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Spring Water Antibacterial Hand Soap\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=289",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf",
+   "old_asset": "6b21c7c6fee2d8472a1e591d",
+   "new_asset": "6b22ee52db51caa4215d3868",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee52db51caa4215d3868_SDS-%20SAM%2046034-%20Antibacterial%20Hand%20Soap%20-%20Spring%20Fresh.pdf",
+   "jumps_before": 2,
+   "examples_before": [
+    "grid p4: after \"containment and cleaning up\" (y 636) comes \"Ensure clean-up is conducted by trained personnel only. Hand\" (y 564)",
+    "grid p6: after \"Hazardous Decomposition Products\" (y 618) comes \"Does not occur\" (y 598)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:False contents:True pixels:True meta:True badP:0 n=830",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38892 Spring Fresh Foaming Hand Soap.pdf",
+   "old_asset": "6b21c7d7809adb21392fcd17",
+   "new_asset": "6b22ee526b1ae69848a9ebbf",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee526b1ae69848a9ebbf_SDS%20-%20SAM%2038892%20Spring%20Fresh%20Foaming%20Hand%20Soap.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "up p1: after \"NFPA Health Hazard 1 Flammability 0 Stability 0 Physical & C\" (y 725) comes \"Product Identifier: Spring Fresh Foaming Hand Soap\" (y 84)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=289",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf",
+   "old_asset": "6b21c7d7988849c5453330a6",
+   "new_asset": "6b22ee526b1ae69848a9ebce",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee526b1ae69848a9ebce_SDS%20-%20SAM%2048774_48776_48833_Hand%20Sanitizer_Rapidgel.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "left p1: after \"Category 3\" (y 655) comes \"Flammable liquids\" (y 655)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:True contents:True pixels:True meta:True badP:0 n=804",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  },
+  {
+   "name": "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf",
+   "old_asset": "6b21c7d7efe413bfa7d6a19a",
+   "new_asset": "6b22ee53a34e324f5872d09f",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22ee53a34e324f5872d09f_SDS%20-%20SAM%2038428%20Hand%20Sanitizer%20-%20Aloe%20Rev%202.pdf",
+   "jumps_before": 1,
+   "examples_before": [
+    "grid p4: after \"Suitable Extinguishing Media\" (y 241) comes \"Flammable in the presence of a source of ignition when the t\" (y 210)"
+   ],
+   "jumps_after_published": 0,
+   "verify": "mcids-same:True objr:False contents:True pixels:True meta:True badP:0 n=979",
+   "verapdf_failed_before": [
+    "5-1",
+    "7.21.4.1-1"
+   ],
+   "verapdf_failed_after": [
+    "5-1",
+    "7.21.4.1-1"
+   ]
+  }
+ ],
+ "published_check": {
+  "pdf_links": 39,
+  "http_200": 39,
+  "zero_jumps": 37,
+  "not_fixed": {
+   "Sustainability Report 2016": 40,
+   "Sustainability Report 2015": 25
+  }
+ },
+ "page_html_check": "msds-information and compliance: published HTML identical to before except PDF URLs (16+7 URLs changed)",
+ "note_objr": "objr:False only means the link annotation object got a new object number on save; each file still has its Link OBJR in the tree"
+}

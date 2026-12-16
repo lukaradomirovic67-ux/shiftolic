@@ -1,0 +1,272 @@
+{
+ "SAM 20000": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 29743": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 29744": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 38028": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 38428 Advanced": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 39010": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 38723": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 38849": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 38840": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM 38892": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "level": "/TextBox",
+   "after": "^Product Identifier",
+   "target_level": "/TextBox"
+  }
+ ],
+ "SAM_51211": [
+  {
+   "move": "^Product Identifier",
+   "level": "/TextBox",
+   "after": "^1\\W+PRODUCT AND COMPANY"
+  }
+ ],
+ "SAM_45999": [
+  {
+   "flatten": {
+    "from": "^SECTION 1\\W+IDENTIFICATION",
+    "to": "^SECTION 2\\W"
+   }
+  },
+  {
+   "move": "^HMIS Rating",
+   "level": "/Table",
+   "before": "^SECTION 3\\W"
+  }
+ ],
+ "SAM_54646": [
+  {
+   "flatten": {
+    "from": "^SECTION 1\\W+IDENTIFICATION",
+    "to": "^SECTION 2\\W"
+   }
+  },
+  {
+   "move": "^HMIS Rating",
+   "level": "/Table",
+   "before": "^SECTION 3\\W"
+  }
+ ],
+ "SAM_55790": [
+  {
+   "flatten": {
+    "from": "^SECTION 1\\W+IDENTIFICATION",
+    "to": "^SECTION 2\\W"
+   }
+  },
+  {
+   "move": "^HMIS Rating",
+   "level": "/Table",
+   "before": "^SECTION 3\\W"
+  }
+ ],
+ "SAM_55530": [
+  {
+   "flatten": {
+    "from": "^SECTION 1\\W+IDENTIFICATION",
+    "to": "^SECTION 2\\W"
+   }
+  },
+  {
+   "move": "^HMIS Rating",
+   "level": "/Table",
+   "before": "^SECTION 3\\W"
+  }
+ ],
+ "SAM_49435": [
+  {
+   "flatten": {
+    "from": "^5\\. FIRE-FIGHTING",
+    "to": "^6\\. ACCIDENTAL"
+   }
+  }
+ ],
+ "SAM 49506": [
+  {
+   "flatten": {
+    "from": "^5\\. FIRE-FIGHTING",
+    "to": "^6\\. ACCIDENTAL"
+   }
+  }
+ ],
+ "SAM 38428 Hand Sanitizer - Aloe Rev 2": [
+  {
+   "flatten": {
+    "from": "^5\\. FIRE-FIGHTING",
+    "to": "^6\\. ACCIDENTAL"
+   }
+  }
+ ],
+ "SAM 46034": [
+  {
+   "flatten": {
+    "from": "^7\\. HANDLING",
+    "to": "^8\\. EXPOSURE"
+   }
+  },
+  {
+   "flatten": {
+    "from": "^10\\. STABILITY",
+    "to": "^11\\. TOXICOLOGICAL"
+   }
+  }
+ ],
+ "SAM 48986": [
+  {
+   "table": {
+    "from": "^Chemical Name$",
+    "to": "^0\\.05",
+    "cols": 2
+   }
+  }
+ ],
+ "SAM_52228": [
+  {
+   "flatten": {
+    "from": "^14\\. TRANSPORT",
+    "to": "^15\\. REGULATORY"
+   }
+  }
+ ],
+ "SAM_54075": [
+  {
+   "rows": {
+    "from": "^Flammable\\s*liquids$",
+    "to": "^Category\\s*3$"
+   }
+  }
+ ],
+ "SDS - SAM 48774_48776_48833": [
+  {
+   "rows": {
+    "from": "^Flammable liquids$",
+    "to": "^Category 3$"
+   }
+  }
+ ]
+}
