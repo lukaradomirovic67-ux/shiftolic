@@ -157,6 +157,12 @@
    "move": "^HMIS Rating",
    "level": "/Table",
    "before": "^SECTION 3\\W"
+  },
+  {
+   "move": "GHS hazard pictogram",
+   "alt": true,
+   "after": "^GHS Label Element",
+   "page": 1
   }
  ],
  "SAM_54646": [
@@ -170,6 +176,12 @@
    "move": "^HMIS Rating",
    "level": "/Table",
    "before": "^SECTION 3\\W"
+  },
+  {
+   "move": "GHS hazard pictogram",
+   "alt": true,
+   "after": "^GHS Label Element",
+   "page": 1
   }
  ],
  "SAM_55790": [
@@ -196,6 +208,28 @@
    "move": "^HMIS Rating",
    "level": "/Table",
    "before": "^SECTION 3\\W"
+  },
+  {
+   "move": "GHS hazard pictogram",
+   "alt": true,
+   "after": "^GHS Label Element",
+   "page": 1
+  },
+  {
+   "split_inline": {
+    "fig": "^Apollo$",
+    "page": 3,
+    "nth": 1,
+    "after": "made by\\s*$"
+   }
+  },
+  {
+   "split_inline": {
+    "fig": "^Apollo$",
+    "page": 3,
+    "nth": 2,
+    "after": "nor does\\s*$"
+   }
   }
  ],
  "SAM_49435": [
@@ -234,6 +268,13 @@
     "from": "^10\\. STABILITY",
     "to": "^11\\. TOXICOLOGICAL"
    }
+  },
+  {
+   "inline": {
+    "fig": "^Apollo$",
+    "after": "nor does\\s*$",
+    "page": 11
+   }
   }
  ],
  "SAM 48986": [
@@ -243,6 +284,18 @@
     "to": "^0\\.05",
     "cols": 2
    }
+  },
+  {
+   "move": "GHS hazard pictogram: flame",
+   "alt": true,
+   "before": "^Signal Word",
+   "page": 2
+  },
+  {
+   "move": "NFPA 704",
+   "alt": true,
+   "after": "^NFPA fire hazard",
+   "page": 12
   }
  ],
  "SAM_52228": [
@@ -259,6 +312,13 @@
     "from": "^Flammable\\s*liquids$",
     "to": "^Category\\s*3$"
    }
+  },
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "before": "^SAFETY DATA SHEET$",
+   "page": 1,
+   "target_level": "/Textbox"
   }
  ],
  "SDS - SAM 48774_48776_48833": [
@@ -266,6 +326,284 @@
    "rows": {
     "from": "^Flammable liquids$",
     "to": "^Category 3$"
+   }
+  },
+  {
+   "move": "^UL logo$",
+   "alt": true,
+   "nth": 2,
+   "before": "^The supplier identified below",
+   "page": 1
+  },
+  {
+   "artifact": {
+    "fig": "^UL logo$",
+    "page": 1,
+    "nth": 1
+   }
+  }
+ ],
+ "Accessibility for Persons with Disabilities - Customer Service": [
+  {
+   "move": "Apollo Health and Beauty Care logo",
+   "alt": true,
+   "before": "^Accessibility for Persons with Disabilities: Customer Service",
+   "page": 1
+  }
+ ],
+ "Sustainability Report 2016": [
+  {
+   "sort_page": {
+    "page": 1
+   }
+  },
+  {
+   "sort_page": {
+    "page": 2
+   }
+  },
+  {
+   "sort_page": {
+    "page": 3
+   }
+  },
+  {
+   "sort_page": {
+    "page": 4
+   }
+  },
+  {
+   "sort_page": {
+    "page": 5
+   }
+  },
+  {
+   "sort_page": {
+    "page": 7
+   }
+  },
+  {
+   "sort_page": {
+    "page": 8
+   }
+  },
+  {
+   "sort_page": {
+    "page": 9
+   }
+  },
+  {
+   "sort_page": {
+    "page": 10
+   }
+  },
+  {
+   "sort_page": {
+    "page": 11
+   }
+  },
+  {
+   "sort_page": {
+    "page": 14
+   }
+  },
+  {
+   "sort_page": {
+    "page": 16
+   }
+  },
+  {
+   "sort_page": {
+    "page": 17
+   }
+  },
+  {
+   "sort_page": {
+    "page": 18
+   }
+  },
+  {
+   "sort_page": {
+    "page": 20
+   }
+  },
+  {
+   "sort_page": {
+    "page": 23
+   }
+  },
+  {
+   "sort_page": {
+    "page": 25
+   }
+  },
+  {
+   "sort_page": {
+    "page": 26
+   }
+  },
+  {
+   "sort_page": {
+    "page": 27
+   }
+  },
+  {
+   "sort_page": {
+    "page": 29
+   }
+  },
+  {
+   "sort_page": {
+    "page": 30
+   }
+  },
+  {
+   "sort_page": {
+    "page": 31
+   }
+  },
+  {
+   "sort_page": {
+    "page": 32
+   }
+  },
+  {
+   "move": "^Hand sanitizer bottles$",
+   "alt": true,
+   "after": "^Apollo supplies all sized",
+   "page": 9,
+   "target_level": "/Div"
+  },
+  {
+   "move": "^Waste Audits are conducted",
+   "level": "/Div",
+   "after": "^From 2015 to 2016 Apollo.s 3R",
+   "page": 18,
+   "target_level": "/Div"
+  },
+  {
+   "artifact": {
+    "text": "^\\s*(WATER|CHEMISTRY|PG\\. 21)\\s*$",
+    "page": 11
+   }
+  }
+ ],
+ "Sustainability Report Final May 12 2015": [
+  {
+   "sort_page": {
+    "page": 1
+   }
+  },
+  {
+   "sort_page": {
+    "page": 9
+   }
+  },
+  {
+   "sort_page": {
+    "page": 10
+   }
+  },
+  {
+   "sort_page": {
+    "page": 11
+   }
+  },
+  {
+   "sort_page": {
+    "page": 12
+   }
+  },
+  {
+   "sort_page": {
+    "page": 14
+   }
+  },
+  {
+   "sort_page": {
+    "page": 17
+   }
+  },
+  {
+   "sort_page": {
+    "page": 21
+   }
+  },
+  {
+   "sort_page": {
+    "page": 23
+   }
+  },
+  {
+   "sort_page": {
+    "page": 24
+   }
+  },
+  {
+   "sort_page": {
+    "page": 26
+   }
+  },
+  {
+   "sort_page": {
+    "page": 28
+   }
+  },
+  {
+   "sort_page": {
+    "page": 30
+   }
+  },
+  {
+   "sort_page": {
+    "page": 31
+   }
+  },
+  {
+   "alt": {
+    "fig": "^Baby shampoo and baby oil bottles$",
+    "page": 9,
+    "nth": 4,
+    "text": "Skin care products"
+   }
+  },
+  {
+   "alt": {
+    "fig": "^Baby shampoo and baby oil bottles$",
+    "page": 9,
+    "nth": 3,
+    "text": "Body wash bottles"
+   }
+  },
+  {
+   "alt": {
+    "fig": "^Baby shampoo and baby oil bottles$",
+    "page": 9,
+    "nth": 2,
+    "text": "Mouthwash bottle"
+   }
+  },
+  {
+   "alt": {
+    "fig": "^Hair care products$",
+    "page": 10,
+    "nth": 2,
+    "text": "Gift set with bath products"
+   }
+  },
+  {
+   "alt": {
+    "fig": "^Hair care products$",
+    "page": 10,
+    "nth": 1,
+    "text": "Liquid and foaming hand soaps"
+   }
+  },
+  {
+   "artifact": {
+    "fig": "^Apollo Health and Beauty Care Inc\\. logo$",
+    "page": 1,
+    "nth": 1
    }
   }
  ]

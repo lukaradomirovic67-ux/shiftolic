@@ -1,0 +1,430 @@
+{
+ "date": "2026-12-16",
+ "pass": 2,
+ "criterion": "WCAG 2.0 1.3.2 Meaningful Sequence, 1.1.1 Non-text Content (PDF)",
+ "why": "order.py got two new rules (figures as blocks: '[Alt]' with the drawn box; 'late': a block read after a block below it in the same column). Re-check of all 39 found the two Sustainability reports plus figure positions in 8 SDS/policy files, and an H1 that wrongly held section 1 content in published 45999 and 54646 (introduced by pass 1: the match landed on a Span inside the H1). While checking, also found: 2015 report pages 6-7 (pdf p9-10) gave 4 and 3 different product photos the same Alt (key was the shared round frame image), a decorative panel behind the cover logo tagged as a second logo, 2016 p11 white invisible labels (WATER/CHEMISTRY/PG. 21) tagged as text, two word-images 'Apollo' read after their sentence in SDS 55530, and a repeated footer UL logo tagged only on page 1 of the Rapidgel SDS.",
+ "method": "tools/pdftag/orderfix.py with orderfix-config.json (new ops: sort_page, alt, artifact by fig, split_inline). verify: pixels identical at 100 dpi on every page; content streams byte-identical except the pages with artifact/split_inline (only BDC/EMC changed); link OBJRs same (by page+rect); Title/Lang same; /P links valid; veraPDF PDF/UA-1 same failed rules before and after for all 26",
+ "published_check": {
+  "pdf_links_on_pages": 39,
+  "http_200": 39,
+  "fixed_files_md5_match": 26,
+  "order_py": "25 files 0 flags; Sustainability 2016: 2 flags checked by hand and kept (p10 infographic label/page pairs; p18 side column read after the main column, on purpose)"
+ },
+ "relinked": {
+  "msds-information": 17,
+  "compliance": 10,
+  "accessibility": 1,
+  "accessibility-policy": 1
+ },
+ "page_html_check": "msds-information, compliance, accessibility, accessibility-policy: published HTML identical to before except the PDF URLs",
+ "files": [
+  {
+   "name": "SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "old_asset": "6b22ee2459255b2363f1b45d",
+   "new_asset": "6b22fc519183a80d96a79c57",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc519183a80d96a79c57_SDS_SAM_52228_Skin_Relief_Lotion.pdf",
+   "md5": "401226263a8509d4d044d98783dc44b8",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 28 items after '14. TRANSPORT INFORMATION', 26 empty groups removed"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "old_asset": "6b22ee2434ebf0809495b8a9",
+   "new_asset": "6b22fc52037b2771fb56a983",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52037b2771fb56a983_SDS_SAM_45999_Antibacterial_Liquid_Hand_Soap.pdf",
+   "md5": "be479b7e7a69d1f8c80b6dc1cda5d88b",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 15 items after 'SECTION 1 -- IDENTIFICATION', 0 empty groups removed",
+    "move 'HMIS Rating Health 1 Inflammab' before 'SECTION 3 -- COMPOSITION/INFOR'",
+    "move '[GHS hazard pictogram: exclama' after 'GHS Label Element : Hazard pic'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "old_asset": "6b22ee2437964f908fa2fab9",
+   "new_asset": "6b22fc52037b2771fb56a993",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52037b2771fb56a993_SDS_SAM_54646_Antibacterial_Liquid_Hand_Soap.pdf",
+   "md5": "e5a0f13f26176c022589347b56c079c0",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 15 items after 'SECTION 1 -- IDENTIFICATION', 0 empty groups removed",
+    "move 'HMIS Rating Health 1 Inflammab' before 'SECTION 3 -- COMPOSITION/INFOR'",
+    "move '[GHS hazard pictogram: exclama' after 'GHS Label Element : Hazard pic'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "old_asset": "6b22ee25bc1ca4d6e422e1b7",
+   "new_asset": "6b22fc52f0980118fdab66ff",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52f0980118fdab66ff_SDS_SAM_54075_Hand_Sanitizer.pdf",
+   "md5": "9591f115c91b57211d803cfbdeadaf94",
+   "cdn_md5_match": true,
+   "ops": [
+    "rows 2 items under /Document",
+    "move '[Apollo Health and Beauty Care' before 'SAFETY DATA SHEET Issue Date- '"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "old_asset": "6b22ee259bf80d45a276e61f",
+   "new_asset": "6b22fc52d94b58128ee0ddf9",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52d94b58128ee0ddf9_SDS_SAM_55790_Itchy_Scalp_Care_Anti_Dandruff_Shampoo.pdf",
+   "md5": "4c20789aaac255e36a6b36cfe1e90849",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 15 items after 'SECTION 1 -- IDENTIFICATION', 0 empty groups removed",
+    "move 'HMIS Rating Health 1 Inflammab' before 'SECTION 3 -- COMPOSITION/INFOR'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "old_asset": "6b22ee2503fb65d6da1a4c97",
+   "new_asset": "6b22fc52ec5ef7bdc9114e4d",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc52ec5ef7bdc9114e4d_SDS_SAM_55530_Anti_Dandruff_Shampoo.pdf",
+   "md5": "ebecbb49c1a3275671318d204f743e59",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 15 items after 'SECTION 1 -- IDENTIFICATION', 0 empty groups removed",
+    "move 'HMIS Rating Health 1 Inflammab' before 'SECTION 3 -- COMPOSITION/INFOR'",
+    "move '[GHS hazard pictogram: exclama' after 'GHS Label Element : Hazard pic'",
+    "split_inline 'Apollo' into /P after 'mplied, is made by  '",
+    "split_inline 'Apollo' into /P after 'e product nor does  '"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:[3] mcids-removed:- added:[(3, 49), (3, 50)] objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf",
+   "old_asset": "6b1f00b9b4379c287c39d580",
+   "new_asset": "6b22fc5245f32f49d43ea79c",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc5245f32f49d43ea79c_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer%20Service%20%26%20IASR%20Standard.pdf",
+   "md5": "78c8939057a29b1e48a0c399d0f510a4",
+   "cdn_md5_match": true,
+   "ops": [
+    "move '[Apollo Health and Beauty Care' before 'Accessibility for Persons with'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "old_asset": "6b22ee25fc661b339e6e0061",
+   "new_asset": "6b22fc523312d01731775b99",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc523312d01731775b99_SDS_SAM_51211_Clean_and_Clear_Deep_Cleaning_Astringent.pdf",
+   "md5": "58cdf41f2799bea87719918b43d0df24",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Clean and ' after '1 – PRODUCT AND COMPANY IDENTI'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SAM_49435_49431_49428_Hand sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "old_asset": "6b22ee25fc661b339e6e006f",
+   "new_asset": "6b22fc537a56ba3663573632",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc537a56ba3663573632_SAM_49435_49431_49428_Hand%20sanitizer_Ethyl_Alcohol_IPA.pdf",
+   "md5": "e301f0a973c945c559925aab0467e3d0",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 19 items after '5. FIRE-FIGHTING MEASURES', 20 empty groups removed"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 20000 Hand Sanitizer.pdf",
+   "old_asset": "6b22ee3b5c04181d7095fd07",
+   "new_asset": "6b22fc53c9db787ec8fc1a4f",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc53c9db787ec8fc1a4f_SDS%20-%20SAM%2020000%20Hand%20Sanitizer.pdf",
+   "md5": "1e6816198b228150797ec31eca0b6c46",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Hand Sanit' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Hand Sanit'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 29743 Hand Sanitizer-Vitamin E.pdf",
+   "old_asset": "6b22ee3c7db2e30cac87d820",
+   "new_asset": "6b22fc53b4276b56fcdc7153",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc53b4276b56fcdc7153_SDS%20-%20SAM%2029743%20Hand%20Sanitizer-Vitamin%20E.pdf",
+   "md5": "82689fc472f2a2322dbc9eb5ed861835",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Hand Sanit' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Hand Sanit'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SAM 49506 Foaming Hand sanitizer.pdf",
+   "old_asset": "6b22ee3c9971fbf41b91e623",
+   "new_asset": "6b22fc5345f32f49d43ea880",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc5345f32f49d43ea880_SAM%2049506%20Foaming%20Hand%20sanitizer.pdf",
+   "md5": "7346327dbcaabe6477784620ed13cb49",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 21 items after '5. FIRE-FIGHTING MEASURES', 17 empty groups removed"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SAM 48986 and 49115 Vit E Hand sanitizer.pdf",
+   "old_asset": "6b22ee3ceaaef88df2a336b7",
+   "new_asset": "6b22fc53650cf63c8187a959",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc53650cf63c8187a959_SAM%2048986%20and%2049115%20Vit%20E%20Hand%20sanitizer.pdf",
+   "md5": "a1f41c38c4ef4bd13cd802f48036be1d",
+   "cdn_md5_match": true,
+   "ops": [
+    "table 3x2",
+    "move '[GHS hazard pictogram: flame (' before 'Signal Word:'",
+    "move '[NFPA 704 hazard diamond: heal' after 'NFPA fire hazard : 3 - Liquids'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 29744  Hand Sanitizer - Aloe.pdf",
+   "old_asset": "6b22ee3df92a638c72554606",
+   "new_asset": "6b22fc6f650cf63c8187b3e8",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6f650cf63c8187b3e8_SDS%20-%20SAM%2029744%20%20Hand%20Sanitizer%20-%20Aloe.pdf",
+   "md5": "58da6bbec931102173d3d806f6b35faa",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Hand Sanit' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Hand Sanit'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38028 Advanced Hand Sanitizer.pdf",
+   "old_asset": "6b22ee3d03f0a8384eeaf8e8",
+   "new_asset": "6b22fc6f5cd85e9843c5aa2a",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6f5cd85e9843c5aa2a_SDS%20-%20SAM%2038028%20Advanced%20Hand%20Sanitizer.pdf",
+   "md5": "9be949871855187b717218c059988dde",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Hand Sanit' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Hand Sanit'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38428 Advanced Aloe Hand Sanitizer.pdf",
+   "old_asset": "6b22ee3d03f0a8384eeaf8ff",
+   "new_asset": "6b22fc6fdc3aa28693277b2a",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6fdc3aa28693277b2a_SDS%20-%20SAM%2038428%20Advanced%20Aloe%20Hand%20Sanitizer.pdf",
+   "md5": "76546ea265ece72fd7118efef9fc6297",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Aloe Hand ' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Aloe Hand '"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 39010 White Tea AB Liquid Hand Soap.pdf",
+   "old_asset": "6b22ee3e60c277b296ec6c7a",
+   "new_asset": "6b22fc6f415c882c0e312f3d",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6f415c882c0e312f3d_SDS%20-%20SAM%2039010%20White%20Tea%20AB%20Liquid%20Hand%20Soap.pdf",
+   "md5": "262924759221346e2ba057e0180c721a",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: White Tea ' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: White Tea '"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38723 Antibacterial Liquid Hand Soap-Moisturizers.pdf",
+   "old_asset": "6b22ee5237964f908fa30598",
+   "new_asset": "6b22fc6f6551d5659a8ebb8a",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6f6551d5659a8ebb8a_SDS%20-%20SAM%2038723%20Antibacterial%20Liquid%20Hand%20Soap-Moisturizers.pdf",
+   "md5": "d52e613b867649991496939be334ebaa",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Antibacter' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Antibacter'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38849 Antibacterial Moisturizing Body Wash.pdf",
+   "old_asset": "6b22ee524f8ffd8c5b43e2e2",
+   "new_asset": "6b22fc6f9183a80d96a7aa03",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6f9183a80d96a7aa03_SDS%20-%20SAM%2038849%20Antibacterial%20Moisturizing%20Body%20Wash.pdf",
+   "md5": "1d622eed39a1ab09c73d7d29a0f55d01",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Antibacter' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Antibacter'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38840 Spring Water AB Hand Soap.pdf",
+   "old_asset": "6b22ee52a80f9cfaea7660e7",
+   "new_asset": "6b22fc6f886a8aefaf3a4f7d",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6f886a8aefaf3a4f7d_SDS%20-%20SAM%2038840%20Spring%20Water%20AB%20Hand%20Soap.pdf",
+   "md5": "e92c2fe2700674fffc01a475d4dc8fae",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Spring Wat' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Spring Wat'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS- SAM 46034- Antibacterial Hand Soap - Spring Fresh.pdf",
+   "old_asset": "6b22ee52db51caa4215d3868",
+   "new_asset": "6b22fc6fd94b58128ee0ea95",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc6fd94b58128ee0ea95_SDS-%20SAM%2046034-%20Antibacterial%20Hand%20Soap%20-%20Spring%20Fresh.pdf",
+   "md5": "6e3282757ae58146bde56a60cdfd76c4",
+   "cdn_md5_match": true,
+   "ops": [
+    "flatten 16 items after '7. HANDLING AND STORAGE', 7 empty groups removed",
+    "flatten 17 items after '10. STABILITY AND REACTIVITY', 18 empty groups removed",
+    "inline 'Apollo' into /P after 'nor does\\\\s*$'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38892 Spring Fresh Foaming Hand Soap.pdf",
+   "old_asset": "6b22ee526b1ae69848a9ebbf",
+   "new_asset": "6b22fc70f0980118fdab743c",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc70f0980118fdab743c_SDS%20-%20SAM%2038892%20Spring%20Fresh%20Foaming%20Hand%20Soap.pdf",
+   "md5": "d0f89416ed00d4923dfbf825d79f1b5e",
+   "cdn_md5_match": true,
+   "ops": [
+    "move 'Product Identifier: Spring Fre' after '1 – PRODUCT AND COMPANY IDENTI'",
+    "move '' after 'Product Identifier: Spring Fre'"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:True meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel.pdf",
+   "old_asset": "6b22ee526b1ae69848a9ebce",
+   "new_asset": "6b22fc7092d8ceeae655405d",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc7092d8ceeae655405d_SDS%20-%20SAM%2048774_48776_48833_Hand%20Sanitizer_Rapidgel.pdf",
+   "md5": "5699b85284c5f0d4bca365b05492ad9f",
+   "cdn_md5_match": true,
+   "ops": [
+    "rows 2 items under /Part",
+    "move '[UL logo]' before 'The supplier identified below '",
+    "artifact 1 x '^UL logo$' on p1"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:[1] mcids-removed:[(1, 0)] added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "SDS - SAM 38428 Hand Sanitizer - Aloe Rev 2.pdf",
+   "old_asset": "6b22ee53a34e324f5872d09f",
+   "new_asset": "6b22fc708896df78bf544e6b",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc708896df78bf544e6b_SDS%20-%20SAM%2038428%20Hand%20Sanitizer%20-%20Aloe%20Rev%202.pdf",
+   "md5": "49930c6526831f2377a1ac5f8b3e6f26",
+   "cdn_md5_match": true,
+   "ops": [
+    "Rev 2 flatten 19 items after '5. FIRE-FIGHTING MEASURES', 20 empty groups removed"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:none mcids-removed:- added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "Sustainability Report 2016.pdf",
+   "old_asset": "6b21c7d9cc668b06b12941e2",
+   "new_asset": "6b22fc707f4d6dcbd1515a61",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc707f4d6dcbd1515a61_Sustainability%20Report%202016.pdf",
+   "md5": "a217e139e484241dc79c2fef2044c5e5",
+   "cdn_md5_match": true,
+   "ops": [
+    "sort_page 1: 1 groups reordered",
+    "sort_page 2: 1 groups reordered",
+    "sort_page 3: 1 groups reordered",
+    "sort_page 4: 1 groups reordered",
+    "sort_page 5: 1 groups reordered",
+    "sort_page 7: 1 groups reordered",
+    "sort_page 8: 1 groups reordered",
+    "sort_page 9: 1 groups reordered",
+    "sort_page 10: 1 groups reordered",
+    "sort_page 11: 1 groups reordered",
+    "sort_page 14: 2 groups reordered",
+    "sort_page 16: 1 groups reordered",
+    "sort_page 17: 1 groups reordered",
+    "sort_page 18: 1 groups reordered",
+    "sort_page 20: 2 groups reordered",
+    "sort_page 23: 1 groups reordered",
+    "sort_page 25: 1 groups reordered",
+    "sort_page 26: 1 groups reordered",
+    "sort_page 27: 1 groups reordered",
+    "sort_page 29: 2 groups reordered",
+    "sort_page 30: 1 groups reordered",
+    "sort_page 31: 2 groups reordered",
+    "sort_page 32: 2 groups reordered",
+    "move '[Hand sanitizer bottles]' after 'Hand Sanitizers Apollo supplie'",
+    "move 'Waste Audits are conducted ann' after 'Apollo’s current Reduce, Reuse'",
+    "artifact 4 x '^\\\\s*(WATER|CHEMISTRY|PG\\\\. 21)\\\\s*$' on p11"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:[11] mcids-removed:[(11, 26), (11, 27), (11, 30), (11, 31)] added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  },
+  {
+   "name": "Sustainability Report Final May 12 2015.pdf",
+   "old_asset": "6b21c7d9f0f48bc6208a1393",
+   "new_asset": "6b22fc700a961acc3190f456",
+   "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b22fc700a961acc3190f456_Sustainability%20Report%20Final%20May%2012%202015.pdf",
+   "md5": "3550515d19b175277d582ad0d83ebf07",
+   "cdn_md5_match": true,
+   "ops": [
+    "12 2015 sort_page 1: 1 groups reordered",
+    "sort_page 9: 1 groups reordered",
+    "sort_page 10: 1 groups reordered",
+    "sort_page 11: 1 groups reordered",
+    "sort_page 12: 1 groups reordered",
+    "sort_page 14: 1 groups reordered",
+    "sort_page 17: 1 groups reordered",
+    "sort_page 21: 1 groups reordered",
+    "sort_page 23: 1 groups reordered",
+    "sort_page 24: 1 groups reordered",
+    "sort_page 26: 1 groups reordered",
+    "sort_page 28: 1 groups reordered",
+    "sort_page 30: 1 groups reordered",
+    "sort_page 31: 1 groups reordered",
+    "alt p9 'Baby shampoo and baby oil' -> 'Skin care products'",
+    "alt p9 'Baby shampoo and baby oil' -> 'Body wash bottles'",
+    "alt p9 'Baby shampoo and baby oil' -> 'Mouthwash bottle'",
+    "alt p10 'Hair care products' -> 'Gift set with bath products'",
+    "alt p10 'Hair care products' -> 'Liquid and foaming hand soaps'",
+    "artifact 1 x '^Apollo Health and Beauty Care Inc\\\\. logo$' on p1"
+   ],
+   "verify": "pixels-diff:none contents-diff-pages:[1] mcids-removed:[(1, 25)] added:- objr:False meta:True badP:0",
+   "verapdf_same_as_before": true
+  }
+ ]
+}

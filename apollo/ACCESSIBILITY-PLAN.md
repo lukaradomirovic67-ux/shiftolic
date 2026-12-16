@@ -38,9 +38,10 @@ Sajt: apollo-corp-v2.webflow.io · Rok za AODA: 31. 12. 2026 · Plan napisan: 13
 | Footer "@ 2026" | Vidljivo ostaje "@"; čitač ekrana čuje "Copyright 2026" (skriven tekst) | Footer komponenta |
 | Tabele u 21 PDF-u (15. 12.) | Zaglavlja kolona i redova (TH, Scope) u tabelama podataka; okviri, tabele od jedne kolone i raspored strana u novijem SDS šablonu čitaju se kao tekst; prazni redovi su artefakti. 0 tabela bez zaglavlja, piksel-identično, veraPDF bez novih nalaza; 24 linka prebačena | `tools/pdftag/tblfix.py`, `qa/wcag/pdf-vera-tables-2026-12-15.json` |
 | Redosled čitanja u 23 PDF-a (16. 12.) | Oznake premeštene da prate izgled strane (okvir sekcije 1, parovi naziv/vrednost, sekcije po kolonama, tabela u SAM 48986). Piksel-identično, veraPDF isti; 24 linka prebačena; 37/39 PDF-ova bez skokova. **Otvoreno:** Sustainability 2016 i 2015 | `tools/pdftag/order.py`, `orderfix.py`, `qa/wcag/pdf-reading-order-2026-12-16.json` |
+| Redosled i opisi slika, drugi prolaz (16. 12.) | Sustainability 2016 i 2015 složeni po izgledu strana; položaj logoa i piktograma u 9 fajlova; ispravljen H1 koji je u 45999 i 54646 sadržao sekciju 1 (greška iz prvog prolaza); 5 pogrešnih opisa fotografija u izveštaju 2015; nevidljivi beli natpisi i ukrasna podloga su artefakti; "Apollo" slike u rečenici (55530). Piksel-identično, veraPDF isti; 29 linkova prebačeno; 39/39 bez skokova (2016: 2 ručno proverene oznake) | `qa/wcag/pdf-reading-order-2026-12-16-pass2.json` |
 | VoiceOver na iPhone-u (15. 12.) | Slajder više ne izgovara "current item" na svaku promenu (tačkice imaju `aria-current` samo dok slajder stoji); crta između donjih linkova u futeru se ne čita (CSS alt tekst). Piksel-isto, axe bez novih nalaza | `qa/wcag/voiceover-fixes-2026-12-15.json`, `qa/tools/hero-current.js` |
 
-Stari PDF asseti: 39 obrisano 15. 12. uz potvrdu (nigde linkovani). Još nelinkovano u Webflow Assets: 21 verzija zamenjena 15. 12. i 23 zamenjene 16. 12.; brišu se samo uz potvrdu.
+Stari PDF asseti: 39 obrisano 15. 12. uz potvrdu (nigde linkovani). Još nelinkovano u Webflow Assets: 21 verzija zamenjena 15. 12., 23 zamenjene 16. 12. i 26 zamenjenih 16. 12. u drugom prolazu; brišu se samo uz potvrdu.
 
 ## 2. Plan rada
 
@@ -98,7 +99,7 @@ Već postoji na /accessibility: kontakt, "Accessibility Feedback" i "Accessible 
 | 8 | `lang="en"` u statičnom HTML-u (bez JS) | curl | svih 27 |
 | 9 | PDF: svih 39 kroz veraPDF PDF/UA-1 | `vera.sh -f ua1` | samo fontovi i PDF/UA oznaka |
 | 10 | PDF: piksel-identično originalu, 0 neoznačenog sadržaja | `tools/pdftag/check.py` | svih 39 |
-| 10a | PDF: redosled čitanja prati izgled strane (dodato 16. 12. posle nalaza iz ručnog testa; `check.py` ovo nije merio) | `tools/pdftag/order.py` | 0 skokova; sada 37/39, otvoreni Sustainability 2016 i 2015 |
+| 10a | PDF: redosled čitanja prati izgled strane (dodato 16. 12. posle nalaza iz ručnog testa; `check.py` ovo nije merio) | `tools/pdftag/order.py` | 0 skokova; 39/39 (Sustainability 2016: 2 ručno proverene oznake, namerne) |
 | 11 | Svaki PDF link na sajtu vodi na popravljenu verziju (md5) + 301 sa starih adresa | curl + `tools/check-redirects.py` | 39/39 |
 | 12 | Baneri: piksel-poređenje sa originalom | `qa/tools/pxcmp.js` | vizuelno isto, tekst je pravi tekst |
 
