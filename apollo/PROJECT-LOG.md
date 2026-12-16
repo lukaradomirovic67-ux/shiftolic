@@ -382,4 +382,4 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Upload i linkovi | 35 novih asseta (ista imena), md5 na CDN-u = lokalni. 36 linkova prebačeno: MSDS 22 (SAM 46034 dva puta, kao original), Compliance 14; tip linka, `target`, `rel`, `aria-label` isti. Posle objave svih 27 strana isto kao pre osim 35 ID-jeva; nijedan stari ID nije ostao. 39/39 PDF linkova 200; 37 PDF ciljeva u `build/redirects-301.csv` ažurirano i vraća 200. `build/assets.json`: `content_order`, `replaces` |
 | Zapis | `qa/wcag/pdf-content-order-2026-12-16.json` |
 | Brisanje starih PDF-ova | Uz potvrdu vlasnika obrisano 35 zamenjenih PDF asseta. Pre brisanja: 142 asseta, 74 PDF-a (39 linkovano + 35 starih); stari ID-jevi nisu ni na jednoj od 27 objavljenih strana, ni u `build/redirects-301.csv`, ni u kodu sajta (`build/webflow`), ni u checklisti. Posle: 107 asseta, 39 PDF-ova; 27 strana isto, 39/39 PDF linkova 200 sa tačnim md5 |
-| Čeka | Ručna potvrda na iPhone-u (36.8–36.9) |
+| iPhone potvrda | QA 36.8–36.9 OK: VoiceOver u SDS SAM 55790 posle "SECTION 1 -- IDENTIFICATION" odmah čita "Name of the product:" i ostatak sekcije 1 |
