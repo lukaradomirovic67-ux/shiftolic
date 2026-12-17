@@ -431,5 +431,6 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | 12. Baneri | Desktop isti; ispod 992 px promenjeni objavom u 21:34 (vidi prvi red) |
 | Memo 1 (WCAG lista) | Slike, tastatura, naslovi, kontrast, linkovi, PDF, naslovi strana, čitač ekrana, zum, tabele, treptanje, jezik: ispunjeno. Forme i video: nema ih na sajtu |
 | Memo 2–8 | Accessibility strana, Accessible Formats, kontakt blok, Feedback, PDF-ovi, Careers "Accommodation during Recruitment": ispunjeno. Otvoreno: Multi-Year Plan 2026–2031 (strana i PDF su i dalje 2013–2018), politika HRS 014 2022, potvrda adrese accessibility@ (sve od klijenta). Memo 9 (izveštaj 31. 12.) radi klijent |
-| WCAG 2.0 A/AA | 26 ispunjeno, 12 nije primenljivo, 0 neispunjeno (1.2.x, 1.4.2, 2.2.1, 3.1.2, 3.2.2, 3.3.x nisu primenljivi) |
+| WCAG 2.0 A/AA | 26 ispunjeno, 12 nije primenljivo, 0 neispunjeno (1.2.x, 1.4.2, 2.2.1, 3.2.2, 3.3.x nisu primenljivi; 3.1.2 ispunjeno, kao u tabeli revizije) |
 | Zapis | `qa/wcag/complete-qa-2026-12-17.json` |
+| Izveštaj | Claude Doc "Apollo Corp v2: pristupačnost, šta je urađeno (WCAG 2.0 AA / AODA)" (17. 12.): urađeno na sajtu, PDF-ovi, memo stavka po stavka, 38 WCAG kriterijuma, testovi, otvorene stavke |
