@@ -383,3 +383,13 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Zapis | `qa/wcag/pdf-content-order-2026-12-16.json` |
 | Brisanje starih PDF-ova | Uz potvrdu vlasnika obrisano 35 zamenjenih PDF asseta. Pre brisanja: 142 asseta, 74 PDF-a (39 linkovano + 35 starih); stari ID-jevi nisu ni na jednoj od 27 objavljenih strana, ni u `build/redirects-301.csv`, ni u kodu sajta (`build/webflow`), ni u checklisti. Posle: 107 asseta, 39 PDF-ova; 27 strana isto, 39/39 PDF linkova 200 sa tačnim md5 |
 | iPhone potvrda | QA 36.8–36.9 OK: VoiceOver u SDS SAM 55790 posle "SECTION 1 -- IDENTIFICATION" odmah čita "Name of the product:" i ostatak sekcije 1 |
+
+## Izmene 17. 12. 2026 (zahtev klijenta: Login bez linka)
+
+| Izmena | Detalji |
+|---|---|
+| Zahtev | Robert Spano (e-mail): "please remove this link on the login – keep the text disable the link" |
+| Header (Navbar komponenta) | Link `.sub-nav-link.login` (http://dev.icon1.net/apollobenefit/login.aspx, `target=_blank`, sr-only "(opens in a new tab)") zamenjen sa `<span class="sub-nav-text">Login</span>`; nova klasa `.sub-nav-text` (boja #c62127, bez hover stanja). Klasa `login` ostaje jer je koristi i Compliance |
+| Footer (Footer komponenta) | Link `.ft-sub-link.is-login` zamenjen sa `<span class="ft-sub-text">Login</span>`; nova klasa `.ft-sub-text` (#c62127). Skripta `footertargetsize` gleda `.ft-sub-item`, pa radi isto |
+| Provera | Posle objave: header i footer na Home, Compliance i Privacy na 1920/1280/991/768/600/375 px, 36/36 snimaka 0 piksela razlike; pozicija i boja reči "Login" iste. Na hover ostaje crven (nema promene boje), kursor običan; nijedan Login link nije ostao, Tab ga preskače. axe WCAG 2.0: 0 grešaka (3 strane × 2 širine) |
+| Fajlovi | `build/webflow/navbar.html`, `build/webflow/navbar.css`, `tools/mk-manual-checklist.py` (stavka gornjeg reda menija) |

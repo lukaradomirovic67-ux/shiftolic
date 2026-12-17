@@ -15,6 +15,7 @@
 .sub-nav-link:hover { color: #004c8f; }
 .sub-nav-link.login { color: #c62127; }
 .sub-nav-link.login:hover { color: #004c8f; }
+.sub-nav-text { color: #c62127; }
 .main-nav { margin-top: 10px; margin-right: -15px; }
 .menu-toggle { display: none; }
 .menu-links { display: flex; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; list-style-type: none; }
