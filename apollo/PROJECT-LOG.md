@@ -412,3 +412,24 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Contact Us sive linije (17. 12.) | Po odluci korisnika "Telephone" i "Email" #9d9d9d → #767676 (combo `is-contact-t1/-t2`), objavljeno; izmereno na baneru 4.54:1, položaj teksta nepromenjen |
 | Stari Animal Testing (nalaz 17. 12.) | (1) Na vrhu `animal-testing.html` pre `<!doctype html>` stoji zalutali tekst "COVID-19 Hand Sanitizer" (jedina od 23 strane): prikazuje se kao običan tekst iznad headera i prebacuje stranu u quirks mode. Nismo ga preneli. (2) Jssor slajder na toj strani baca grešku "Navigator item prototype not defined", pa se baner ne smanjuje: uvek 1920×400 px, strana široka 1920 px (skrol u stranu na svakom ekranu < 1920); na telefonu se vidi prazan beli blok bez teksta, a ista greška zaustavi i mobilni MENU (nema ga samo na ovoj strani). Novi sajt: baner se smanjuje kao na svim ostalim stranama, MENU radi. Pregled `qa/animal-testing-stari-novi.jpg`. Odluka korisnika 17. 12.: ostaje kako je (baner se smanjuje, MENU radi); greške starog sajta se ne kopiraju |
 
+
+## Kompletan QA 17. 12. 2026 (memo konsultanta + WCAG 2.0 AA, staging)
+
+| Stavka | Rezultat |
+|---|---|
+| Nalaz: objava 21:34 UTC | Sajt je objavljen 17. 12. u 21:34 UTC (22:34 po beogradskom vremenu) sa izmenama iz Designera koje nisu iz ovog projekta (naša poslednja objava ~20:10 UTC). (1) Login je u headeru i footeru ponovo link (dev.icon1.net, nova kartica). Klijent je tražio običan tekst (vidi gore). Header izgleda isto u oba slučaja. (2) Footer Accessibility: 3 nova linka (Accessible Formats & Communication Supports, Accessibility Feedback, Recruitment Accommodation), sada tačno kao struktura iz memoa; ciljevi imaju id. Footer je viši ispod 992 px (+144 px na 600). (3) Baneri do 991 px: novo pravilo `.ban-t {position:static}` i veličine u rem, pa je tekst ispod slike, veći, a na slici se vide blagi tragovi uklonjenog teksta. Desktop (≥992 px) je isti kao `build/webflow/banners.css`. (4) Multi-Year plan: podnaslov p → h2; Offices: imena firmi p → h3. Ništa nije vraćeno, čeka se odluka korisnika. Slike: `qa/footer-promena-2134.jpg`, `qa/baneri-tablet-telefon-2134.jpg` |
+| 1. axe WCAG 2.0 | 54 provere (27 × 1280/375): 0 grešaka |
+| 2. axe 2.1/2.2 + best practice | Samo poznato: `region` (Webflow bedž), `target-size` tačkice slajdera na Home (samo 2.2) |
+| 3. Tastatura | 27/27: skip link prvi i vodi na main, fokus vidljiv na svakom koraku, bez zamki, padajući meniji Enter/Esc, mobilni meni i Esc. +3 koraka po strani zbog novih linkova u footeru, svi sa okvirom fokusa |
+| 4. Kontrast | axe 0 grešaka. Desktop baneri isti kao u testu od 17. 12. (Contact linije 4.54:1). Novi tekst banera na belom ispod 992 px: podnaslovi 5.25–20.75:1, naslovi su veliki tekst (45–58 px), najniže 3.77:1 (Contact Us), granica 3:1 |
+| 5. Zum 200% i 320 px | 27/27 bez horizontalnog skrola; 1 H1, 1 main, lang en, 0 slika bez alt-a |
+| 6. Razmak teksta 1.4.12 (samo WCAG 2.1) | 320: 26/27, 1280: 22/27; tekst banera izlazi iz banera na 6 mesta. Nije deo WCAG 2.0 AA / AODA |
+| 7. html-validate | 0 grešaka. Preset a11y prijavljuje samo namerno `role="list"` na listama menija (zbog VoiceOver-a) |
+| 8. Statički HTML | lang en 27/27; 27 jedinstvenih naslova; 140 slika (0 bez alt-a, 14 dekorativnih `alt=""`); 1718 linkova (0 praznih, 0 nejasnih, svih 97 za novu karticu najavljeno); 1 H1 po strani, 0 preskočenih nivoa; 0 dupliranih id; nema formi, videa, zvuka, treptanja ni meta refresh; 1 iframe (mapa, ima title) |
+| 9–10b. PDF | 39/39 živih PDF-ova bajt-po-bajt isti kao provereni 16. 12.; veraPDF samo poznate 5-1 i 7.21.4.1-1 (klijentovi fajlovi); redosled čitanja: 38 bez napomena, Sustainability 2016 dve prihvaćene; tabele 39/39 bez problema |
+| 11. Linkovi | 39 PDF linkova 200 i svi su trenutni asseti iz `build/assets.json`; 27/27 internih strana 200; 31/31 sidara postoji; 62 cilja 301 liste vraćaju 200 |
+| 12. Baneri | Desktop isti; ispod 992 px promenjeni objavom u 21:34 (vidi prvi red) |
+| Memo 1 (WCAG lista) | Slike, tastatura, naslovi, kontrast, linkovi, PDF, naslovi strana, čitač ekrana, zum, tabele, treptanje, jezik: ispunjeno. Forme i video: nema ih na sajtu |
+| Memo 2–8 | Accessibility strana, Accessible Formats, kontakt blok, Feedback, PDF-ovi, Careers "Accommodation during Recruitment": ispunjeno. Otvoreno: Multi-Year Plan 2026–2031 (strana i PDF su i dalje 2013–2018), politika HRS 014 2022, potvrda adrese accessibility@ (sve od klijenta). Memo 9 (izveštaj 31. 12.) radi klijent |
+| WCAG 2.0 A/AA | 26 ispunjeno, 12 nije primenljivo, 0 neispunjeno (1.2.x, 1.4.2, 2.2.1, 3.1.2, 3.2.2, 3.3.x nisu primenljivi) |
+| Zapis | `qa/wcag/complete-qa-2026-12-17.json` |
