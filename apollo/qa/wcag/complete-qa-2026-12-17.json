@@ -10,7 +10,7 @@
    "Banners at <=991 px: new media rule .ban-t {position:static; white-space:normal} and rem font sizes; the text now sits below the image instead of on it, larger, and faint traces of the removed text show on the image. Desktop (>=992 px) banner CSS identical to build/webflow/banners.css (235 properties). qa/baneri-tablet-telefon-2134.jpg",
    "Multi-Year plan: '2013-2018 Multi Year Accessibility Plan' p -> h2. Offices & Locations: the two company names p -> h3."
   ],
-  "status": "kept: the user decided on 17 Dec to leave all 21:34 changes as they are (Login link, 3 footer links, banners below 992 px, headings)"
+  "status": "kept, except Login: the user decided on 17 Dec to keep the 3 footer links, banners below 992 px and headings; Login was then changed back to plain text at the user's request (published ~22:25 UTC, see login_reverted)"
  },
  "automated": {
   "1_axe_wcag20": {
@@ -171,5 +171,17 @@
   "Multi-Year Plan 2026-2031 (client)",
   "HRS 014 2022 policy (client)",
   "accessibility@ mailbox confirmation (client)"
- ]
+ ],
+ "login_reverted": {
+  "when": "2026-12-17 ~22:25 UTC",
+  "request": "user: \"Vrati Login kao tekst\"",
+  "change": "Navbar: span.sub-nav-text \"Login\"; Footer: span.ft-sub-text \"Login\"; both #c62127; Link elements to http://dev.icon1.net/apollobenefit/login.aspx removed. Other 21:34 changes kept.",
+  "checks": {
+   "icon1_links_on_staging": 0,
+   "pixels": "36/36 header+footer element shots (Home, Compliance, Privacy x 1920/1280/991/768/600/375) identical to the link state",
+   "hover": "stays rgb(198,33,39), cursor auto",
+   "keyboard": "27/27 pass; Login never focused; tab stops -2 per page (Offices -1: walk stops at the map iframe, google.com blocked here)",
+   "axe_wcag20": "54/54 runs, 0 violations"
+  }
+ }
 }
