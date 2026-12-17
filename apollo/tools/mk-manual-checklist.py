@@ -58,7 +58,7 @@ COMMON = [
     ("Skip link", "Otvori bilo koju stranu, klikni u adresnu traku i pritisni Tab jednom.",
      "Gore levo se pojavi \"Skip to main content\". Posle Enter pa Tab fokus je u sadržaju strane, ne u meniju.", "2.4.1"),
     ("Gornji red menija (Home, Privacy, Careers, Compliance, Login)", "Tab kroz ceo red.",
-     "Svaki link ima vidljiv plavi okvir. Login je običan tekst (zahtev klijenta 17. 12. 2026): Tab ga preskače, čitač ga čita kao tekst.", "2.4.7, 2.4.4"),
+     "Svaki link ima vidljiv plavi okvir. Login je link koji se otvara u novoj kartici; čitač kaže „opens in a new tab“.", "2.4.7, 2.4.4"),
     ("Meni Products", "Tab do linka Products, pa još jedan Tab do malog dugmeta pored njega (čitač kaže \"Products submenu\"). Enter ili Space.",
      "Podmeni se otvori i čitač kaže \"expanded\" (prošireno). Tab ide kroz 9 stavki. Esc zatvara podmeni i fokus se vraća na dugme. "
      "Enter na samom linku Products otvara stranu Products (tako i treba).", "2.1.1, 4.1.2"),

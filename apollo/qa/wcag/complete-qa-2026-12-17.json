@@ -10,29 +10,111 @@
    "Banners at <=991 px: new media rule .ban-t {position:static; white-space:normal} and rem font sizes; the text now sits below the image instead of on it, larger, and faint traces of the removed text show on the image. Desktop (>=992 px) banner CSS identical to build/webflow/banners.css (235 properties). qa/baneri-tablet-telefon-2134.jpg",
    "Multi-Year plan: '2013-2018 Multi Year Accessibility Plan' p -> h2. Offices & Locations: the two company names p -> h3."
   ],
-  "status": "not reverted; waiting for the user's decision"
+  "status": "kept: the user decided on 17 Dec to leave all 21:34 changes as they are (Login link, 3 footer links, banners below 992 px, headings)"
  },
  "automated": {
-  "1_axe_wcag20": {"runs": 54, "violations": 0, "result": "pass"},
-  "2_axe_21_22_best_practice": {"runs": 54, "violations": {"region": "54 (Webflow staging badge, gone with a Site plan)", "target-size": "2 (Home hero dots, WCAG 2.2 only, known)"}, "result": "pass (WCAG 2.0)"},
-  "3_keyboard": {"pages": 27, "skip_link_first_and_to_main": "27/27", "focus_ring_every_stop": "27/27", "invisible_stops": 0, "traps": 0, "dropdowns_enter_esc": "27/27", "mobile_menu_and_esc": "27/27", "note": "+3 tab stops per page = the 3 new footer links, each with a ring. Offices & Locations walk stops at the Google map iframe because google.com is blocked in the test sandbox (same as 16 Dec; checked by hand on iPhone).", "result": "pass"},
-  "4_contrast": {"axe": "0 violations", "banners_desktop": "unchanged CSS; measured on 17 Dec, Contact lines #767676 4.54:1", "banners_below_992_on_white": "subtitles 5.25-20.75:1; headings are large text (45-58 px), lowest 3.77:1 (Contact Us #0d8ad0) >= 3:1", "new_footer_links": "same class .ft-link as the other footer links", "result": "pass"},
-  "5_zoom_200_and_320": {"pages": 27, "horizontal_scroll_640_320": 0, "h1_one_per_page": "27/27", "img_without_alt": 0, "main": "27/27", "lang_en": "27/27", "result": "pass"},
-  "6_text_spacing_1_4_12_wcag21": {"result": "320: 26/27, 1280: 22/27", "clipped": "banner text inside .hero-slides on Home, About, Compliance, R&D, Offices (1280) and Nutraceuticals (320)", "note": "WCAG 2.1 only, not part of WCAG 2.0 AA / AODA"},
-  "7_html_validate": {"strict_rules_errors": 0, "a11y_preset": "only no-redundant-role (role=list on menu lists, kept on purpose for VoiceOver) and prefer-native-element (role=list on ol)", "result": "pass"},
-  "8_static_html": {"lang_en": "27/27", "titles": "27 unique, none empty", "images": "140, 0 without alt, 14 decorative alt='' (banner backgrounds, parallax)", "links": "1718, 0 empty, 0 vague, 97 new-tab links all announced", "headings": "1 H1 per page, 0 skipped levels, 0 empty", "duplicate_ids": 0, "positive_tabindex": 0, "forms_inputs": 0, "video_audio": 0, "iframes": "1 (Google map, title set)", "blink_marquee_meta_refresh": 0, "tables": "2 layout tables role=presentation (Offices contact info)", "result": "pass"},
-  "9_veraPDF_ua1": {"files": 39, "failed_rules": {"5-1": 39, "7.21.4.1-1": 39}, "other": 0, "result": "pass (same as before; both in the client's source files)"},
+  "1_axe_wcag20": {
+   "runs": 54,
+   "violations": 0,
+   "result": "pass"
+  },
+  "2_axe_21_22_best_practice": {
+   "runs": 54,
+   "violations": {
+    "region": "54 (Webflow staging badge, gone with a Site plan)",
+    "target-size": "2 (Home hero dots, WCAG 2.2 only, known)"
+   },
+   "result": "pass (WCAG 2.0)"
+  },
+  "3_keyboard": {
+   "pages": 27,
+   "skip_link_first_and_to_main": "27/27",
+   "focus_ring_every_stop": "27/27",
+   "invisible_stops": 0,
+   "traps": 0,
+   "dropdowns_enter_esc": "27/27",
+   "mobile_menu_and_esc": "27/27",
+   "note": "+3 tab stops per page = the 3 new footer links, each with a ring. Offices & Locations walk stops at the Google map iframe because google.com is blocked in the test sandbox (same as 16 Dec; checked by hand on iPhone).",
+   "result": "pass"
+  },
+  "4_contrast": {
+   "axe": "0 violations",
+   "banners_desktop": "unchanged CSS; measured on 17 Dec, Contact lines #767676 4.54:1",
+   "banners_below_992_on_white": "subtitles 5.25-20.75:1; headings are large text (45-58 px), lowest 3.77:1 (Contact Us #0d8ad0) >= 3:1",
+   "new_footer_links": "same class .ft-link as the other footer links",
+   "result": "pass"
+  },
+  "5_zoom_200_and_320": {
+   "pages": 27,
+   "horizontal_scroll_640_320": 0,
+   "h1_one_per_page": "27/27",
+   "img_without_alt": 0,
+   "main": "27/27",
+   "lang_en": "27/27",
+   "result": "pass"
+  },
+  "6_text_spacing_1_4_12_wcag21": {
+   "result": "320: 26/27, 1280: 22/27",
+   "clipped": "banner text inside .hero-slides on Home, About, Compliance, R&D, Offices (1280) and Nutraceuticals (320)",
+   "note": "WCAG 2.1 only, not part of WCAG 2.0 AA / AODA"
+  },
+  "7_html_validate": {
+   "strict_rules_errors": 0,
+   "a11y_preset": "only no-redundant-role (role=list on menu lists, kept on purpose for VoiceOver) and prefer-native-element (role=list on ol)",
+   "result": "pass"
+  },
+  "8_static_html": {
+   "lang_en": "27/27",
+   "titles": "27 unique, none empty",
+   "images": "140, 0 without alt, 14 decorative alt='' (banner backgrounds, parallax)",
+   "links": "1718, 0 empty, 0 vague, 97 new-tab links all announced",
+   "headings": "1 H1 per page, 0 skipped levels, 0 empty",
+   "duplicate_ids": 0,
+   "positive_tabindex": 0,
+   "forms_inputs": 0,
+   "video_audio": 0,
+   "iframes": "1 (Google map, title set)",
+   "blink_marquee_meta_refresh": 0,
+   "tables": "2 layout tables role=presentation (Offices contact info)",
+   "result": "pass"
+  },
+  "9_veraPDF_ua1": {
+   "files": 39,
+   "failed_rules": {
+    "5-1": 39,
+    "7.21.4.1-1": 39
+   },
+   "other": 0,
+   "result": "pass (same as before; both in the client's source files)"
+  },
   "10_pdf_identical_to_verified": "39/39 live PDFs byte-identical to the files verified on 16 Dec (35 content-order versions + 4 unchanged)",
   "10a_pdf_reading_order": "38 files 0 flags; Sustainability 2016: the 2 reviewed and accepted flags",
   "10b_pdf_table_headers": "39/39, 0 problems",
-  "11_links": {"pdf_links": "39 unique (43 page refs) return 200 and are the current assets in build/assets.json", "internal_paths": "27/27 return 200", "in_page_anchors": "31/31 targets exist", "redirect_targets": "62 unique targets of 67 rows return 200", "result": "pass"},
+  "11_links": {
+   "pdf_links": "39 unique (43 page refs) return 200 and are the current assets in build/assets.json",
+   "internal_paths": "27/27 return 200",
+   "in_page_anchors": "31/31 targets exist",
+   "redirect_targets": "62 unique targets of 67 rows return 200",
+   "result": "pass"
+  },
   "12_banners": "desktop identical to the 17 Dec Mac test; below 992 px changed by the 21:34 publish (see above)"
  },
  "memo": {
   "1_wcag_checklist": {
-   "images_alt": "pass", "keyboard": "pass", "headings": "pass", "colour_contrast": "pass", "forms": "n/a (no forms)", "links": "pass",
-   "pdfs": "pass", "video_captions": "n/a (no video or audio)", "page_titles": "pass", "screen_readers": "pass (VoiceOver QA 1-36 by the user, landmarks, names)",
-   "zoom": "pass (no horizontal scroll at 200%/320 px)", "tables": "pass (PDF tables 39/39; HTML has only 2 layout tables)", "flashing": "pass (nothing flashes; slider has pause)", "language": "pass"
+   "images_alt": "pass",
+   "keyboard": "pass",
+   "headings": "pass",
+   "colour_contrast": "pass",
+   "forms": "n/a (no forms)",
+   "links": "pass",
+   "pdfs": "pass",
+   "video_captions": "n/a (no video or audio)",
+   "page_titles": "pass",
+   "screen_readers": "pass (VoiceOver QA 1-36 by the user, landmarks, names)",
+   "zoom": "pass (no horizontal scroll at 200%/320 px)",
+   "tables": "pass (PDF tables 39/39; HTML has only 2 layout tables)",
+   "flashing": "pass (nothing flashes; slider has pause)",
+   "language": "pass"
   },
   "2_accessibility_page": "pass: commitment text, links to the policy page and PDF and to the plan; HRS 014 2022 not received from the client (current policy: Customer Service & IASR Standard, June 2016)",
   "3_multi_year_plan_2026_2031": "OPEN: page and PDF are still the 2013-2018 plan; waiting for the client",
@@ -45,12 +127,49 @@
   "footer_structure": "pass since the 21:34 publish: all 7 links of the memo, all targets exist"
  },
  "wcag20": {
-  "1.1.1": "pass", "1.2.1": "n/a", "1.2.2": "n/a", "1.2.3": "n/a", "1.2.4": "n/a", "1.2.5": "n/a",
-  "1.3.1": "pass", "1.3.2": "pass", "1.3.3": "pass", "1.4.1": "pass", "1.4.2": "n/a", "1.4.3": "pass", "1.4.4": "pass", "1.4.5": "pass",
-  "2.1.1": "pass", "2.1.2": "pass", "2.2.1": "n/a", "2.2.2": "pass", "2.3.1": "pass", "2.4.1": "pass", "2.4.2": "pass", "2.4.3": "pass",
-  "2.4.4": "pass", "2.4.5": "pass", "2.4.6": "pass", "2.4.7": "pass", "3.1.1": "pass", "3.1.2": "n/a", "3.2.1": "pass", "3.2.2": "n/a",
-  "3.2.3": "pass", "3.2.4": "pass", "3.3.1": "n/a", "3.3.2": "n/a", "3.3.3": "n/a", "3.3.4": "n/a", "4.1.1": "pass", "4.1.2": "pass",
+  "1.1.1": "pass",
+  "1.2.1": "n/a",
+  "1.2.2": "n/a",
+  "1.2.3": "n/a",
+  "1.2.4": "n/a",
+  "1.2.5": "n/a",
+  "1.3.1": "pass",
+  "1.3.2": "pass",
+  "1.3.3": "pass",
+  "1.4.1": "pass",
+  "1.4.2": "n/a",
+  "1.4.3": "pass",
+  "1.4.4": "pass",
+  "1.4.5": "pass",
+  "2.1.1": "pass",
+  "2.1.2": "pass",
+  "2.2.1": "n/a",
+  "2.2.2": "pass",
+  "2.3.1": "pass",
+  "2.4.1": "pass",
+  "2.4.2": "pass",
+  "2.4.3": "pass",
+  "2.4.4": "pass",
+  "2.4.5": "pass",
+  "2.4.6": "pass",
+  "2.4.7": "pass",
+  "3.1.1": "pass",
+  "3.1.2": "n/a",
+  "3.2.1": "pass",
+  "3.2.2": "n/a",
+  "3.2.3": "pass",
+  "3.2.4": "pass",
+  "3.3.1": "n/a",
+  "3.3.2": "n/a",
+  "3.3.3": "n/a",
+  "3.3.4": "n/a",
+  "4.1.1": "pass",
+  "4.1.2": "pass",
   "summary": "26 pass, 12 not applicable, 0 fail"
  },
- "open": ["Multi-Year Plan 2026-2031 (client)", "HRS 014 2022 policy (client)", "accessibility@ mailbox confirmation (client)", "decision on the 21:34 changes (Login link, banners below 992 px)"]
+ "open": [
+  "Multi-Year Plan 2026-2031 (client)",
+  "HRS 014 2022 policy (client)",
+  "accessibility@ mailbox confirmation (client)"
+ ]
 }
