@@ -1,0 +1,1016 @@
+[
+ {
+  "slug": "/",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 5,
+    "nodes": [
+     {
+      "t": ".is-hpb1-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-hpb1-h\"><span class=\"sr-only\">Apollo</span>Media &amp; News</p>"
+     },
+     {
+      "t": ".is-hpb1-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-hpb1-s\">There’s is always something new at Apollo.</p>"
+     },
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .sec-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-title\">Health &amp; Wellness Products</h2>"
+     },
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">A premium developer of Private Label Health and Beauty Care Products, offering complete product categories, designed to compete equivalentl"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "about",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 14,
+    "nodes": [
+     {
+      "t": ".is-about-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-about-h\"><span class=\"sr-only\">Apollo</span>Health &amp; Beauty Care</p>"
+     },
+     {
+      "t": ".is-about-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-about-s\">Largest Private Label &amp; Control Label Personal Care<br>Manufacturer in Canada.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">About Apollo</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo Health and Beauty Care is the largest Private Label and Control Label Personal Care Manufacturer in Canada.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "products",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 25,
+    "nodes": [
+     {
+      "t": ".is-hpb2-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-hpb2-h\">Our Line of Products</p>"
+     },
+     {
+      "t": ".is-hpb2-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-hpb2-s\">We have analyzed market trends and have created innovative<br>and insightful; product solutions.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Products</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We know that great results and exceptional services are what bring clients back again and again. Our products completely support our co"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "compliance",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 46,
+    "nodes": [
+     {
+      "t": ".is-about-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-about-h\"><span class=\"sr-only\">Apollo</span>Health &amp; Beauty Care</p>"
+     },
+     {
+      "t": ".is-about-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-about-s\">Largest Private Label &amp; Control Label Personal Care<br>Manufacturer in Canada.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Compliance</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-sub-title\">Accessibility</h2>"
+     }
+    ]
+   }
+  ],
+  "passes": 24
+ },
+ {
+  "slug": "services",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 15,
+    "nodes": [
+     {
+      "t": ".is-services-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-services-h\">Services We Offer</p>"
+     },
+     {
+      "t": ".is-services-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-services-s\">The progressive, innovative, and knowledgeable<br>Retailer / Distributor is our best customer.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Services We Offer</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We take pride in our excellent service.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 24
+ },
+ {
+  "slug": "research-development",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": ".is-hpb3-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-hpb3-h\">State-of-the-Art Research</p>"
+     },
+     {
+      "t": ".is-hpb3-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-hpb3-s\">We conduct thorough research &amp; developmental experiments to<br>perfect our products.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Research and Development</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Industry-leading results and impacts.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "distribution",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": ".is-dist-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-dist-h\">Worldwide Distribution</p>"
+     },
+     {
+      "t": ".is-dist-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-dist-s\">We have analyzed market trends and have created innovative<br>and insightful product solutions.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Distribution</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo also services customers throughout Central &amp; South America, Mexico, Europe, and Asia.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "mission",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".is-mission-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-mission-h\">Mission Statement</p>"
+     },
+     {
+      "t": ".is-mission-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-mission-s\">We at Apollo acknowledge and appreciate our Cherished<br>Clients, whose devotion and loyalty to the effort of developing<br>superi"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Our Mission</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Striving to succeed.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "animal-testing",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 9,
+    "nodes": [
+     {
+      "t": ".is-animal-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-animal-h\">Animal Testing</p>"
+     },
+     {
+      "t": ".is-animal-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-animal-s\">We are committed to eliminating<br>the need for animal testing.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Animal Testing</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "green-initiative",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 10,
+    "nodes": [
+     {
+      "t": ".is-green-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-green-h\">Apollo Going Green</p>"
+     },
+     {
+      "t": ".is-green-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-green-s\">We are a company with a conscience for a cleaner and<br>healthier world and we strive to restore and maintain<br>our fragile environ"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Going Green</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "offices-locations",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 28,
+    "nodes": [
+     {
+      "t": ".is-contact-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-contact-h\">Contact Us</p>"
+     },
+     {
+      "t": ".is-contact-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-contact-s\">We seek to remain the leading retailer-branded product<br>development company in the health and beauty care sector.</p>"
+     },
+     {
+      "t": ".is-contact-t1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-contact-t1\">Telephone: 416.758.3700</p>"
+     },
+     {
+      "t": ".is-contact-t2",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-contact-t2\">Email: info@apollocorp.com</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 25
+ },
+ {
+  "slug": "privacy",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 13,
+    "nodes": [
+     {
+      "t": ".is-privacy-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-privacy-h\">Privacy Policy</p>"
+     },
+     {
+      "t": ".is-privacy-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-privacy-s\">We mean business <span aria-hidden=\"true\">|</span> We respect your privacy</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Privacy</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We mean business.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "careers",
+  "width": 1280,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 8,
+    "nodes": [
+     {
+      "t": ".is-careers-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-careers-h\">Careers at Apollo</p>"
+     },
+     {
+      "t": ".is-careers-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-careers-s\">We mean business <span aria-hidden=\"true\">|</span> We respect your privacy</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Careers</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">How may we be of excellent service?</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 24
+ },
+ {
+  "slug": "/",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 8,
+    "nodes": [
+     {
+      "t": ".is-hpb1-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-hpb1-h\"><span class=\"sr-only\">Apollo</span>Media &amp; News</p>"
+     },
+     {
+      "t": ".is-hpb1-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-hpb1-s\">There’s is always something new at Apollo.</p>"
+     },
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .sec-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-title\">Health &amp; Wellness Products</h2>"
+     },
+     {
+      "t": ".col-5.is-visible[data-fade=\"\"] > .body-copy",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element",
+      "h": "<p class=\"body-copy\">A premium developer of Private Label Health and Beauty Care Products, offering complete product categories, designed to compete equivalentl"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "about",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 14,
+    "nodes": [
+     {
+      "t": ".is-about-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-about-h\"><span class=\"sr-only\">Apollo</span>Health &amp; Beauty Care</p>"
+     },
+     {
+      "t": ".is-about-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-about-s\">Largest Private Label &amp; Control Label Personal Care<br>Manufacturer in Canada.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">About Apollo</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo Health and Beauty Care is the largest Private Label and Control Label Personal Care Manufacturer in Canada.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "products",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 25,
+    "nodes": [
+     {
+      "t": ".is-hpb2-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-hpb2-h\">Our Line of Products</p>"
+     },
+     {
+      "t": ".is-hpb2-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-hpb2-s\">We have analyzed market trends and have created innovative<br>and insightful; product solutions.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Products</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We know that great results and exceptional services are what bring clients back again and again. Our products completely support our co"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "compliance",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 46,
+    "nodes": [
+     {
+      "t": ".is-about-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-about-h\"><span class=\"sr-only\">Apollo</span>Health &amp; Beauty Care</p>"
+     },
+     {
+      "t": ".is-about-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-about-s\">Largest Private Label &amp; Control Label Personal Care<br>Manufacturer in Canada.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Compliance</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h2 class=\"sec-sub-title\">Accessibility</h2>"
+     }
+    ]
+   }
+  ],
+  "passes": 24
+ },
+ {
+  "slug": "services",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 15,
+    "nodes": [
+     {
+      "t": ".is-services-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-services-h\">Services We Offer</p>"
+     },
+     {
+      "t": ".is-services-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-services-s\">The progressive, innovative, and knowledgeable<br>Retailer / Distributor is our best customer.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Services We Offer</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We take pride in our excellent service.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 24
+ },
+ {
+  "slug": "research-development",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": ".is-hpb3-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-hpb3-h\">State-of-the-Art Research</p>"
+     },
+     {
+      "t": ".is-hpb3-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-hpb3-s\">We conduct thorough research &amp; developmental experiments to<br>perfect our products.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Research and Development</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Industry-leading results and impacts.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "distribution",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 6,
+    "nodes": [
+     {
+      "t": ".is-dist-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-dist-h\">Worldwide Distribution</p>"
+     },
+     {
+      "t": ".is-dist-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-dist-s\">We have analyzed market trends and have created innovative<br>and insightful product solutions.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Distribution</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Apollo also services customers throughout Central &amp; South America, Mexico, Europe, and Asia.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "mission",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 17,
+    "nodes": [
+     {
+      "t": ".is-mission-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-mission-h\">Mission Statement</p>"
+     },
+     {
+      "t": ".is-mission-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-mission-s\">We at Apollo acknowledge and appreciate our Cherished<br>Clients, whose devotion and loyalty to the effort of developing<br>superi"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Our Mission</h1>"
+     },
+     {
+      "t": ".sec-sub-title",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">Striving to succeed.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "animal-testing",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 9,
+    "nodes": [
+     {
+      "t": ".is-animal-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-animal-h\">Animal Testing</p>"
+     },
+     {
+      "t": ".is-animal-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-animal-s\">We are committed to eliminating<br>the need for animal testing.</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Animal Testing</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "green-initiative",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 10,
+    "nodes": [
+     {
+      "t": ".is-green-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-green-h\">Apollo Going Green</p>"
+     },
+     {
+      "t": ".is-green-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-green-s\">We are a company with a conscience for a cleaner and<br>healthier world and we strive to restore and maintain<br>our fragile environ"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Apollo Going Green</h1>"
+     },
+     {
+      "t": ".body-copy:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"body-copy\">"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "offices-locations",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 28,
+    "nodes": [
+     {
+      "t": ".is-contact-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-contact-h\">Contact Us</p>"
+     },
+     {
+      "t": ".is-contact-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-contact-s\">We seek to remain the leading retailer-branded product<br>development company in the health and beauty care sector.</p>"
+     },
+     {
+      "t": ".is-contact-t1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-contact-t1\">Telephone: 416.758.3700</p>"
+     },
+     {
+      "t": ".is-contact-t2",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-contact-t2\">Email: info@apollocorp.com</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 25
+ },
+ {
+  "slug": "privacy",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 13,
+    "nodes": [
+     {
+      "t": ".is-privacy-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-privacy-h\">Privacy Policy</p>"
+     },
+     {
+      "t": ".is-privacy-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-privacy-s\">We mean business <span aria-hidden=\"true\">|</span> We respect your privacy</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Privacy</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">We mean business.</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 23
+ },
+ {
+  "slug": "careers",
+  "width": 375,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 8,
+    "nodes": [
+     {
+      "t": ".is-careers-h",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"ban-t is-careers-h\">Careers at Apollo</p>"
+     },
+     {
+      "t": ".is-careers-s",
+      "s": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+      "h": "<p class=\"ban-t is-careers-s\">We mean business <span aria-hidden=\"true\">|</span> We respect your privacy</p>"
+     },
+     {
+      "t": "h1",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<h1 class=\"page-title\">Careers</h1>"
+     },
+     {
+      "t": ".sec-sub-title:nth-child(2)",
+      "s": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+      "h": "<p class=\"sec-sub-title\">How may we be of excellent service?</p>"
+     }
+    ]
+   }
+  ],
+  "passes": 24
+ }
+]

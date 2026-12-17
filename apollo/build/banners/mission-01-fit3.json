@@ -1,0 +1,133 @@
+{
+ "name": "mission-01",
+ "blocks": [
+  {
+   "role": "head",
+   "lines": [
+    "MISSION STATEMENT"
+   ],
+   "targets": [
+    [
+     881,
+     68,
+     1580,
+     118
+    ]
+   ],
+   "weight": 500,
+   "size": 70.83333333333334,
+   "ls": -0.05470588235294117,
+   "lh": 71,
+   "left": 875,
+   "top": 61.83333333333333,
+   "meas": [
+    [
+     881,
+     68,
+     1580,
+     118
+    ]
+   ],
+   "fitted": true,
+   "score": 0.03951017597158647,
+   "gradient": "linear-gradient(4.3deg,rgb(7,8,13),rgb(9,113,170))",
+   "grad": [
+    4.3,
+    [
+     7,
+     8,
+     13
+    ],
+    [
+     9,
+     113,
+     170
+    ]
+   ]
+  },
+  {
+   "role": "sub",
+   "lines": [
+    "We at Apollo acknowledge and appreciate our Cherished",
+    "Clients, whose devotion and loyalty to the effort of developing",
+    "superior quality and value for their marketplace, is the foundation",
+    "of the successes we share."
+   ],
+   "targets": [
+    [
+     885,
+     146,
+     1518,
+     165
+    ],
+    [
+     885,
+     172,
+     1579,
+     192
+    ],
+    [
+     885,
+     198,
+     1613,
+     218
+    ],
+    [
+     885,
+     225,
+     1174,
+     241
+    ]
+   ],
+   "weight": 500,
+   "size": 22.75771409223125,
+   "ls": -0.01342346034795983,
+   "lh": 26.333333333333332,
+   "left": 884,
+   "top": 143.78947368421052,
+   "meas": [
+    [
+     885,
+     146,
+     1521,
+     166
+    ],
+    [
+     885,
+     172,
+     1579,
+     192
+    ],
+    [
+     885,
+     198,
+     1613,
+     218
+    ],
+    [
+     885,
+     225,
+     1175,
+     241
+    ]
+   ],
+   "fitted": true,
+   "score": 0.07999507958104171,
+   "color": "rgb(82,81,82)"
+  }
+ ],
+ "rects": [
+  [
+   875,
+   61.828125,
+   705.375,
+   71
+  ],
+  [
+   884,
+   143.78125,
+   730.78125,
+   105.3125
+  ]
+ ]
+}

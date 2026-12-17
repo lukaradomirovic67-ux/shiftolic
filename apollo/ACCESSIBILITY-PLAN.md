@@ -9,7 +9,7 @@ Sajt: apollo-corp-v2.webflow.io · Rok za AODA: 31. 12. 2026 · Plan napisan: 13
 | Stranice, WCAG 2.0 A/AA (ono što AODA traži) | **0 prekršaja** na 27 strana × 2 širine (1280 i 375) | `qa/wcag/axe-wcag22-baseline-2026-12-13.json` |
 | Stranice, WCAG 2.1/2.2 (nije obavezno) | 1 vrsta problema: premale klikabilne površine (2.5.8). Hero tačkice su 12.7 px (Home); na mobilnom footer link "Home" i LinkedIn ikonica (26 strana) | isti fajl |
 | Tastatura, kontrast, zoom 200%, 320 px, validator | Prošlo na svih 27 (12. 12.) | `PROJECT-LOG.md`, sekcija WCAG |
-| 1.4.5 Tekst u slici | **Otvoreno**: 12 banera ima natpis u slici | PROJECT-LOG |
+| 1.4.5 Tekst u slici | **Rešeno 17. 12. 2026**: svih 12 banera ima pravi tekst (Gotham) preko pozadine bez teksta, izgled isti | PROJECT-LOG |
 | 3.1.1 Jezik strane | **Rešeno 16. 12.**: `lang="en"` direktno u HTML-u na svih 27 (Localization → English) | PROJECT-LOG |
 | 10 PDF-ova koji nisu bili tagovani | **Tagovani i objavljeni** (piksel-identični, veraPDF čist osim fontova) | `tools/pdftag/` |
 | 29 PDF-ova koje je klijent već tagovao | **Popravljeni i objavljeni** 13. 12. (vidi "Urađeno" ispod). Pre popravke: tabela ispod | `qa/wcag/pdf-vera-baseline-2026-12-13.json` |

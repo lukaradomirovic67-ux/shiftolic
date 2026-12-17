@@ -120,8 +120,8 @@ IPHONE = [
 
 KNOWN = [
     ("\"Made in Webflow\" dole desno", "Postoji samo na staging adresi (webflow.io). Na pravom domenu ga nema."),
-    ("Tekst u slici na 12 banera", "Baneri na unutrašnjim stranama imaju tekst u samoj slici (WCAG 1.4.5). Čeka odluku klijenta. "
-     "Proveri samo da opis slike sadrži tekst sa banera (kolona Slike)."),
+    ("Tekst na 12 banera", "Od 17. 12. 2026 tekst na banerima je pravi tekst (Gotham) preko slike bez teksta (WCAG 1.4.5 rešen). "
+     "Čitač prvo čita tekst sa banera, pa opis slike ako ga ima. Contact Us: dve sive linije (Telephone, Email) imaju kontrast 2,71:1, čeka odluku o boji."),
     ("MSDS: dva ista Rapidgel linka", "\"SDS - SAM 48774_48776_48833_Hand Sanitizer_Rapidgel\" postoji dva puta: dva fajla, isti sadržaj. Isto je na starom sajtu; pitanje za klijenta."),
     ("MSDS: SAM 40996 otvara drugi SDS", "Link \"SDS - SAM 40996 Liquid Hand Soap - Light Moisturizing Antibacterial\" otvara SDS za SAM 46034 Spring Fresh. Isto je na starom sajtu; pitanje za klijenta."),
     ("Plan 2013-2018", "Strana Multi-Year Accessibility Plan još prikazuje plan 2013-2018, a link u footeru kaže 2026-2031. Novi plan čeka HR."),

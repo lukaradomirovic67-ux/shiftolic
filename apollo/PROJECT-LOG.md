@@ -23,7 +23,7 @@
 | 10 | Forme | Provereno: nijedna od 23 strane originala nema formu. Jedina polja su u alatnoj traci starog PDF pregledača /ViewerJS/, koji je zamenjen direktnim PDF linkovima. Nema šta da se pravi |
 | 11 | SEO | Gotovo: 26 strana, svaka sa svojim naslovom ≤60 i opisom ≤155 (`build/seo.json`), OG preuzima naslov/opis + slika `og-apollo-logo.jpg` 1200×630 (asset 6b1caf2378b25380c7d7b58f), Organization JSON-LD na početnoj. Sitemap uključen i favicon/webclip postavljeni 16. 12. (ručno u Site settings; `/sitemap.xml` ima 27 adresa) |
 | 12 | 301 redirecti | Spisak gotov: `build/redirects-301.csv`, 67 redova (23 .html strane, 39 PDF putanja, /ViewerJS/, /CDFT/Dandruff, /CDFT, /news.html), pravi ga `tools/mkredirects.py`. Svi ciljevi vraćaju 200 na stagingu. API traži Enterprise plan (403 `not_enterprise_plan_site`), pa se unosi ručno (doc "Ručno u Webflow-u" 2). Provera posle objave: `python3 tools/check-redirects.py https://www.apollocorp.com` |
-| 13 | Audit | Gotovo: WCAG 2.0 A/AA tabela ispod (sekcija "WCAG 2.0 AA audit"). axe-core 0 prekršaja na 27 strana × 2 širine, tastatura prošla na svih 27, validator čist osim `lang` (ručna stavka). Otvoreno: 1.4.5 (12 banera sa tekstom u slici, čeka izvorne fajlove od klijenta) |
+| 13 | Audit | Gotovo: WCAG 2.0 A/AA tabela ispod (sekcija "WCAG 2.0 AA audit"). axe-core 0 prekršaja na 27 strana × 2 širine, tastatura prošla na svih 27, validator čist osim `lang` (ručna stavka). 1.4.5 rešen 17. 12. 2026: svih 12 banera ima pravi tekst (vidi "Izmene 17. 12. 2026 (banneri") |
 | 14 | Publish | Gotovo: https://apollo-corp-v2.webflow.io objavljen 12. 12. 2026, svih 27 strana vraća 200. Za apollocorp.com: plaćeni Site plan, domen, lang, sitemap, favicon i 301 lista (doc "Ručno u Webflow-u" 1–5) |
 
 ## Navbar QA (staging vs original, pixel diff)
@@ -206,9 +206,9 @@ Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
 | 4.1.2 Name, Role, Value | A | Ispunjeno | Dugmad sa imenom, `aria-expanded`/`aria-controls`; carousel `aria-roledescription`, slajdovi `role=group` "1 of 3"; axe aria/button-name/link-name 0 |
 | 1.2.4 Captions (Live) | AA | Nije primenljivo | Nema live medija |
 | 1.2.5 Audio Description (Prerecorded) | AA | Nije primenljivo | Nema videa |
-| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1) |
+| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1). Izuzetak, čeka odluku: Contact Us baner (Offices & Locations), 2 sive linije "Telephone" i "Email" #9d9d9d na belom = 2.71:1, isto kao na originalnoj slici; predlog #767676 (4.54:1), pregled `qa/contact-banner-kontrast.jpg` |
 | 1.4.4 Resize text | AA | Ispunjeno | 200% zoom (640px) i 320px: bez horizontalnog skrola i sečenja na 27 strana; meni prelazi u mobilni ispod 992px |
-| 1.4.5 Images of Text | AA | **Delimično** | Kategorije proizvoda: natpis na baneru je pravi tekst. 12 banera ima tekst u slici kao na originalu (početna 3, About, Services, Distribution, Mission, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers); tekst je u alt-u. Za puno ispunjenje trebaju pozadine bez teksta (dokument, Od klijenta 4) |
+| 1.4.5 Images of Text | AA | Ispunjeno | Svih 12 banera (14 mesta) ima natpis kao pravi HTML tekst (font Gotham) preko pozadine bez teksta; izgleda isto kao original. U slici ostaju samo logotipi (izuzetak u WCAG). Kategorije proizvoda su već imale pravi tekst. Detalji: "Izmene 17. 12. 2026 (banneri" |
 | 2.4.5 Multiple Ways | AA | Ispunjeno | Gornji meni + nova strana Site Map (link u footeru svake strane) + footer kolone |
 | 2.4.6 Headings and Labels | AA | Ispunjeno | Naslovi opisuju sadržaj; "Apollo tailors"/"Apollo will always" više nisu naslovi |
 | 2.4.7 Focus Visible | AA | Ispunjeno | 2px plavi prsten + beli halo; kbaudit: svaki fokus na 27 strana ima vidljiv prsten (original `outline: 0`) |
@@ -218,7 +218,7 @@ Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
 | 3.3.3 Error Suggestion | AA | Nije primenljivo | Nema formi |
 | 3.3.4 Error Prevention (Legal, Financial, Data) | AA | Nije primenljivo | Nema formi ni transakcija |
 
-Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenljivo, 1 delimično (1.4.5, čeka materijal od klijenta). Dodatno (van WCAG 2.0, iz koraka 9): 1.4.10 reflow bez horizontalnog skrola i reduced motion za sve animacije.
+Rezime (17. 12. 2026): 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenljivo, 1 delimično (1.4.3: dve sive linije na Contact Us baneru, čeka odluku o boji). 1.4.5 je ispunjen. Dodatno (van WCAG 2.0, iz koraka 9): 1.4.10 reflow bez horizontalnog skrola i reduced motion za sve animacije.
 
 ## Otvorena pitanja za klijenta / Luku
 
@@ -226,7 +226,7 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 2. **HR / accessibility email** (zajednički, ne lični) za /accessibility. Privremeno stoji accessibility@apollocorp.com iz plana 2013–2018: potvrditi da radi.
 3. **Multi-Year Accessibility Plan 2026–2031**: tekst ili PDF (na sajtu postoji samo 2013–2018; /multi-year-accessibility-plan je za sada HTML tog plana).
 4. **HRS 014 policy PDF**: potvrditi da je isti dokument kao "Accessibility for Persons with Disabilities - Customer Service & IASR Standard.pdf" (2016). Ako postoji verzija iz 2022 (pominje je dopis), poslati je.
-5. **Banneri bez teksta**: deo unutrašnjih bannera su slike sa tekstom (WCAG 1.4.5). Ako ih nema, ostaju uz alt tekst koji ponavlja natpis. Banneri kategorija proizvoda već imaju pravi tekst.
+5. ~~**Banneri bez teksta**~~: više ne treba. Pozadine bez teksta napravili smo sami (17. 12. 2026), natpisi su pravi tekst.
 6. **Century Gothic licenca** za web (komercijalni font).
 7. **Webflow bedž** na stagingu nestaje tek uz plaćeni Site plan.
 
@@ -393,3 +393,18 @@ Rezime: 25 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12 nije primenlji
 | Footer (Footer komponenta) | Link `.ft-sub-link.is-login` zamenjen sa `<span class="ft-sub-text">Login</span>`; nova klasa `.ft-sub-text` (#c62127). Skripta `footertargetsize` gleda `.ft-sub-item`, pa radi isto |
 | Provera | Posle objave: header i footer na Home, Compliance i Privacy na 1920/1280/991/768/600/375 px, 36/36 snimaka 0 piksela razlike; pozicija i boja reči "Login" iste. Na hover ostaje crven (nema promene boje), kursor običan; nijedan Login link nije ostao, Tab ga preskače. axe WCAG 2.0: 0 grešaka (3 strane × 2 širine) |
 | Fajlovi | `build/webflow/navbar.html`, `build/webflow/navbar.css`, `tools/mk-manual-checklist.py` (stavka gornjeg reda menija) |
+
+## Izmene 17. 12. 2026 (banneri: pravi tekst umesto teksta u slici, WCAG 1.4.5)
+
+| Izmena | Detalji |
+|---|---|
+| Šta | 12 banera (14 mesta: Home 3 slajda, Products, R&D, About, Compliance, Services, Distribution, Mission, Animal Testing, Green Initiative, Offices & Locations, Privacy, Careers): natpis je sada pravi HTML tekst u fontu Gotham (500), postavljen preko nove pozadine bez teksta. Logotipi i značke ostaju u slici |
+| Pozadine | `build/webp/<ime>-notext.webp` (q95): tekst uklonjen iz originala (OpenCV inpaint samo na pikselima slova), ostatak slike isti. Postavljene na sve Image elemente; originalne slike ostaju u Assets |
+| Pozicija i veličina | Za svaki blok teksta izmereni položaj, veličina, razmak slova, prored i boja (naslovi: gradijent kao na originalu) prema originalu na 1920 px. Mere u `cqw` (skaliraju se sa banerom kao slika). Podaci: `build/banners/<ime>-fit3.json`, CSS: `build/webflow/banners.css`, HTML: `build/webflow/banners.html`, alati: `tools/banners/` (traže lokalnu kopiju Gotham fonta, nije u repou) |
+| Webflow | Klasa `ban-t` + kombo klase `is-<baner>-h/-s/-t1/-t2`; kontejner `.hero-caption` (već postojao) kao prvo dete `.hero-slides`, na početnoj u svakom `.hero-slide` uz kombo `is-slide` (`user-select:none`, da prevlačenje slajdera ne označava tekst) |
+| Čitač ekrana | Redosled: naslov, podnaslov, pa slika. Naslovi su pasusi (H1 strane nepromenjen, 1 po strani). "Apollo" iz logotipa dodat kao sr-only ispred naslova (Home 1, About, Compliance). Znak "\|" sakriven (`aria-hidden`), čitač ga više ne izgovara. Alt: Mission i Careers samo logotipi, Green Initiative "Certificate of Environmental Accomplishment.", Animal Testing "A rabbit sits among daisies.", Home 1 samo nagrade; ostale slike dekorativne (`alt=""`). Tekst 1:1 kao na baneru, uključujući "There’s is always…" i "insightful; product" |
+| Provera piksela | 15 snimaka × 7 širina (1920/1440/1280/991/768/600/375) pre i posle. Na 1920: razlika 0.56–2.4% piksela, samo ivice slova. Na manjim širinama tekst je oštriji nego umanjena slika; pregled `qa/banneri-pre-posle.jpg` |
+| Ostale provere | axe WCAG 2.0 na 13 strana × 2 širine: 0 grešaka. Slajder: strelice, prevlačenje, tastatura rade; neaktivni slajdovi skriveni i za čitač; bez horizontalnog skrola na 320 px; tekst uvek unutar banera; kursor "move" isti |
+| Kontrast | Svi naslovi (gradijent, ≥24 px na desktopu) i podnaslovi ≥ 4.5:1, osim Contact Us "Telephone"/"Email" #9d9d9d = 2.71:1 (isto na originalnoj slici). Predlog #767676, čeka odluku |
+| Napomene | (1) Home, About i Products su ranije na mobilnom dobijali umanjene verzije slike (Webflow srcset); nove slike nemaju te verzije, pa telefon preuzima punu sliku (37–84 KB umesto ~9–27 KB). Izgled isti. Webflow ne dozvoljava ručni srcset. (2) Tekst banera je u `cqw`, pa ga zum pretraživača ne povećava (isto kao ranije sliku); revizor ovo može da označi po WCAG tehnici F94 |
+
