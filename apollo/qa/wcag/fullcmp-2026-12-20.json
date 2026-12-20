@@ -2396,5 +2396,25 @@
   "identical": 99,
   "known": 62,
   "deliberate": 23
- }
+ },
+ "source_of_differences": {
+  "consultant_memo_literal": [
+   "footer ACCESSIBILITY column",
+   "Careers Accommodation during Recruitment"
+  ],
+  "consultant_memo_point1_wcag_list": {
+   "Colour contrast": "Our Commitments contrast",
+   "Links / PDFs": "\"(PDF)\" next to links",
+   "Zoom/text resizing": "menu 769-991 and 600 px, Distribution and Green images"
+  },
+  "wcag20_aa_not_in_list": {
+   "1.4.1": "underlined links",
+   "2.4.5": "Site Map"
+  },
+  "not_from_memo": [
+   "old-site bugs not copied: Animal Testing, Hair Care banner, Our Commitments MENU",
+   "footer year 2026"
+  ]
+ },
+ "decision": "2026-12-20 user: Our Commitments keeps the better contrast (\"Ostaje ovako\")"
 }
