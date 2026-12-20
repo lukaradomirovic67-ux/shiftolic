@@ -451,5 +451,6 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Citati | 393 i 768 px: visina 428 i 272 px i položaj strelica isti kao na originalu |
 | MENU traka | Izmereno rgb(0, 76, 143) na oba sajta; razlika boje na snimcima korisnika potiče od profila boja alata za snimanje |
 | axe WCAG 2.0 | 27 strana × 1280/375 = 54 provere, 0 grešaka |
+| Potvrda | Korisnik proverio početnu na telefonu 20. 12.: izgleda dobro |
 | Zapis | `qa/wcag/banners-mobile-revert-2026-12-20.json`, slika `qa/baneri-telefon-vraceno.jpg` |
 
