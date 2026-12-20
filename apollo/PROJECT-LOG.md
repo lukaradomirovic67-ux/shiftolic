@@ -454,3 +454,15 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Potvrda | Korisnik proverio početnu na telefonu 20. 12.: izgleda dobro |
 | Zapis | `qa/wcag/banners-mobile-revert-2026-12-20.json`, slika `qa/baneri-telefon-vraceno.jpg` |
 
+
+## Poređenje celog sajta sa starim, 20. 12. 2026
+
+| Stavka | Rezultat |
+|---|---|
+| Zahtev | Korisnik: "aj sad uporedi sve je l kao na starom sajtu" |
+| Kako | `qa/tools/fullcmp.js`: www.apollocorp.com prema stagingu, 23 strane × 8 širina (1920/1440/1280/991/768/600/375/320), snimci ekran po ekran od vrha do dna. Stari slajder bez autoplay-a, naš zaustavljen dugmetom pauze; fontovi lokalno (Century Gothic, Gotham); Bootstrap 3.3.7 za staru Our Commitments iz npm paketa (isti sha384 kao na strani, jsdelivr je ovde blokiran). `qa/tools/fullcmp-stitch.py`: snimci spojeni u celu stranu, poređeno sve iznad footera (footer ima odobrene razlike: kolona Accessibility, 3 linka, Site Map, 2026). `fullcmp.py` (poređenje po ekranu) ostaje za brzi pregled |
+| Meniji | Mobilni meni i podmeni Products na 375/768 isti; padajući meniji Products i Our Commitments na 1440 isti |
+| Rezultat | 184 kombinacije: 99 iste (razlika ≤ 1.6%, samo ivice slova i parallax), 62 poznate razlike, 23 namerne (991 px). Nema nove razlike |
+| Iste | Desktop (1280–1920): Home, About, Products, 8 kategorija proizvoda (Hair Care na 1920), MSDS, Services, R&D, Distribution, Mission, Green, Offices, Privacy. Telefon (375/320) i 768: iste strane osim dole navedenih |
+| Poznate razlike | 769–991 px mobilni meni (stari ima desktop meni širi od ekrana); 600 px cela strana niža za 25 px (gornji meni ispod logotipa); Careers AODA sekcija (+161 px); Compliance i MSDS "(PDF)" uz linkove; podvučeni linkovi (Offices, Compliance, Careers); Distribution i Green na ≤768 slika se smanjuje (na starom je odsečena desno); Our Commitments kontrast (svetliji sloj preko fotografije, beli panel iza naslova, tamnija narandžasta i plava, puna zelena traka, podvučen link) i na ≤768 +60 px jer stari nema MENU; Animal Testing i Hair Care greške starog sajta (baner 1920 px) |
+| Zapis | `qa/wcag/fullcmp-2026-12-20.json` (svaka strana i širina sa ocenom), slika `qa/commitments-stari-novi-1440.jpg` |
