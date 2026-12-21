@@ -156,6 +156,18 @@
     "pdf_links": "38/38 200",
     "published_text_equals_generated": true
    }
+  },
+  {
+   "n": 6,
+   "topic": "signatures",
+   "decision": "keep as text (job titles; plan notes the signed original is on file with HR); no signature images",
+   "user": "Ostavi ovako (after seeing scan / site / PDF comparison images)"
+  },
+  {
+   "n": "6b",
+   "topic": "PDF look differs from the scans",
+   "decision": "keep our retyped accessible PDFs (PDF/UA); scans are images only and are not published",
+   "user": "Ostavi ovako"
   }
  ]
 }
