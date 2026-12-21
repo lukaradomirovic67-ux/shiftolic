@@ -168,6 +168,12 @@
    "topic": "PDF look differs from the scans",
    "decision": "keep our retyped accessible PDFs (PDF/UA); scans are images only and are not published",
    "user": "Ostavi ovako"
+  },
+  {
+   "n": 7,
+   "topic": "plan section 13 feedback contact",
+   "decision": "keep mailing address only, as sent; email and phone stay on /accessibility; client still to confirm accessibility@apollocorp.com is active",
+   "user": "Ostavi samo adresu"
   }
  ]
 }
