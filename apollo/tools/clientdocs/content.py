@@ -27,6 +27,7 @@ HRS = dict(
    ('Revision Effective Date', 'October 6, 2022'),
    ('Revision Number', '5'),
    ('Supersedes Date', 'July 10, 2018'),
+   ('Training Required on this SOP/Revision', 'YES / NO'),  # as in the signed scan: neither box is marked
    ('Implemented by', 'VP of Human Resources'),
    ('Approved by', 'Chief Executive Officer'),
  ]),

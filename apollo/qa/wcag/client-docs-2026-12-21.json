@@ -130,6 +130,32 @@
    "topic": "internal wording ('should', 'defensible audit trail')",
    "decision": "keep text exactly as the client sent it; no site change",
    "user": "Ostavi tekst"
+  },
+  {
+   "n": 5,
+   "topic": "HRS 014 'Training Required on this SOP/Revision' field",
+   "decision": "added as in the client document: value 'YES / NO' (neither box marked in the scan)",
+   "user": "Dodaj polje",
+   "site": {
+    "page": "/accessibility-policy, Standard details table, row after Supersedes Date",
+    "new_pdf": "6b29a7093d1034946219b8b1",
+    "relinked": [
+     "/accessibility-policy",
+     "/accessibility",
+     "/compliance"
+    ],
+    "deleted_v1": "6b299c828ae750e705b1f939"
+   },
+   "checks": {
+    "veraPDF_ua1": "PASS",
+    "pdf_pages": 11,
+    "cdn_md5": "0d708c06f79a4b7fea100de131d88a64",
+    "staging_diff": "only the 3 links and the new row",
+    "axe_wcag20_3pages_x2": 0,
+    "table_fit_320_1280": "ok, no page horizontal scroll",
+    "pdf_links": "38/38 200",
+    "published_text_equals_generated": true
+   }
   }
  ]
 }

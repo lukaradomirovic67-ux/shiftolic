@@ -592,12 +592,14 @@
   "content_order": "2026-12-16"
  },
  "pdf:HRS-014-Accessibility-Policy-Rev5-2022.pdf": {
-  "id": "6b299c828ae750e705b1f939",
-  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b299c828ae750e705b1f939_HRS-014-Accessibility-Policy-Rev5-2022.pdf",
+  "id": "6b29a7093d1034946219b8b1",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b29a7093d1034946219b8b1_HRS-014-Accessibility-Policy-Rev5-2022.pdf",
+  "md5": "0d708c06f79a4b7fea100de131d88a64",
+  "pages": 11,
   "created": "2026-12-21",
-  "source": "client scan HRS 014 Rev. 5 (2022), transcribed; tagged PDF/UA-1 (veraPDF pass)",
-  "md5": "daded539ba9533422c4bfe97aaa7cb27",
-  "replaces": "6b22fc5245f32f49d43ea79c"
+  "replaces": "6b299c828ae750e705b1f939",
+  "note": "adds the \"Training Required on this SOP/Revision: YES / NO\" row as in the signed scan",
+  "source": "client scan HRS 014 Rev. 5 (2022), transcribed; tagged PDF/UA-1 (veraPDF pass)"
  },
  "pdf:Multi-Year-Accessibility-Plan-2027-2031.pdf": {
   "id": "6b299c82717b06bd85b91497",
@@ -606,5 +608,16 @@
   "source": "client scan Multi-Year Accessibility Plan 2027-2031 (approved Dec 17, 2026), transcribed; tagged PDF/UA-1 (veraPDF pass)",
   "md5": "f3ab47e46eadb5784091d01c88760a64",
   "replaces": "6b21c7d974ec8997b5b392c3"
+ },
+ "pdf:HRS-014-Accessibility-Policy-Rev5-2022.pdf (v1, superseded)": {
+  "id": "6b299c828ae750e705b1f939",
+  "url": "https://cdn.prod.website-files.com/6b1c373a8f4b49b6ee1bdaa5/6b299c828ae750e705b1f939_HRS-014-Accessibility-Policy-Rev5-2022.pdf",
+  "created": "2026-12-21",
+  "source": "client scan HRS 014 Rev. 5 (2022), transcribed; tagged PDF/UA-1 (veraPDF pass)",
+  "md5": "daded539ba9533422c4bfe97aaa7cb27",
+  "replaces": "6b22fc5245f32f49d43ea79c",
+  "superseded_by": "6b29a7093d1034946219b8b1",
+  "unlinked": "2026-12-21",
+  "deleted": "2026-12-21"
  }
 }
