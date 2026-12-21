@@ -124,6 +124,12 @@
    "topic": "7 '[ontario.ca]' markers",
    "decision": "keep removed; sentences unchanged; no site change",
    "user": "Ostavi izbaceno"
+  },
+  {
+   "n": 4,
+   "topic": "internal wording ('should', 'defensible audit trail')",
+   "decision": "keep text exactly as the client sent it; no site change",
+   "user": "Ostavi tekst"
   }
  ]
 }
