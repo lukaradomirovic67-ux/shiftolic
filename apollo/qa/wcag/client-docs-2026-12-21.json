@@ -106,5 +106,18 @@
    "pdf_links_200": 38
   },
   "local_originals": "source/www.apollocorp.com/images/compliance/ (gitignored)"
- }
+ },
+ "decisions": [
+  {
+   "n": 1,
+   "topic": "old PDFs",
+   "decision": "deleted (see old_pdfs_deleted)"
+  },
+  {
+   "n": 2,
+   "topic": "plan period 2027-2031 vs memo 2026-2031",
+   "decision": "keep 2027-2031 as in the client document; no site change",
+   "user": "Ostavi 2027-2031"
+  }
+ ]
 }
