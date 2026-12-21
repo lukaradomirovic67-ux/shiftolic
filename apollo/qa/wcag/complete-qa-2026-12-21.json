@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-21",
+ "site": "https://apollo-corp-v2.webflow.io (staging, live publish of 21.12 with client documents and decisions 1-9)",
+ "request": "Complete QA of the whole site: visually identical to the old site, and WCAG 2.0 AA / AODA + consultant memo (tests 1-12 of ACCESSIBILITY-PLAN.md)",
+ "scope": "27 pages (build/pages.json), 39 linked PDFs, 67 redirect rows; visual: 23 pages that exist on the old site x 8 widths (1920/1440/1280/991/768/600/375/320)",
+ "outside_changes": "none: fresh snapshot of 27 pages + CSS equal to the snapshot after the last own publish (Training Required row), hdiff 0 files",
+ "visual": {
+  "method": "qa/tools/fullcmp.js + fullcmp-stitch.py, original www.apollocorp.com vs staging, full page above the footer in 4x4 blocks",
+  "combinations": 184,
+  "vs_2026_12_21_morning": "184/184 same geometry and block diff within 0.3% of qa/wcag/fullcmp-2026-12-21.json",
+  "counts": {
+   "identical": 99,
+   "known": 62,
+   "deliberate": 23
+  },
+  "known_and_deliberate": {
+   "deliberate_991_mobile_menu": "23 (769-991 px mobile menu instead of a desktop menu wider than the screen, 1.4.10)",
+   "header_481_600_taller": "14 (top menu below the logo, 1.4.10; content identical after the shift)",
+   "old_site_bugs_not_copied": "13 (Animal Testing quirks mode + Jssor error, Hair Care Jssor banner 1920 px wide)",
+   "careers_recruitment_accommodation": "7 (AODA section, memo item 8)",
+   "our_commitments_contrast": "7 (contrast fixes, 1.4.3)",
+   "pdf_label_after_links": "11 (Compliance 7, MSDS 4; '(PDF)' after links, 2.4.4)",
+   "images_scaled_instead_of_cut": "8 (Distribution map, Green Initiative product image at <=768, 1.4.10)",
+   "links_underlined": "2 (Offices 375/600, 1.4.1)"
+  },
+  "new_differences": 0,
+  "result": "pass: no new visual difference; every difference from the old site is an approved accessibility fix or an old-site bug not copied"
+ },
+ "automated": {
+  "1_axe_wcag20": {
+   "runs": 54,
+   "violations": 0,
+   "result": "pass"
+  },
+  "2_axe_21_22_best_practice": {
+   "runs": 54,
+   "violations": {
+    "region": "54 (Webflow staging badge, gone with a Site plan)",
+    "target-size": "2 runs (Home hero dots, WCAG 2.2 only, known)"
+   },
+   "incomplete_label_content_name_mismatch": "Home 375 quote arrows (arrow glyph aria-hidden, name 'Previous/Next quote'), WCAG 2.1, known",
+   "result": "pass (WCAG 2.0)"
+  },
+  "3_keyboard": {
+   "pages": 27,
+   "skip_link_first_and_to_main": "27/27",
+   "focus_ring_every_stop": "27/27",
+   "invisible_stops": 0,
+   "traps": 0,
+   "dropdowns_enter_esc": "27/27",
+   "mobile_menu_and_esc": "27/27",
+   "note": "Offices & Locations walk stops at the Google map iframe because google.com is blocked in the test sandbox (same as before; checked by hand on iPhone)",
+   "result": "pass"
+  },
+  "4_contrast": {
+   "axe": "0 violations",
+   "pixel_measurement": "16 pages x 1440/768/375 (48 runs), 2376 text measurements (banner text, main p/li/h2/h3/a, footer links), 0 below the limit except the 2 gray lines below",
+   "borderline": {
+    "where": "Offices & Locations, Contact Us banner, 'Telephone: 416.758.3700' and 'Email: info@apollocorp.com' (#767676, approved 17.12)",
+    "measured": "against white 4.54:1; the banner JPEG behind the text is mostly #FEFEFE/#FFFFFF: median 4.50:1 (meets 4.5:1); 1% of background pixels are JPEG noise (#F5-#FD), lowest 1st percentile 4.36:1",
+    "same_as": "CSS unchanged since 17.12; earlier measurement used the white value (4.54:1)",
+    "option": "#737373 (3 RGB steps darker): median 4.70:1, 1st percentile 4.55:1; needs user approval (visible change, however small)"
+   },
+   "result": "pass at the limit (median 4.50:1 on the Contact banner gray lines); optional safety margin waiting for the user"
+  },
+  "5_zoom_200_and_320": {
+   "pages": 27,
+   "horizontal_scroll_640_320_1280": 0,
+   "h1_one_per_page": "27/27",
+   "img_without_alt": 0,
+   "main": "27/27",
+   "lang_en": "27/27",
+   "result": "pass"
+  },
+  "6_text_spacing_1_4_12_wcag21": {
+   "result": "1280: 22/27, 320: 22/27",
+   "clipped": "banner text inside .hero-slides on Home, About, R&D, Offices, Compliance",
+   "change_vs_17_12": "320 was 26/27 on 17.12; the mobile banners were reverted to the old site on 20.12 (text over the image again)",
+   "note": "WCAG 2.1 only, not part of WCAG 2.0 AA / AODA"
+  },
+  "7_html_validate": {
+   "strict_rules_errors": 0,
+   "a11y_preset": "only no-redundant-role (325, role=list on menu lists, kept on purpose for VoiceOver) and prefer-native-element (15, role=list on ol)",
+   "result": "pass"
+  },
+  "8_static_html": {
+   "lang_en": "27/27",
+   "titles": "27 unique, none empty",
+   "images": "140, 0 without alt, 14 decorative alt=''",
+   "links": "1661, 0 empty; 43 new-tab links, all announced ('opens in a new tab'); 54 fewer than 17.12 = Login links (2 per page) turned into text",
+   "headings": "1 H1 per page, 0 skipped levels, 0 empty",
+   "duplicate_ids": 0,
+   "positive_tabindex": 0,
+   "forms_inputs": 0,
+   "video_audio": 0,
+   "iframes": "1 (Google map, title set)",
+   "blink_marquee_meta_refresh": 0,
+   "result": "pass"
+  },
+  "9_veraPDF_ua1": {
+   "files": 39,
+   "compliant": "2 (HRS 014 Rev. 5 policy, Multi-Year Plan 2027-2031)",
+   "failed_rules_other_37": {
+    "5-1": 37,
+    "7.21.4.1-1": 37
+   },
+   "other": 0,
+   "result": "pass (same 2 known rules from the client's source files: PDF/UA identifier and an unembedded font)"
+  },
+  "10_pdf_identical_to_verified": "39/39 live PDFs byte-identical (md5) to the verified files in build/assets.json and qa/wcag/pdf-content-order-2026-12-16.json",
+  "11_links": {
+   "pdf_links": "39 distinct, all 200, all current assets (none deleted or superseded)",
+   "internal_pages": "27/27 200",
+   "anchors": "31/31 exist",
+   "redirect_targets": "62 unique targets of 67 rows in build/redirects-301.csv, all 200",
+   "external": "neavs.org, anjac.com, LinkedIn (old site links, kept)",
+   "result": "pass"
+  },
+  "12_banners": "desktop and mobile banners part of the 184 visual combinations: same as this morning"
+ },
+ "memo": {
+  "1_wcag_checklist": {
+   "images_alt": "pass",
+   "keyboard": "pass",
+   "headings": "pass",
+   "colour_contrast": "pass",
+   "forms": "n/a (no forms)",
+   "links": "pass",
+   "pdfs": "pass",
+   "video_captions": "n/a (no video or audio)",
+   "page_titles": "pass",
+   "screen_readers": "pass (VoiceOver QA 1-36 by the user, landmarks, names)",
+   "zoom": "pass (no horizontal scroll at 200%/320 px)",
+   "tables": "pass (PDF tables 39/39; HTML has only 2 layout tables)",
+   "flashing": "pass (nothing flashes; slider has pause)",
+   "language": "pass"
+  },
+  "2_accessibility_page": "pass: /accessibility links the policy page and PDF (HRS 014 Rev. 5, 2022) and the plan",
+  "3_multi_year_plan": "pass: /multi-year-accessibility-plan + PDF, 2027-2031 (user decision: keep the client's period)",
+  "4_accessible_formats": "pass",
+  "5_assistance_contact": "pass: accessibility@apollocorp.com, 416-758-3700, address",
+  "6_feedback": "pass",
+  "7_pdfs": "pass (39/39 tagged, see tests 9-10)",
+  "8_careers_recruitment_accommodation": "pass",
+  "9_aoda_report_31_dec_2026": "client task (not on the website)",
+  "footer_structure": "pass: same ACCESSIBILITY column on 27/27 pages (Accessibility at Apollo, Accessibility Policy, Multi-Year Accessibility Plan 2027-2031, Accessible Formats & Communication Supports, Accessibility Feedback, Recruitment Accommodation)"
+ },
+ "memo_1_contrast_note": "colour_contrast pass at the limit on the 2 Contact banner gray lines (see automated.4_contrast)",
+ "wcag20": {
+  "1.1.1": "pass",
+  "1.2.1": "n/a",
+  "1.2.2": "n/a",
+  "1.2.3": "n/a",
+  "1.2.4": "n/a",
+  "1.2.5": "n/a",
+  "1.3.1": "pass",
+  "1.3.2": "pass",
+  "1.3.3": "pass",
+  "1.4.1": "pass",
+  "1.4.2": "n/a",
+  "1.4.3": "pass",
+  "1.4.4": "pass",
+  "1.4.5": "pass",
+  "2.1.1": "pass",
+  "2.1.2": "pass",
+  "2.2.1": "n/a",
+  "2.2.2": "pass",
+  "2.3.1": "pass",
+  "2.4.1": "pass",
+  "2.4.2": "pass",
+  "2.4.3": "pass",
+  "2.4.4": "pass",
+  "2.4.5": "pass",
+  "2.4.6": "pass",
+  "2.4.7": "pass",
+  "3.1.1": "pass",
+  "3.1.2": "pass",
+  "3.2.1": "pass",
+  "3.2.2": "n/a",
+  "3.2.3": "pass",
+  "3.2.4": "pass",
+  "3.3.1": "n/a",
+  "3.3.2": "n/a",
+  "3.3.3": "n/a",
+  "3.3.4": "n/a",
+  "4.1.1": "pass",
+  "4.1.2": "pass",
+  "summary": "26 pass, 12 not applicable, 0 fail"
+ },
+ "wcag20_summary": "26 pass, 12 not applicable, 0 fail (same as 17.12); 1.4.3 pass at the limit on 2 banner lines",
+ "open": [
+  "Optional: Contact banner gray lines #767676 -> #737373 for a safety margin (user decision)",
+  "At go-live: 67 redirects (build/redirects-301.csv), then tools/check-redirects.py; Webflow badge (region) disappears with a Site plan",
+  "Client: AODA compliance report by 31.12.2026"
+ ],
+ "files": {
+  "scratch": "qa1221/ (axe20.json, axewide.json, kb.json, a11ychk.log, ctr/, vera.xml, snap/), full1221b/ (shots, stitch.json)"
+ }
+}

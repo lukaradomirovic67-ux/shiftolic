@@ -494,3 +494,24 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Odluke korisnika (problem po problem) | 1) stari PDF-ovi: obrisani. 2) period plana: ostaje 2027–2031 kako piše u klijentovom dokumentu (5 godina, u skladu sa AODA pregledom bar jednom u 5 godina); na sajtu ništa ne menjamo. 3) 7 oznaka "[ontario.ca]": ostaju izbačene (linkovi izgubljeni u skenu, ne izmišljamo izvore; rečenice nepromenjene). 4) interni ton ("should", "defensible audit trail"): tekst ostaje tačno kako je klijent poslao (zvanični dokument HR-a, verzija na sajtu = original). 5) polje "Training Required on this SOP/Revision": dodato kao u njihovom dokumentu, vrednost "YES / NO" (u skenu nijedan kvadratić nije označen, samo potpis prelazi preko). Red dodat u tabelu "Standard details" na /accessibility-policy (posle "Supersedes Date") i u PDF; novi PDF 6b29a7093d1034946219b8b1 (11 strana, veraPDF ua1 PASS, md5 na CDN-u isti), linkovi prebačeni na /accessibility-policy, /accessibility i /compliance; prva verzija od danas (6b299c828ae750e705b1f939) obrisana. Posle objave: razlika na sajtu samo ta 3 linka i novi red; axe WCAG 2.0 na 3 strane × 1280/375: 0 grešaka; tabela staje na 320–1280 (bez horizontalnog skrola strane); 38 PDF linkova, svi 200. 6) potpisi: ostaju kao tekst (nazivi funkcija; u planu "signed original on file with Human Resources"); korisniku poslate slike sken / sajt / PDF. Izgled PDF-ova: ostaje naš (prekucan, pristupačan, PDF/UA); sken nije pristupačan (samo slike), pa se ne objavljuje. 7) plan, tačka 13 (feedback): ostaje samo poštanska adresa kako su poslali; mejl i telefon su na /accessibility; od klijenta i dalje treba potvrda da accessibility@apollocorp.com radi. 8) rok "Publish Plan on Apollo website – Dec. 2026" i izveštaj do 31. 12.: ne napominjemo klijentu (odluka korisnika); na sajtu ništa ne menjamo. 9) SAM 40996 (link vodi na SDS za SAM 46034, kao na originalu) i licence za Century Gothic i Gotham: ne pitamo klijenta (odluka korisnika); na sajtu ništa ne menjamo. Svih 9 problema iz QA 21. 12. rešeno odlukama korisnika |
 | Alati | `tools/clientdocs/` (content.py, gen.py, mkpdf.js, pdfpost.py, wcmp.py, snap.py, hdiff.py, pgshot.js, tblfit.js, tbltry.js, ftyear.js, urls.json) |
 | Zapis | `qa/wcag/client-docs-2026-12-21.json`, `qa/wcag/fullcmp-2026-12-21.json` |
+
+## Kompletan QA 21. 12. 2026 (ceo sajt: vizuelno kao stari + WCAG 2.0 AA / AODA + memo)
+
+| Stavka | Rezultat |
+|---|---|
+| Izmene sa strane | Nema: novi snimak 27 strana + CSS jednak snimku posle naše poslednje objave (red "Training Required") |
+| Vizuelno (23 strane × 8 širina) | 184/184 isto kao jutrošnje poređenje: 99 identično, 62 poznato, 23 namerno (meni 769–991 px). Sve razlike su odobrene popravke pristupačnosti ili greške starog sajta koje nismo kopirali. 0 novih razlika |
+| 1. axe WCAG 2.0 | 54/54 (27 × 1280/375): 0 grešaka |
+| 2. axe 2.1/2.2 + best practice | Samo poznato: `region` (Webflow bedž, samo staging), `target-size` tačkice slajdera na Home (samo 2.2) |
+| 3. Tastatura | 27/27: skip link prvi i vodi u main, fokus vidljiv na svakom koraku, bez zamki, padajući meniji Enter/Esc, mobilni meni i Esc |
+| 4. Kontrast | axe 0 grešaka. Merenje piksela: 16 strana × 1440/768/375, 2376 tekstova, sve iznad granice osim 2 sive linije na Contact Us baneru (Offices & Locations, #767676 od 17. 12.): na beloj 4.54:1, na stvarnoj JPEG pozadini (#FEFEFE) medijana 4.50:1 (prolazi), 1% piksela JPEG šum do 4.36:1. Opcija za sigurnu marginu: #737373 (medijana 4.70, 1% 4.55), čeka odluku korisnika |
+| 5. Zum 200% i 320 px | 27/27 bez horizontalnog skrola (320/640/1280); 1 H1, 1 main, lang en, 0 slika bez alt-a |
+| 6. Razmak teksta 1.4.12 (samo WCAG 2.1) | 1280: 22/27, 320: 22/27 (tekst banera u `.hero-slides` na Home, About, R&D, Offices, Compliance). Na 320 bilo 26/27 pre vraćanja mobilnih banera kao na starom sajtu (20. 12.). Nije deo WCAG 2.0 AA / AODA |
+| 7. html-validate | 0 grešaka; preset a11y samo namerno `role="list"` |
+| 8. Statički HTML | lang en 27/27; 27 jedinstvenih naslova; 140 slika (0 bez alt-a); 1661 link (0 praznih, 43 za novu karticu, svi najavljeni; 54 manje nego 17. 12. = Login linkovi pretvoreni u tekst); 1 H1, 0 preskočenih nivoa, 0 dupliranih id, nema formi ni videa |
+| 9–10. PDF | 39/39 živih PDF-ova bajt-po-bajt isti kao provereni; veraPDF: politika i plan potpuno prolaze, ostalih 37 samo poznate 5-1 i 7.21.4.1-1 (klijentovi fajlovi) |
+| 11. Linkovi | 39 PDF linkova 200, svi trenutni asseti; 27/27 strana 200; 31/31 sidara; 62 cilja 301 liste vraćaju 200 |
+| 12. Baneri | U okviru 184 vizuelna poređenja: isto kao jutros |
+| Memo 1–8 | Ispunjeno (2 i 3 od 21. 12. sa klijentovim dokumentima); footer ACCESSIBILITY isti na 27/27 strana. 9 (izveštaj do 31. 12.) radi klijent |
+| WCAG 2.0 A/AA | 26 ispunjeno, 12 nije primenljivo, 0 neispunjeno; 1.4.3 na granici kod 2 linije banera |
+| Zapis | `qa/wcag/complete-qa-2026-12-21.json` |
