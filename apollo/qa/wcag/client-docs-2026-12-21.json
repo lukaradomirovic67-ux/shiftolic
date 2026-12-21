@@ -180,6 +180,13 @@
    "topic": "plan task 'Publish Plan on Apollo website - Dec. 2026' and AODA report by Dec 31",
    "decision": "no note to the client; no site change",
    "user": "Ne treba"
+  },
+  {
+   "n": 9,
+   "topic": "SAM 40996 link opens the SAM 46034 SDS (as on the original); Century Gothic and Gotham web licences",
+   "decision": "do not ask the client; no site change",
+   "user": "Ne treba"
   }
- ]
+ ],
+ "open_questions_status": "all 9 resolved by user decisions on 2026-12-21 (see decisions); nothing is being sent to the client from this list"
 }
