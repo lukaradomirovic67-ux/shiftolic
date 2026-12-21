@@ -91,5 +91,20 @@
   "Plan says 'Publish Plan on Apollo website - Dec. 2026': the new site must be live (domain + Webflow plan) by Dec 31, or the plan must also be posted on the current site",
   "AODA compliance report by Dec 31, 2026 is filed by the client (Authorized Senior Officer)",
   "Still open from before: SAM 40996 PDF, Gotham font licence"
- ]
+ ],
+ "old_pdfs_deleted": {
+  "date": "2026-12-21",
+  "decision": "korisnik: \"da obrisi ih\"",
+  "ids": [
+   "6b22fc5245f32f49d43ea79c",
+   "6b21c7d974ec8997b5b392c3"
+  ],
+  "checks": {
+   "get_asset_after": "404 oba",
+   "pages_linking_old_ids": 0,
+   "pdf_links_on_27_pages": 38,
+   "pdf_links_200": 38
+  },
+  "local_originals": "source/www.apollocorp.com/images/compliance/ (gitignored)"
+ }
 }
