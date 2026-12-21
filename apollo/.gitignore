@@ -4,3 +4,4 @@ build/uploads/
 source/**/*.pdf
 tools/pdftag/out/
 __pycache__/
+tools/clientdocs/out/

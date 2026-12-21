@@ -468,3 +468,28 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Poreklo razlika | Dopis savetnika (PDF): doslovno traženi footer ACCESSIBILITY i Careers "Accommodation during Recruitment"; iz tačke 1 (WCAG 2.0 AA lista): kontrast Our Commitments ("Colour contrast"), "(PDF)" uz linkove ("Links", "PDFs"), meni 769–991 / 600 px i slike Distribution i Green ("Zoom/text resizing"); WCAG 2.0 AA van liste: podvučeni linkovi (1.4.1), Site Map (2.4.5). Nisu iz dopisa: greške starog sajta (Animal Testing, Hair Care, MENU na Our Commitments), godina 2026 |
 | Odluka | Korisnik 20. 12.: Our Commitments ostaje sa boljim kontrastom ("Ostaje ovako") |
 | Zapis | `qa/wcag/fullcmp-2026-12-20.json` (svaka strana i širina sa ocenom), slika `qa/commitments-stari-novi-1440.jpg` |
+
+
+## Klijentovi dokumenti 21. 12. 2026 (HRS 014 Rev. 5 i plan 2027–2031) i detaljan QA
+
+| Stavka | Rezultat |
+|---|---|
+| Zahtev | Korisnik: klijent je poslao HRS 014 (2022) i Multi-Year Accessibility Plan; ubaciti ih, pa detaljan QA: da li je sajt vizuelno isti kao trenutni i da li poštuje sva pravila iz dopisa (WCAG 2.0 AA), na kraju dodatna pitanja |
+| Ulaz | Dva skena (po 9 strana, samo slika, bez tagova). Skenovi nisu u repou (interni HR originali) |
+| Prepis | `tools/clientdocs/content.py`, provera reč po reč prema OCR-u (`wcmp.py`): razlikuju se samo namerne ispravke. HRS 014: "drain injury" → "brain injury", "SELECTON" → "Selection", "maybe available" → "may be available", "are communicates to" → "are communicated to". Plan: izbačeno 7 oznaka "[ontario.ca]", red sa crtama u tački 15 prikazan kao lista, potpis kao tekst. Izostavljeno: polje "Training Required" i napomena o važenju štampe |
+| PDF-ovi | Novi pristupačni PDF-ovi iz prepisa (`gen.py` → `mkpdf.js` → `pdfpost.py`): `HRS-014-Accessibility-Policy-Rev5-2022.pdf` (11 strana, asset 6b299c828ae750e705b1f939) i `Multi-Year-Accessibility-Plan-2027-2031.pdf` (10 strana, asset 6b299c82717b06bd85b91497). veraPDF PDF/UA-1 PASS, naslovi H1/H2/H3, zaglavlja tabela sa scope, logo sa alt, jezik en, brojevi strana kao artefakt. Živi fajlovi isti bajt po bajt (md5) |
+| Sajt | /accessibility-policy: tekst iz 2016. zamenjen sa HRS 014 Rev. 5 (tabela "Standard details", tabela izmena, odeljci 1.0–12.0). /multi-year-accessibility-plan: plan 2013–2018 zamenjen planom 2027–2031 (podnaslov ostaje H2 kao odlučeno 17. 12.). /accessibility: oba PDF linka na nove fajlove. /compliance: HRS 014 na novi PDF, "Multi-Year Accessibility Plan 2013-2018" → "2027-2031" (tekst, aria-label, PDF). Footer na svim stranama: "2026–2031" → "2027–2031" (visina footera i link isti na 8 širina) |
+| Nađeno i popravljeno | Na telefonu (320–375 px) tabela izmena i tabela prioriteta bile su šire od kolone, a sekcija ima overflow hidden, pa se desni deo odsecao. Svaka tabela je sada u `div.aoda-table-wrap` (role=region, aria-label, tabindex=0, overflow-x:auto), a ispod 480 px ćelije imaju padding 6px 8px. Na 375 i 414 px svih 5 tabela staje cele; na 320/360 px dve se pomeraju bočno, ništa nije odsečeno. Desktop 600–1440 px isti do piksela pre i posle (10/10) |
+| Spoljne izmene | Snimak pre bilo kakve izmene (21. 12.) prema posle: razlikuje se samo gore navedeno, a site.css ima samo nove klase. Neobjavljena izmena od 21:19 UTC ne vidi se u objavljenom HTML/CSS-u 27 strana |
+| Izgled celog sajta | `qa/tools/fullcmp.js` + `fullcmp-stitch.py`: 23 strane × 8 širina = 184, sve isto kao 20. 12. (99 iste, 62 poznate, 23 namerne). Nema nove razlike |
+| Tekst strana | Objavljeni tekst obe strane jednak je generisanim delovima (24.408 i 13.840 znakova) |
+| axe WCAG 2.0 | 54/54 (27 strana × 1280/375): 0 grešaka; posle popravke tabela 4 promenjene strane 8/8: 0. Šire (2.1/2.2 + best practice): samo `region` (Webflow bedž, samo staging) |
+| Kontrast (mereno) | Obe strane na 1440/375/320: 73 i 100 tekstova, 0 ispod 4.5:1 (3:1 za veliki tekst); najniže 6.48:1 (H1) |
+| Tastatura | 4 promenjene strane: skip link prvi i vodi u main, fokus vidljiv, bez zamki, meniji, mobilni meni i Esc |
+| Struktura | 1 H1, 1 main, lang en, nivoi naslova bez preskakanja; bez horizontalnog skrola na 320/640/1280; razmak teksta 1.4.12 bez odsecanja |
+| Linkovi | 38 različitih PDF linkova na sajtu, svi 200; 0 linkova na stari PDF politike i stari plan. 301 lista: stari PDF-ovi i dalje vode na /accessibility-policy i /multi-year-accessibility-plan, gde je sada nova verzija |
+| Memo | 1, 4–8 ispunjeno kao 17. 12.; 2 (politika HRS 014) i 3 (višegodišnji plan) sada ispunjeni; plan je 2027–2031, a memo je pominjao 2026–2031. 9 (izveštaj do 31. 12.) radi klijent |
+| Stari PDF-ovi | 2016 politika (6b22fc5245f32f49d43ea79c) i plan 2013–2018 (6b21c7d974ec8997b5b392c3) više nisu linkovani; nisu obrisani (čeka se odluka korisnika). `build/assets.json` dopunjen |
+| Pitanja za klijenta | Period 2027–2031 umesto 2026–2031; oznake [ontario.ca] (izbaciti ili pravi linkovi); interni ton teksta objavljen kakav jeste; polje "Training Required"; potpis kao tekst; u planu (tačka 13) samo poštanska adresa, potvrda accessibility@; brisanje starih PDF-ova; "Publish Plan on Apollo website – Dec. 2026" traži da novi sajt bude živ do 31. 12. ili da se plan stavi i na trenutni sajt; izveštaj do 31. 12. podnosi klijent; i dalje otvoreno SAM 40996 i licenca za Gotham |
+| Alati | `tools/clientdocs/` (content.py, gen.py, mkpdf.js, pdfpost.py, wcmp.py, snap.py, hdiff.py, pgshot.js, tblfit.js, tbltry.js, ftyear.js, urls.json) |
+| Zapis | `qa/wcag/client-docs-2026-12-21.json`, `qa/wcag/fullcmp-2026-12-21.json` |

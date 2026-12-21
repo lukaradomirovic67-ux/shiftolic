@@ -94,8 +94,8 @@ PDFS = [
     ("SDS SAM 48629 Hand Sanitizer BZK", "MSDS Information", CDN + "6b231ba6dd6b81dfec9dd6be_SDS_SAM_48629_Hand_Sanitizer_BZK.PDF"),
     ("Cleansing Dandruff Shampoo 400 ml (Drug Facts)", "Compliance", CDN + "6b231b65045c8a7501333557_Cleansing_Dandruff_Pyrithione_Zinc_Shampoo_400ml_DIN_02479079.pdf"),
     ("Sustainability Report 2016", "Compliance", CDN + "6b231b87ceadb897a880bd6b_Sustainability%20Report%202016.pdf"),
-    ("Accessibility Policy (Customer Service & IASR Standard)", "Accessibility Policy", CDN + "6b22fc5245f32f49d43ea79c_Accessibility%20for%20Persons%20with%20Disabilities%20-%20Customer%20Service%20%26%20IASR%20Standard.pdf"),
-    ("Multi-Year Accessibility Plan 2013-2018", "Multi-Year Accessibility Plan", CDN + "6b21c7d974ec8997b5b392c3_Multi-Year%20Accessibility%20Plan%202013-2018.pdf"),
+    ("Accessibility Policy HRS 014 Rev. 5 (2022)", "Accessibility Policy", CDN + "6b299c828ae750e705b1f939_HRS-014-Accessibility-Policy-Rev5-2022.pdf"),
+    ("Multi-Year Accessibility Plan 2027-2031", "Multi-Year Accessibility Plan", CDN + "6b299c82717b06bd85b91497_Multi-Year-Accessibility-Plan-2027-2031.pdf"),
 ]
 PDF_CHECKS = [
     ("Naslov u traci", "Otvori PDF.", "U traci prozora piše naslov dokumenta, ne ime fajla."),

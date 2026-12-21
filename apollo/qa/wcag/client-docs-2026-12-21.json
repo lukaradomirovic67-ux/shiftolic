@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-21",
+ "site": "Apollo Corp v2 (6b1c373a8f4b49b6ee1bdaa5), staging https://apollo-corp-v2.webflow.io",
+ "request": "secas se sta smo pitali klijenta, e pa sada smo dobili ova dva fajla, nakon sto ih ubacis uradi detaljan qa da li je vizuelno sajt identican kao njihov ternutni i da li postuje sva pravila iz onog wcag standarda iz ovog pdf-a, i sva dodatna pitanja na kraju izlistaj",
+ "inputs": {
+  "hrs014": "HRS 014 Accessibility for Persons with Disabilities: Customer Service & IASR Standard, Rev. 5, effective Oct 6 2022 (scan, 9 pages, image only)",
+  "plan": "Multi-Year Accessibility Plan 2027-2031, approved Dec 17 2026 (scan, 9 pages, image only)",
+  "note": "scans not committed (internal HR originals)"
+ },
+ "transcription": {
+  "tool": "tools/clientdocs/content.py + wcmp.py (word diff vs OCR)",
+  "result": "only intended corrections differ",
+  "corrections_hrs014": [
+   "drain injury -> brain injury",
+   "SELECTON -> Selection",
+   "maybe available -> may be available",
+   "are communicates to -> are communicated to"
+  ],
+  "plan_edits": [
+   "7 '[ontario.ca]' citation markers left out",
+   "section 15 pipe line shown as a list",
+   "signature shown as text (signed original on file with HR)"
+  ],
+  "omitted": [
+   "'Training Required' field (HRS 014 header)",
+   "print-expiry footer"
+  ]
+ },
+ "pdfs": {
+  "HRS-014-Accessibility-Policy-Rev5-2022.pdf": {
+   "asset": "6b299c828ae750e705b1f939",
+   "pages": 11,
+   "md5": "daded539ba9533422c4bfe97aaa7cb27",
+   "verapdf_ua1": "PASS",
+   "structure": "1 H1, 13 H2, 23 H3, 10 TH with scope, logo Figure alt"
+  },
+  "Multi-Year-Accessibility-Plan-2027-2031.pdf": {
+   "asset": "6b299c82717b06bd85b91497",
+   "pages": 10,
+   "md5": "f3ab47e46eadb5784091d01c88760a64",
+   "verapdf_ua1": "PASS",
+   "structure": "1 H1, 17 H2, 7 H3, 9 TH with scope"
+  },
+  "live_check": "both live files byte-identical (md5) to the validated ones"
+ },
+ "site_changes": {
+  "/accessibility-policy": "old 2016 text replaced by HRS 014 Rev. 5 (2022): H1, subtitle, PDF link, Standard details table (row headers), SOP revision history table (column headers), sections 1.0-12.0 (H2/H3)",
+  "/multi-year-accessibility-plan": "2013-2018 plan replaced by 2027-2031 plan: subtitle H2 (kept as decided 17.12), plan details table, priorities and KPI tables, sections 1-16 + Approval",
+  "/accessibility": "Accessibility Policy (PDF) and Multi-Year Accessibility Plan (PDF) links -> new assets",
+  "/compliance": "HRS 014 link -> new PDF; 'Multi-Year Accessibility Plan 2013-2018' -> '2027-2031' (text + aria-label) and new PDF",
+  "footer (all pages)": "'Multi-Year Accessibility Plan 2026-2031' -> '2027-2031' (footer layout measured equal at 8 widths)",
+  "styles": "aoda-table, aoda-th, aoda-td, is-decimal, aoda-table-wrap (overflow-x:auto); tiny breakpoint cell padding 6px 8px",
+  "old_assets": "2016 policy (6b22fc5245f32f49d43ea79c) and 2013-2018 plan (6b21c7d974ec8997b5b392c3) no longer linked anywhere; not deleted (waiting for the user)"
+ },
+ "outside_changes": "snapshot before (21.12 before any change) vs after: only the changes above; site.css only the new classes. The unpublished change from 21:19 UTC is not visible in the published HTML/CSS of the 27 pages",
+ "found_and_fixed": {
+  "issue": "tables clipped on phones: SOP revision history 352 px and priorities 365 px wide in a 290-345 px column, section has overflow hidden -> right part cut off at 320-375 px",
+  "fix": "each table in div.aoda-table-wrap (role=region, aria-label, tabindex=0, overflow-x:auto); cell padding 6px 8px <=479 px",
+  "verify": "375/414: all 5 tables fit; 320/360: 2 tables scroll inside the wrapper, nothing clipped, page has no horizontal scroll; desktop 600-1440 px pixel-identical before/after (10/10)"
+ },
+ "tests": {
+  "visual_whole_site": "qa/wcag/fullcmp-2026-12-21.json: 23 pages x 8 widths = 184, all equal to the 20.12 result (99 identical, 62 known, 23 deliberate), no new difference",
+  "page_text": "published text of both pages equals the generated parts (24,408 and 13,840 characters)",
+  "axe_wcag20": "54/54 (27 pages x 1280/375): 0 violations; after the table fix 8/8 on the 4 changed pages: 0",
+  "axe_wide": "only known: region (Webflow badge, staging only)",
+  "contrast_measured": "cmcontrast2 on both pages at 1440/375/320: 73 and 100 text items, 0 below 4.5:1 (3:1 large); lowest 6.48:1 (H1)",
+  "keyboard": "kbaudit on 4 changed pages: skip link first and into main, focus visible on every stop, no traps, dropdowns, mobile menu + Esc",
+  "structure": "1 H1, 1 main, lang en, heading levels without gaps, no h-scroll at 320/640/1280, text spacing 1.4.12 no clipping",
+  "links": "38 distinct PDF links on the site all 200; 0 links to the old policy/plan PDFs",
+  "pdf": "veraPDF PDF/UA-1 PASS on both live PDFs"
+ },
+ "memo": {
+  "1_wcag_checklist": "pass (as 17.12; tables now also on HTML pages: header cells with scope)",
+  "2_accessibility_policy": "pass: HRS 014 Rev. 5 (2022) on /accessibility-policy + accessible PDF",
+  "3_multi_year_plan": "pass: 2027-2031 plan on /multi-year-accessibility-plan + accessible PDF (memo said 2026-2031; client plan is 2027-2031)",
+  "4_accessible_formats": "pass",
+  "5_assistance_contact": "pass (accessibility@apollocorp.com still to be confirmed by the client)",
+  "6_feedback": "pass",
+  "7_pdfs": "pass",
+  "8_careers": "pass",
+  "9_aoda_report": "client task: 'File accessibility compliance report - Authorized Senior Officer - December 31, 2026'"
+ },
+ "open_questions_for_client": [
+  "Plan period 2027-2031 vs memo 2026-2031 (footer and Compliance now say 2027-2031)",
+  "7 '[ontario.ca]' markers removed: OK, or real links to ontario.ca?",
+  "Internal wording published as-is (e.g. 'should', 'defensible audit trail', 'Ontario specifically requires...')?",
+  "HRS 014 'Training Required' field left out (unclear in the scan)",
+  "Signatures shown as text; signed originals stay with HR: OK?",
+  "Plan section 13 feedback: mailing address only - add accessibility@apollocorp.com and 416-758-3700? Is the mailbox active?",
+  "Delete the old 2016 policy and 2013-2018 plan PDFs from Webflow assets?",
+  "Plan says 'Publish Plan on Apollo website - Dec. 2026': the new site must be live (domain + Webflow plan) by Dec 31, or the plan must also be posted on the current site",
+  "AODA compliance report by Dec 31, 2026 is filed by the client (Authorized Senior Officer)",
+  "Still open from before: SAM 40996 PDF, Gotham font licence"
+ ]
+}
