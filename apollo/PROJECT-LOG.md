@@ -206,7 +206,7 @@ Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
 | 4.1.2 Name, Role, Value | A | Ispunjeno | Dugmad sa imenom, `aria-expanded`/`aria-controls`; carousel `aria-roledescription`, slajdovi `role=group` "1 of 3"; axe aria/button-name/link-name 0 |
 | 1.2.4 Captions (Live) | AA | Nije primenljivo | Nema live medija |
 | 1.2.5 Audio Description (Prerecorded) | AA | Nije primenljivo | Nema videa |
-| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1). Contact Us baner (Offices & Locations): 2 sive linije "Telephone" i "Email" bile #9d9d9d = 2.71:1 (isto na originalnoj slici); 17. 12. po odluci korisnika potamnjene na #767676 = 4.54:1 (izmereno na objavljenom baneru) |
+| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1). Contact Us baner (Offices & Locations): 2 sive linije "Telephone" i "Email" bile #9d9d9d = 2.71:1 (isto na originalnoj slici); 17. 12. po odluci korisnika potamnjene na #767676; 22. 12. na #737373 jer je JPEG pozadina iza teksta #FEFEFE, a ne čisto bela (najlošiji piksel 4.54:1, medijana 4.70:1) |
 | 1.4.4 Resize text | AA | Ispunjeno | 200% zoom (640px) i 320px: bez horizontalnog skrola i sečenja na 27 strana; meni prelazi u mobilni ispod 992px |
 | 1.4.5 Images of Text | AA | Ispunjeno | Svih 12 banera (14 mesta) ima natpis kao pravi HTML tekst (font Gotham) preko pozadine bez teksta; izgleda isto kao original. U slici ostaju samo logotipi (izuzetak u WCAG). Kategorije proizvoda su već imale pravi tekst. Detalji: "Izmene 17. 12. 2026 (banneri" |
 | 2.4.5 Multiple Ways | AA | Ispunjeno | Gornji meni + nova strana Site Map (link u footeru svake strane) + footer kolone |
@@ -515,3 +515,14 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Memo 1–8 | Ispunjeno (2 i 3 od 21. 12. sa klijentovim dokumentima); footer ACCESSIBILITY isti na 27/27 strana. 9 (izveštaj do 31. 12.) radi klijent |
 | WCAG 2.0 A/AA | 26 ispunjeno, 12 nije primenljivo, 0 neispunjeno; 1.4.3 na granici kod 2 linije banera |
 | Zapis | `qa/wcag/complete-qa-2026-12-21.json` |
+
+### Contact Us sive linije #737373, 22. 12. 2026
+
+| Stavka | Rezultat |
+|---|---|
+| Odluka | Korisnik: "Potamni na 737373" (posle objašnjenja da to ne vraća izgled starog sajta, stari je #9d9d9d = 2.71:1, već daje rezervu za kontrast) |
+| Izmena | Webflow kombo klase `.ban-t.is-contact-t1` i `.ban-t.is-contact-t2`: color #767676 → #737373; objavljeno; `build/webflow/banners.css` usklađen |
+| Kontrast posle | Offices & Locations na 1440/1280/991/768/375/320: medijana 4.70:1, najlošiji piksel (1%) 4.54–4.62:1, 0 padova |
+| Pikseli | Menjaju se samo te 2 linije, najviše 3 nijanse po kanalu; visina strane ista |
+| Ceo sajt | HTML svih 27 strana isti; u CSS-u samo te 2 boje. axe WCAG 2.0 na Offices 1280/375: 0 grešaka |
+| Zapis | `qa/wcag/complete-qa-2026-12-21.json` (automated.4_contrast.fixed_2026_12_22) |

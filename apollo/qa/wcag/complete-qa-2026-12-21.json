@@ -61,7 +61,16 @@
     "same_as": "CSS unchanged since 17.12; earlier measurement used the white value (4.54:1)",
     "option": "#737373 (3 RGB steps darker): median 4.70:1, 1st percentile 4.55:1; needs user approval (visible change, however small)"
    },
-   "result": "pass at the limit (median 4.50:1 on the Contact banner gray lines); optional safety margin waiting for the user"
+   "result": "pass with margin since 22.12 (Contact banner gray lines #737373, worst 4.54:1)",
+   "fixed_2026_12_22": {
+    "user_decision": "Potamni na 737373",
+    "change": "Webflow combo classes .ban-t.is-contact-t1 and .ban-t.is-contact-t2 color #767676 -> #737373, published",
+    "measured_after": "Offices & Locations at 1440/1280/991/768/375/320: median 4.70:1, worst (1st percentile) 4.54-4.62:1, 0 fails",
+    "pixels": "only the 2 lines change, at most 3 levels per channel (1440: 3665 px, 768: 1270 px, 375: 414 px); page size unchanged",
+    "site_diff": "27 pages HTML unchanged; site CSS: only these 2 color values",
+    "axe_wcag20": "offices-locations 1280/375: 0 violations",
+    "old_site": "#9d9d9d (2.71:1); the difference from the old site exists since 17.12 and stays invisible to the eye"
+   }
   },
   "5_zoom_200_and_320": {
    "pages": 27,
@@ -145,7 +154,7 @@
   "9_aoda_report_31_dec_2026": "client task (not on the website)",
   "footer_structure": "pass: same ACCESSIBILITY column on 27/27 pages (Accessibility at Apollo, Accessibility Policy, Multi-Year Accessibility Plan 2027-2031, Accessible Formats & Communication Supports, Accessibility Feedback, Recruitment Accommodation)"
  },
- "memo_1_contrast_note": "colour_contrast pass at the limit on the 2 Contact banner gray lines (see automated.4_contrast)",
+ "memo_1_contrast_note": "colour_contrast pass; Contact banner gray lines darkened to #737373 on 22.12 (worst 4.54:1)",
  "wcag20": {
   "1.1.1": "pass",
   "1.2.1": "n/a",
@@ -187,9 +196,8 @@
   "4.1.2": "pass",
   "summary": "26 pass, 12 not applicable, 0 fail"
  },
- "wcag20_summary": "26 pass, 12 not applicable, 0 fail (same as 17.12); 1.4.3 pass at the limit on 2 banner lines",
+ "wcag20_summary": "26 pass, 12 not applicable, 0 fail (same as 17.12); 1.4.3 pass with margin after the 22.12 fix",
  "open": [
-  "Optional: Contact banner gray lines #767676 -> #737373 for a safety margin (user decision)",
   "At go-live: 67 redirects (build/redirects-301.csv), then tools/check-redirects.py; Webflow badge (region) disappears with a Site plan",
   "Client: AODA compliance report by 31.12.2026"
  ],
