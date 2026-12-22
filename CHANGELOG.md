@@ -3,6 +3,19 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 22.12.2026: Cookie banner i prozor „Cookie settings“ u dizajnerovom stilu (samo staging)
+Tvoje „ajde samo ovaj nas trenutni prepravi da bude dizajnerski kao ovaj“. Tekstovi, dugmad, `data-cookie` atributi, logika i EU/US ponašanje su isti; promenjen je samo izgled. Kategorija Marketing nije dodata. Objavljeno samo na staging; pravi domen čeka tvoju dozvolu. Kopija pre izmene: `backup/cookie-design-2026-12-22/` (objavljeni HTML i CSS sa staginga i www, plus izdvojena cookie pravila).
+- Banner (`cookie-banner_component`): širina 400, odmak 24 od ivice, padding 28, radius 24, ivica #e3eae6, nova senka, mint svetlo gore desno i tanka mint linija na vrhu (background-image). Naslov 20/26, tekst #4a5a52 15/24. Telefon: padding 24, radius 20.
+- Dugmad (`cookie-button`): visina 48, radius 12, 16/500, bez ivice; Settings i Save settings svetlo sivo (#f1f4f1), Decline/Accept/OK/Accept all tamna (#0d1928, hover #13233a). Decline i Accept ostaju jednaki. Na hover se tekst pomeri levo i pojavi se strelica (mint na tamnim). Banner: dugmad u jednom redu (grid), i na telefonu.
+- Prozor: pozadina zatamnjena 40% sa blur 6px; kartica do 560 širine, radius 28, padding 36, nova senka, mint svetlo i linija kao na banneru. Naslov 26/32. Kategorije bez okvira, odvojene linijom. „Always on“ kao mint pilula sa tačkom. Prekidač 44×26, uključen je mint; oko prekidača je tanka tamnija ivica da bi se video i kad je isključen (dizajnerova verzija bez ivice ima kontrast 1,2:1). Dugme × je sivi krug i okrene se na hover. Dno sa dugmićima odvojeno linijom. Telefon: prozor uz dno ekrana, dugmad pola-pola.
+- Crtež kolačića (SVG iz dizajnerovog koda) u banneru (72 px, gore desno, na hover se malo okrene) i u prozoru (96 px, preko gornjeg desnog ugla; telefon 64 px). Senka je okrugla, nema sivog kvadrata koji se vidi u Figmi. Elementi: `cookie-banner_art`, `cookie-modal_art` (aria-hidden).
+- Novi omotač `cookie-modal_card` oko `cookie-modal_dialog` (potreban da crtež viri preko ugla, a da se sadržaj i dalje skroluje). JS nije menjan.
+- Animacije (ulazak bannera odozdo, prozor fade + blago uvećanje, strelica na dugmićima, okret kolačića) su u `<style>` u embedu crteža u banneru, u Footer komponenti. Uz „smanji pokrete“ ostaje samo fade. Kod embeda: `webflow-assets/site-code/cookie-art-embed.html`.
+- Nove boje (#4a5a52, #e3eae6, #f1f4f1, #eaf7f0, #1f6b4a) su upisane direktno u cookie klase, nisu dodate kao promenljive sajta.
+Provera na stagingu (Playwright, `notes/cookie-restyle-2026-12-22/`):
+- EU Decline / Accept, US OK, Settings → uključi → Save, Settings → Accept all: kolačić `nues_consent` i GA isključen/uključen tačno kao pre. Esc, klik na pozadinu i × zatvaraju prozor bez odluke. Fokus ostaje u prozoru (Tab kruži). Nijedno dugme ne seče tekst. Nema horizontalnog skrola na 360, 375, 768, 1280, 1366, 1440.
+- Visina bannera: 263 px na desktopu (pre 220), 255 na telefonu (pre 234). Zato sada potpuno pokriva „Meet Your Strategist“ i na 1440×900 i 1536×864 (pre 45% i 75%); na 1280 i 1366 je i pre pokrivao 100%, na 1680+ ništa.
+
 ## 04.12.2026: LANSIRANO, www.nues.agency je na novom sajtu
 Luka je skinuo domen sa starog Webflow sajta, dodao ga na novi (glavni www.nues.agency), Danilo je zamenio vrednost TXT `_webflow` kod registra, i sajt je objavljen. Pre toga Luka je u Site settings → SEO upisao robots.txt. A i CNAME zapisi nisu menjani (već su pokazivali na Webflow, 198.202.211.1).
 Moja provera posle prelaska (skripta `postlaunch.py`, plus Playwright na Let's talk):
