@@ -542,3 +542,20 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Nije kontrast | Kids & Bath na 768px: "PRODUCTS" preklapa opis, isto kao na starom sajtu; ostavljeno |
 | Zapis | `qa/wcag/complete-qa-2026-12-21.json` (automated.4_contrast.margin_2026_12_22), `build/webflow/banners.css` |
 
+
+## Kompletan QA 22. 12. 2026 (posle kontrasta sa rezervom: vizuelno kao stari + WCAG 2.0 AA / AODA + memo)
+
+| Provera | Rezultat |
+|---|---|
+| Spoljne izmene | Nema: snimak 27 strana + CSS isti kao posle moje poslednje objave; u odnosu na 21. 12. razlikuje se samo CSS (pravila za kontrast) |
+| Vizuelno prema starom sajtu | 23 strane × 8 širina = 184 kombinacije, sve iste kao 21. 12. (99 identično, 62 poznato, 23 namerno); najveća promena +0.063% (Offices 1440, 2 sive linije); 0 novih razlika |
+| axe WCAG 2.0 | 27 × 1280/375 = 54: 0 grešaka |
+| axe 2.1/2.2 + best practice | Isto kao 21. 12.: samo `region` (Webflow bedž) i `target-size` (tačkice na Home, WCAG 2.2) |
+| Tastatura | 27/27, rezultat identičan 21. 12. |
+| Struktura / zoom / 320px | 0 problema; 1.4.12 (WCAG 2.1) isto kao 21. 12. |
+| HTML | Isti kao 21. 12.; html-validate strogo 0 grešaka |
+| PDF | 39/39 rade (200) i bajt-identični proverenim fajlovima od 21. 12.; veraPDF isti |
+| Linkovi | 27/27 strana, 31/31 sidra, 62/62 cilja preusmerenja: 200 |
+| Kontrast | Prolazi sa rezervom: najlošiji piksel ≥ 5.1:1 (običan tekst), ≥ 3.48:1 (veliki), merenje posle objave 22. 12. |
+| Memo | Footer ACCESSIBILITY kolona na 27/27, /accessibility sve sekcije, Careers accommodation |
+| Zapis | `qa/wcag/complete-qa-2026-12-22.json`, `qa/wcag/fullcmp-2026-12-22.json` |

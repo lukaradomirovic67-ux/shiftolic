@@ -1,0 +1,2583 @@
+{
+ "date": "2026-12-22",
+ "request": "ajde sada uradi kompletan qa, da li je sve kao na starom sajtu dizajnerski i da li prolazimo accessebility test",
+ "method": "Same as qa/wcag/fullcmp-2026-12-21.json (qa/tools/fullcmp.js 23 pages x 8 widths, qa/tools/fullcmp-stitch.py above the footer), run after the contrast margin publish of 22.12",
+ "counts": {
+  "identical": 99,
+  "known": 62,
+  "deliberate": 23
+ },
+ "result": "184/184 combinations same as 21.12 (geometry equal, block diff within 0.3%; largest change +0.063% on Offices 1440 = the 2 gray Contact lines): no new visual difference",
+ "rows": [
+  {
+   "page": "about",
+   "w": 1280,
+   "footer_o": 1647,
+   "footer_s": 1647,
+   "dy": 0,
+   "pct": 0.125,
+   "rows": [
+    188,
+    364
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.125% -> 0.125%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 1280,
+   "footer_o": 1622,
+   "footer_s": 1466,
+   "dy": -156,
+   "pct": 6.409,
+   "rows": [
+    140,
+    1048
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 6.409% -> 6.409%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 1280,
+   "footer_o": 1071,
+   "footer_s": 1071,
+   "dy": 0,
+   "pct": 0.143,
+   "rows": [
+    168,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.131% -> 0.143%)"
+  },
+  {
+   "page": "careers",
+   "w": 1280,
+   "footer_o": 1112,
+   "footer_s": 1273,
+   "dy": 0,
+   "pct": 0.651,
+   "rows": [
+    160,
+    1080
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.651% -> 0.651%)"
+  },
+  {
+   "page": "commitments",
+   "w": 1280,
+   "footer_o": 2205,
+   "footer_s": 2206,
+   "dy": 0,
+   "pct": 28.85,
+   "rows": [
+    24,
+    2200
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 28.864% -> 28.850%)"
+  },
+  {
+   "page": "compliance",
+   "w": 1280,
+   "footer_o": 1437,
+   "footer_s": 1459,
+   "dy": 0,
+   "pct": 3.685,
+   "rows": [
+    188,
+    1392
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.685% -> 3.685%)"
+  },
+  {
+   "page": "distribution",
+   "w": 1280,
+   "footer_o": 1198,
+   "footer_s": 1198,
+   "dy": 0,
+   "pct": 0.53,
+   "rows": [
+    156,
+    364
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.530% -> 0.530%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 1280,
+   "footer_o": 1035,
+   "footer_s": 1035,
+   "dy": 0,
+   "pct": 0.008,
+   "rows": [
+    516,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.008% -> 0.008%)"
+  },
+  {
+   "page": "green",
+   "w": 1280,
+   "footer_o": 1523,
+   "footer_s": 1523,
+   "dy": 0,
+   "pct": 0.372,
+   "rows": [
+    160,
+    260
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.372% -> 0.372%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 1280,
+   "footer_o": 1535,
+   "footer_s": 1402,
+   "dy": -133,
+   "pct": 10.122,
+   "rows": [
+    140,
+    1320
+   ],
+   "verdict": "known: Old site bug: Jssor has no prototype, banner stays 1920 px wide below 1920 (horizontal scroll); not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 10.124% -> 10.122%)"
+  },
+  {
+   "page": "home",
+   "w": 1280,
+   "footer_o": 2178,
+   "footer_s": 2178,
+   "dy": 0,
+   "pct": 0.172,
+   "rows": [
+    112,
+    2004
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.172% -> 0.172%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 1280,
+   "footer_o": 1035,
+   "footer_s": 1035,
+   "dy": 0,
+   "pct": 0.015,
+   "rows": [
+    244,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.008% -> 0.015%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 1280,
+   "footer_o": 1035,
+   "footer_s": 1035,
+   "dy": 0,
+   "pct": 0.145,
+   "rows": [
+    200,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.144% -> 0.145%)"
+  },
+  {
+   "page": "mission",
+   "w": 1280,
+   "footer_o": 1389,
+   "footer_s": 1389,
+   "dy": 0,
+   "pct": 0.378,
+   "rows": [
+    144,
+    260
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.378% -> 0.378%)"
+  },
+  {
+   "page": "msds",
+   "w": 1280,
+   "footer_o": 1361,
+   "footer_s": 1361,
+   "dy": 0,
+   "pct": 0.662,
+   "rows": [
+    516,
+    1272
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.662% -> 0.662%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 1280,
+   "footer_o": 1035,
+   "footer_s": 1035,
+   "dy": 0,
+   "pct": 0.008,
+   "rows": [
+    516,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.008% -> 0.008%)"
+  },
+  {
+   "page": "offices",
+   "w": 1280,
+   "footer_o": 1331,
+   "footer_s": 1331,
+   "dy": 0,
+   "pct": 0.314,
+   "rows": [
+    144,
+    1172
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.263% -> 0.314%)"
+  },
+  {
+   "page": "privacy",
+   "w": 1280,
+   "footer_o": 1247,
+   "footer_s": 1247,
+   "dy": 0,
+   "pct": 0.203,
+   "rows": [
+    160,
+    364
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.203% -> 0.203%)"
+  },
+  {
+   "page": "products",
+   "w": 1280,
+   "footer_o": 1878,
+   "footer_s": 1878,
+   "dy": 0,
+   "pct": 0.286,
+   "rows": [
+    148,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.286% -> 0.286%)"
+  },
+  {
+   "page": "research",
+   "w": 1280,
+   "footer_o": 1198,
+   "footer_s": 1198,
+   "dy": 0,
+   "pct": 0.546,
+   "rows": [
+    160,
+    236
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.546% -> 0.546%)"
+  },
+  {
+   "page": "services",
+   "w": 1280,
+   "footer_o": 1693,
+   "footer_s": 1693,
+   "dy": 0,
+   "pct": 0.3,
+   "rows": [
+    160,
+    620
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.300% -> 0.300%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 1280,
+   "footer_o": 1035,
+   "footer_s": 1035,
+   "dy": 0,
+   "pct": 0.008,
+   "rows": [
+    516,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.008% -> 0.008%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 1280,
+   "footer_o": 1167,
+   "footer_s": 1167,
+   "dy": 0,
+   "pct": 0.008,
+   "rows": [
+    516,
+    940
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.008% -> 0.008%)"
+  },
+  {
+   "page": "about",
+   "w": 1440,
+   "footer_o": 1680,
+   "footer_s": 1680,
+   "dy": 0,
+   "pct": 0.128,
+   "rows": [
+    136,
+    396
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.128% -> 0.128%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 1440,
+   "footer_o": 1622,
+   "footer_s": 1500,
+   "dy": -122,
+   "pct": 7.287,
+   "rows": [
+    140,
+    912
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 7.287% -> 7.287%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 1440,
+   "footer_o": 1104,
+   "footer_s": 1104,
+   "dy": 0,
+   "pct": 0.153,
+   "rows": [
+    172,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.138% -> 0.153%)"
+  },
+  {
+   "page": "careers",
+   "w": 1440,
+   "footer_o": 1146,
+   "footer_s": 1307,
+   "dy": 0,
+   "pct": 0.6,
+   "rows": [
+    168,
+    1116
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.600% -> 0.600%)"
+  },
+  {
+   "page": "commitments",
+   "w": 1440,
+   "footer_o": 2284,
+   "footer_s": 2284,
+   "dy": 0,
+   "pct": 31.497,
+   "rows": [
+    24,
+    2280
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 31.528% -> 31.497%)"
+  },
+  {
+   "page": "compliance",
+   "w": 1440,
+   "footer_o": 1470,
+   "footer_s": 1493,
+   "dy": 0,
+   "pct": 3.121,
+   "rows": [
+    200,
+    1424
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.121% -> 3.121%)"
+  },
+  {
+   "page": "distribution",
+   "w": 1440,
+   "footer_o": 1232,
+   "footer_s": 1232,
+   "dy": 0,
+   "pct": 0.335,
+   "rows": [
+    168,
+    248
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.335% -> 0.335%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 1440,
+   "footer_o": 1068,
+   "footer_s": 1068,
+   "dy": 0,
+   "pct": 0.049,
+   "rows": [
+    232,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.048% -> 0.049%)"
+  },
+  {
+   "page": "green",
+   "w": 1440,
+   "footer_o": 1557,
+   "footer_s": 1557,
+   "dy": 0,
+   "pct": 0.158,
+   "rows": [
+    168,
+    336
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.158% -> 0.158%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 1440,
+   "footer_o": 1535,
+   "footer_s": 1435,
+   "dy": -100,
+   "pct": 10.381,
+   "rows": [
+    140,
+    972
+   ],
+   "verdict": "known: Old site bug: Jssor has no prototype, banner stays 1920 px wide below 1920 (horizontal scroll); not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 10.380% -> 10.381%)"
+  },
+  {
+   "page": "home",
+   "w": 1440,
+   "footer_o": 2212,
+   "footer_s": 2212,
+   "dy": 0,
+   "pct": 0.216,
+   "rows": [
+    112,
+    2052
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.216% -> 0.216%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 1440,
+   "footer_o": 1068,
+   "footer_s": 1068,
+   "dy": 0,
+   "pct": 0.06,
+   "rows": [
+    232,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.052% -> 0.060%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 1440,
+   "footer_o": 1068,
+   "footer_s": 1068,
+   "dy": 0,
+   "pct": 0.163,
+   "rows": [
+    212,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.161% -> 0.163%)"
+  },
+  {
+   "page": "mission",
+   "w": 1440,
+   "footer_o": 1422,
+   "footer_s": 1422,
+   "dy": 0,
+   "pct": 0.259,
+   "rows": [
+    148,
+    272
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.259% -> 0.259%)"
+  },
+  {
+   "page": "msds",
+   "w": 1440,
+   "footer_o": 1394,
+   "footer_s": 1394,
+   "dy": 0,
+   "pct": 0.525,
+   "rows": [
+    548,
+    1308
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.525% -> 0.525%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 1440,
+   "footer_o": 1068,
+   "footer_s": 1068,
+   "dy": 0,
+   "pct": 0.066,
+   "rows": [
+    184,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.066% -> 0.066%)"
+  },
+  {
+   "page": "offices",
+   "w": 1440,
+   "footer_o": 1364,
+   "footer_s": 1365,
+   "dy": 0,
+   "pct": 0.578,
+   "rows": [
+    148,
+    1208
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.515% -> 0.578%)"
+  },
+  {
+   "page": "privacy",
+   "w": 1440,
+   "footer_o": 1280,
+   "footer_s": 1280,
+   "dy": 0,
+   "pct": 0.109,
+   "rows": [
+    168,
+    232
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.109% -> 0.109%)"
+  },
+  {
+   "page": "products",
+   "w": 1440,
+   "footer_o": 1911,
+   "footer_s": 1911,
+   "dy": 0,
+   "pct": 0.156,
+   "rows": [
+    152,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.156% -> 0.156%)"
+  },
+  {
+   "page": "research",
+   "w": 1440,
+   "footer_o": 1232,
+   "footer_s": 1232,
+   "dy": 0,
+   "pct": 0.157,
+   "rows": [
+    168,
+    228
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.157% -> 0.157%)"
+  },
+  {
+   "page": "services",
+   "w": 1440,
+   "footer_o": 1727,
+   "footer_s": 1727,
+   "dy": 0,
+   "pct": 0.119,
+   "rows": [
+    168,
+    656
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.119% -> 0.119%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 1440,
+   "footer_o": 1068,
+   "footer_s": 1068,
+   "dy": 0,
+   "pct": 0.043,
+   "rows": [
+    232,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.043% -> 0.043%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 1440,
+   "footer_o": 1201,
+   "footer_s": 1201,
+   "dy": 0,
+   "pct": 0.028,
+   "rows": [
+    228,
+    972
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.028% -> 0.028%)"
+  },
+  {
+   "page": "about",
+   "w": 1920,
+   "footer_o": 1780,
+   "footer_s": 1780,
+   "dy": 0,
+   "pct": 0.057,
+   "rows": [
+    232,
+    328
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.057% -> 0.057%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 1920,
+   "footer_o": 1622,
+   "footer_s": 1600,
+   "dy": -22,
+   "pct": 0.835,
+   "rows": [
+    240,
+    1012
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.835% -> 0.835%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 1920,
+   "footer_o": 1204,
+   "footer_s": 1204,
+   "dy": 0,
+   "pct": 0.02,
+   "rows": [
+    280,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.005% -> 0.020%)"
+  },
+  {
+   "page": "careers",
+   "w": 1920,
+   "footer_o": 1246,
+   "footer_s": 1407,
+   "dy": 0,
+   "pct": 0.26,
+   "rows": [
+    192,
+    1216
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.260% -> 0.260%)"
+  },
+  {
+   "page": "commitments",
+   "w": 1920,
+   "footer_o": 2520,
+   "footer_s": 2520,
+   "dy": 0,
+   "pct": 35.518,
+   "rows": [
+    24,
+    2516
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 35.550% -> 35.518%)"
+  },
+  {
+   "page": "compliance",
+   "w": 1920,
+   "footer_o": 1570,
+   "footer_s": 1593,
+   "dy": 0,
+   "pct": 2.227,
+   "rows": [
+    232,
+    1524
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 2.227% -> 2.227%)"
+  },
+  {
+   "page": "distribution",
+   "w": 1920,
+   "footer_o": 1332,
+   "footer_s": 1332,
+   "dy": 0,
+   "pct": 0.229,
+   "rows": [
+    188,
+    304
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.229% -> 0.229%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 1920,
+   "footer_o": 1168,
+   "footer_s": 1168,
+   "dy": 0,
+   "pct": 0.006,
+   "rows": [
+    324,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.005% -> 0.006%)"
+  },
+  {
+   "page": "green",
+   "w": 1920,
+   "footer_o": 1657,
+   "footer_s": 1657,
+   "dy": 0,
+   "pct": 0.108,
+   "rows": [
+    192,
+    480
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.108% -> 0.108%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 1920,
+   "footer_o": 1535,
+   "footer_s": 1535,
+   "dy": 0,
+   "pct": 0.045,
+   "rows": [
+    288,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.023% -> 0.045%)"
+  },
+  {
+   "page": "home",
+   "w": 1920,
+   "footer_o": 2312,
+   "footer_s": 2312,
+   "dy": 0,
+   "pct": 0.031,
+   "rows": [
+    228,
+    2152
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.031% -> 0.031%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 1920,
+   "footer_o": 1168,
+   "footer_s": 1168,
+   "dy": 0,
+   "pct": 0.012,
+   "rows": [
+    316,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.005% -> 0.012%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 1920,
+   "footer_o": 1168,
+   "footer_s": 1168,
+   "dy": 0,
+   "pct": 0.007,
+   "rows": [
+    352,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.005% -> 0.007%)"
+  },
+  {
+   "page": "mission",
+   "w": 1920,
+   "footer_o": 1522,
+   "footer_s": 1522,
+   "dy": 0,
+   "pct": 0.196,
+   "rows": [
+    168,
+    340
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.196% -> 0.196%)"
+  },
+  {
+   "page": "msds",
+   "w": 1920,
+   "footer_o": 1494,
+   "footer_s": 1494,
+   "dy": 0,
+   "pct": 0.369,
+   "rows": [
+    464,
+    1408
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.369% -> 0.369%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 1920,
+   "footer_o": 1168,
+   "footer_s": 1168,
+   "dy": 0,
+   "pct": 0.006,
+   "rows": [
+    464,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.006% -> 0.006%)"
+  },
+  {
+   "page": "offices",
+   "w": 1920,
+   "footer_o": 1464,
+   "footer_s": 1465,
+   "dy": 0,
+   "pct": 0.426,
+   "rows": [
+    164,
+    1308
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.372% -> 0.426%)"
+  },
+  {
+   "page": "privacy",
+   "w": 1920,
+   "footer_o": 1380,
+   "footer_s": 1380,
+   "dy": 0,
+   "pct": 0.034,
+   "rows": [
+    192,
+    276
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.034% -> 0.034%)"
+  },
+  {
+   "page": "products",
+   "w": 1920,
+   "footer_o": 2011,
+   "footer_s": 2011,
+   "dy": 0,
+   "pct": 0.037,
+   "rows": [
+    192,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.037% -> 0.037%)"
+  },
+  {
+   "page": "research",
+   "w": 1920,
+   "footer_o": 1332,
+   "footer_s": 1332,
+   "dy": 0,
+   "pct": 0.138,
+   "rows": [
+    192,
+    304
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.138% -> 0.138%)"
+  },
+  {
+   "page": "services",
+   "w": 1920,
+   "footer_o": 1827,
+   "footer_s": 1827,
+   "dy": 0,
+   "pct": 0.017,
+   "rows": [
+    188,
+    756
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.017% -> 0.017%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 1920,
+   "footer_o": 1168,
+   "footer_s": 1168,
+   "dy": 0,
+   "pct": 0.005,
+   "rows": [
+    648,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.005% -> 0.005%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 1920,
+   "footer_o": 1301,
+   "footer_s": 1301,
+   "dy": 0,
+   "pct": 0.004,
+   "rows": [
+    648,
+    1072
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.004% -> 0.004%)"
+  },
+  {
+   "page": "about",
+   "w": 320,
+   "footer_o": 2973,
+   "footer_s": 2973,
+   "dy": 0,
+   "pct": 0.002,
+   "rows": [
+    1936,
+    1936
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.002% -> 0.002%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 320,
+   "footer_o": 2571,
+   "footer_s": 2198,
+   "dy": -373,
+   "pct": 20.991,
+   "rows": [
+    140,
+    1196
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 20.991% -> 20.991%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 320,
+   "footer_o": 2077,
+   "footer_s": 2076,
+   "dy": 0,
+   "pct": 0.607,
+   "rows": [
+    132,
+    1980
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.605% -> 0.607%)"
+  },
+  {
+   "page": "careers",
+   "w": 320,
+   "footer_o": 793,
+   "footer_s": 1096,
+   "dy": 0,
+   "pct": 1.9,
+   "rows": [
+    128,
+    784
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 1.900% -> 1.900%)"
+  },
+  {
+   "page": "commitments",
+   "w": 320,
+   "footer_o": 3277,
+   "footer_s": 3338,
+   "dy": 61,
+   "pct": 41.824,
+   "rows": [
+    192,
+    3272
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 41.811% -> 41.824%)"
+  },
+  {
+   "page": "compliance",
+   "w": 320,
+   "footer_o": 2549,
+   "footer_s": 2617,
+   "dy": 68,
+   "pct": 9.843,
+   "rows": [
+    140,
+    2348
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 9.843% -> 9.843%)"
+  },
+  {
+   "page": "distribution",
+   "w": 320,
+   "footer_o": 1907,
+   "footer_s": 1694,
+   "dy": 0,
+   "pct": 15.647,
+   "rows": [
+    128,
+    1688
+   ],
+   "verdict": "known: Map image is fixed 623 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 15.647% -> 15.647%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 320,
+   "footer_o": 1428,
+   "footer_s": 1428,
+   "dy": 0,
+   "pct": 0.007,
+   "rows": [
+    132,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.007% -> 0.007%)"
+  },
+  {
+   "page": "green",
+   "w": 320,
+   "footer_o": 2983,
+   "footer_s": 2750,
+   "dy": 0,
+   "pct": 16.259,
+   "rows": [
+    128,
+    2744
+   ],
+   "verdict": "known: Product image is fixed 730 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 16.259% -> 16.259%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 320,
+   "footer_o": 3095,
+   "footer_s": 2821,
+   "dy": -274,
+   "pct": 3.23,
+   "rows": [
+    140,
+    2132
+   ],
+   "verdict": "known: Old site bug: Jssor has no prototype, banner stays 1920 px wide below 1920 (horizontal scroll); not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.230% -> 3.230%)"
+  },
+  {
+   "page": "home",
+   "w": 320,
+   "footer_o": 3036,
+   "footer_s": 3036,
+   "dy": 0,
+   "pct": 0.374,
+   "rows": [
+    404,
+    2876
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.374% -> 0.374%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 320,
+   "footer_o": 1919,
+   "footer_s": 1919,
+   "dy": 0,
+   "pct": 0.021,
+   "rows": [
+    132,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.021% -> 0.021%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 320,
+   "footer_o": 1970,
+   "footer_s": 1970,
+   "dy": 0,
+   "pct": 0.013,
+   "rows": [
+    132,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.013% -> 0.013%)"
+  },
+  {
+   "page": "mission",
+   "w": 320,
+   "footer_o": 2724,
+   "footer_s": 2724,
+   "dy": 0,
+   "pct": 0.009,
+   "rows": [
+    124,
+    132
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.009% -> 0.009%)"
+  },
+  {
+   "page": "msds",
+   "w": 320,
+   "footer_o": 2655,
+   "footer_s": 2751,
+   "dy": 96,
+   "pct": 10.634,
+   "rows": [
+    140,
+    1968
+   ],
+   "verdict": "known: \"(PDF)\" after every link (2.4.4) wraps rows on <=768",
+   "vs_2026_12_21": "same (geometry equal, block diff 10.634% -> 10.634%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 320,
+   "footer_o": 1581,
+   "footer_s": 1581,
+   "dy": 0,
+   "pct": 0.013,
+   "rows": [
+    132,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.013% -> 0.013%)"
+  },
+  {
+   "page": "offices",
+   "w": 320,
+   "footer_o": 2335,
+   "footer_s": 2335,
+   "dy": 0,
+   "pct": 0.536,
+   "rows": [
+    128,
+    1620
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.536% -> 0.536%)"
+  },
+  {
+   "page": "privacy",
+   "w": 320,
+   "footer_o": 1586,
+   "footer_s": 1586,
+   "dy": 0,
+   "pct": 0.032,
+   "rows": [
+    128,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.032% -> 0.032%)"
+  },
+  {
+   "page": "products",
+   "w": 320,
+   "footer_o": 3938,
+   "footer_s": 3938,
+   "dy": 0,
+   "pct": 0.042,
+   "rows": [
+    128,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.042% -> 0.042%)"
+  },
+  {
+   "page": "research",
+   "w": 320,
+   "footer_o": 1805,
+   "footer_s": 1805,
+   "dy": 0,
+   "pct": 0.039,
+   "rows": [
+    128,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.039% -> 0.039%)"
+  },
+  {
+   "page": "services",
+   "w": 320,
+   "footer_o": 2820,
+   "footer_s": 2821,
+   "dy": 0,
+   "pct": 0.131,
+   "rows": [
+    128,
+    2684
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.131% -> 0.131%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 320,
+   "footer_o": 1671,
+   "footer_s": 1671,
+   "dy": 0,
+   "pct": 0.027,
+   "rows": [
+    132,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.027% -> 0.027%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 320,
+   "footer_o": 2280,
+   "footer_s": 2280,
+   "dy": 0,
+   "pct": 0.018,
+   "rows": [
+    132,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.018% -> 0.018%)"
+  },
+  {
+   "page": "about",
+   "w": 375,
+   "footer_o": 2735,
+   "footer_s": 2735,
+   "dy": 0,
+   "pct": 0.145,
+   "rows": [
+    136,
+    148
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.145% -> 0.145%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 375,
+   "footer_o": 2457,
+   "footer_s": 2110,
+   "dy": -347,
+   "pct": 16.881,
+   "rows": [
+    140,
+    1120
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 16.881% -> 16.881%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 375,
+   "footer_o": 1954,
+   "footer_s": 1954,
+   "dy": 0,
+   "pct": 0.205,
+   "rows": [
+    132,
+    1148
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.205% -> 0.205%)"
+  },
+  {
+   "page": "careers",
+   "w": 375,
+   "footer_o": 812,
+   "footer_s": 1069,
+   "dy": 0,
+   "pct": 1.584,
+   "rows": [
+    728,
+    804
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 1.584% -> 1.584%)"
+  },
+  {
+   "page": "commitments",
+   "w": 375,
+   "footer_o": 3207,
+   "footer_s": 3269,
+   "dy": 62,
+   "pct": 42.066,
+   "rows": [
+    148,
+    3200
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 42.063% -> 42.066%)"
+  },
+  {
+   "page": "compliance",
+   "w": 375,
+   "footer_o": 2396,
+   "footer_s": 2419,
+   "dy": 23,
+   "pct": 8.915,
+   "rows": [
+    140,
+    1316
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 8.915% -> 8.915%)"
+  },
+  {
+   "page": "distribution",
+   "w": 375,
+   "footer_o": 1873,
+   "footer_s": 1695,
+   "dy": 0,
+   "pct": 15.804,
+   "rows": [
+    756,
+    1684
+   ],
+   "verdict": "known: Map image is fixed 623 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 15.804% -> 15.804%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 375,
+   "footer_o": 1399,
+   "footer_s": 1399,
+   "dy": 0,
+   "pct": 0.046,
+   "rows": [
+    132,
+    140
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.046% -> 0.046%)"
+  },
+  {
+   "page": "green",
+   "w": 375,
+   "footer_o": 2852,
+   "footer_s": 2649,
+   "dy": 0,
+   "pct": 15.754,
+   "rows": [
+    156,
+    2640
+   ],
+   "verdict": "known: Product image is fixed 730 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 15.754% -> 15.754%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 375,
+   "footer_o": 2887,
+   "footer_s": 2625,
+   "dy": -262,
+   "pct": 2.535,
+   "rows": [
+    140,
+    592
+   ],
+   "verdict": "known: Old site bug: Jssor has no prototype, banner stays 1920 px wide below 1920 (horizontal scroll); not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 2.537% -> 2.535%)"
+  },
+  {
+   "page": "home",
+   "w": 375,
+   "footer_o": 2921,
+   "footer_s": 2921,
+   "dy": 0,
+   "pct": 0.3,
+   "rows": [
+    136,
+    2760
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.302% -> 0.300%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 375,
+   "footer_o": 1871,
+   "footer_s": 1871,
+   "dy": 0,
+   "pct": 0.039,
+   "rows": [
+    132,
+    140
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.039% -> 0.039%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 375,
+   "footer_o": 1887,
+   "footer_s": 1887,
+   "dy": 0,
+   "pct": 0.018,
+   "rows": [
+    132,
+    140
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.018% -> 0.018%)"
+  },
+  {
+   "page": "mission",
+   "w": 375,
+   "footer_o": 2439,
+   "footer_s": 2439,
+   "dy": 0,
+   "pct": 0.092,
+   "rows": [
+    124,
+    136
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.092% -> 0.092%)"
+  },
+  {
+   "page": "msds",
+   "w": 375,
+   "footer_o": 2370,
+   "footer_s": 2466,
+   "dy": 0,
+   "pct": 11.072,
+   "rows": [
+    412,
+    2364
+   ],
+   "verdict": "known: \"(PDF)\" after every link (2.4.4) wraps rows on <=768",
+   "vs_2026_12_21": "same (geometry equal, block diff 11.072% -> 11.072%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 375,
+   "footer_o": 1540,
+   "footer_s": 1540,
+   "dy": 0,
+   "pct": 0.036,
+   "rows": [
+    132,
+    140
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.036% -> 0.036%)"
+  },
+  {
+   "page": "offices",
+   "w": 375,
+   "footer_o": 2319,
+   "footer_s": 2320,
+   "dy": 0,
+   "pct": 1.313,
+   "rows": [
+    124,
+    2204
+   ],
+   "verdict": "known: Links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 1.315% -> 1.313%)"
+  },
+  {
+   "page": "privacy",
+   "w": 375,
+   "footer_o": 1461,
+   "footer_s": 1461,
+   "dy": 0,
+   "pct": 0.0,
+   "rows": null,
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.000% -> 0.000%)"
+  },
+  {
+   "page": "products",
+   "w": 375,
+   "footer_o": 3545,
+   "footer_s": 3545,
+   "dy": 0,
+   "pct": 0.0,
+   "rows": null,
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.000% -> 0.000%)"
+  },
+  {
+   "page": "research",
+   "w": 375,
+   "footer_o": 1798,
+   "footer_s": 1798,
+   "dy": 0,
+   "pct": 0.002,
+   "rows": [
+    132,
+    132
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.002% -> 0.002%)"
+  },
+  {
+   "page": "services",
+   "w": 375,
+   "footer_o": 2681,
+   "footer_s": 2682,
+   "dy": 0,
+   "pct": 0.393,
+   "rows": [
+    1052,
+    2556
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.393% -> 0.393%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 375,
+   "footer_o": 1587,
+   "footer_s": 1587,
+   "dy": 0,
+   "pct": 0.022,
+   "rows": [
+    132,
+    140
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.022% -> 0.022%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 375,
+   "footer_o": 2203,
+   "footer_s": 2203,
+   "dy": 0,
+   "pct": 0.022,
+   "rows": [
+    132,
+    140
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.022% -> 0.022%)"
+  },
+  {
+   "page": "about",
+   "w": 600,
+   "footer_o": 1759,
+   "footer_s": 1784,
+   "dy": 25,
+   "pct": 2.789,
+   "rows": [
+    172,
+    1576
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 2.789% -> 2.789%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 600,
+   "footer_o": 1550,
+   "footer_s": 1391,
+   "dy": 25,
+   "pct": 30.618,
+   "rows": [
+    140,
+    1360
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 30.618% -> 30.618%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 600,
+   "footer_o": 1442,
+   "footer_s": 1467,
+   "dy": 25,
+   "pct": 3.014,
+   "rows": [
+    164,
+    1340
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.013% -> 3.014%)"
+  },
+  {
+   "page": "careers",
+   "w": 600,
+   "footer_o": 889,
+   "footer_s": 1171,
+   "dy": 25,
+   "pct": 5.647,
+   "rows": [
+    160,
+    880
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 5.647% -> 5.647%)"
+  },
+  {
+   "page": "commitments",
+   "w": 600,
+   "footer_o": 2299,
+   "footer_s": 2384,
+   "dy": 85,
+   "pct": 37.346,
+   "rows": [
+    336,
+    2292
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 37.358% -> 37.346%)"
+  },
+  {
+   "page": "compliance",
+   "w": 600,
+   "footer_o": 1688,
+   "footer_s": 1781,
+   "dy": 25,
+   "pct": 12.693,
+   "rows": [
+    172,
+    1684
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 12.693% -> 12.693%)"
+  },
+  {
+   "page": "distribution",
+   "w": 600,
+   "footer_o": 1192,
+   "footer_s": 1069,
+   "dy": 25,
+   "pct": 13.968,
+   "rows": [
+    164,
+    1040
+   ],
+   "verdict": "known: Map image is fixed 623 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 13.971% -> 13.968%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 600,
+   "footer_o": 1061,
+   "footer_s": 1086,
+   "dy": 25,
+   "pct": 4.052,
+   "rows": [
+    164,
+    860
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 4.052% -> 4.052%)"
+  },
+  {
+   "page": "green",
+   "w": 600,
+   "footer_o": 1829,
+   "footer_s": 1664,
+   "dy": 25,
+   "pct": 12.114,
+   "rows": [
+    160,
+    1632
+   ],
+   "verdict": "known: Product image is fixed 730 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 12.114% -> 12.114%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 600,
+   "footer_o": 2269,
+   "footer_s": 2079,
+   "dy": -190,
+   "pct": 4.953,
+   "rows": [
+    140,
+    1928
+   ],
+   "verdict": "known: Old site bug: Jssor has no prototype, banner stays 1920 px wide below 1920 (horizontal scroll); not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 4.955% -> 4.953%)"
+  },
+  {
+   "page": "home",
+   "w": 600,
+   "footer_o": 2343,
+   "footer_s": 2368,
+   "dy": 25,
+   "pct": 2.557,
+   "rows": [
+    172,
+    1952
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 2.554% -> 2.557%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 600,
+   "footer_o": 1395,
+   "footer_s": 1420,
+   "dy": 25,
+   "pct": 3.057,
+   "rows": [
+    164,
+    1144
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.057% -> 3.057%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 600,
+   "footer_o": 1406,
+   "footer_s": 1431,
+   "dy": 25,
+   "pct": 3.037,
+   "rows": [
+    164,
+    1180
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.037% -> 3.037%)"
+  },
+  {
+   "page": "mission",
+   "w": 600,
+   "footer_o": 1772,
+   "footer_s": 1797,
+   "dy": 25,
+   "pct": 2.502,
+   "rows": [
+    152,
+    1316
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 2.502% -> 2.502%)"
+  },
+  {
+   "page": "msds",
+   "w": 600,
+   "footer_o": 1759,
+   "footer_s": 1976,
+   "dy": 25,
+   "pct": 10.248,
+   "rows": [
+    476,
+    1736
+   ],
+   "verdict": "known: \"(PDF)\" after every link (2.4.4) wraps rows on <=768",
+   "vs_2026_12_21": "same (geometry equal, block diff 10.248% -> 10.248%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 600,
+   "footer_o": 1061,
+   "footer_s": 1086,
+   "dy": 25,
+   "pct": 4.009,
+   "rows": [
+    164,
+    860
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 4.009% -> 4.009%)"
+  },
+  {
+   "page": "offices",
+   "w": 600,
+   "footer_o": 1447,
+   "footer_s": 1472,
+   "dy": 25,
+   "pct": 3.448,
+   "rows": [
+    152,
+    1220
+   ],
+   "verdict": "known: Links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.446% -> 3.448%)"
+  },
+  {
+   "page": "privacy",
+   "w": 600,
+   "footer_o": 1456,
+   "footer_s": 1481,
+   "dy": 25,
+   "pct": 3.046,
+   "rows": [
+    180,
+    1344
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.046% -> 3.046%)"
+  },
+  {
+   "page": "products",
+   "w": 600,
+   "footer_o": 2691,
+   "footer_s": 2716,
+   "dy": 25,
+   "pct": 1.889,
+   "rows": [
+    160,
+    2288
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 1.889% -> 1.889%)"
+  },
+  {
+   "page": "research",
+   "w": 600,
+   "footer_o": 1179,
+   "footer_s": 1204,
+   "dy": 25,
+   "pct": 3.651,
+   "rows": [
+    160,
+    936
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.651% -> 3.651%)"
+  },
+  {
+   "page": "services",
+   "w": 600,
+   "footer_o": 2019,
+   "footer_s": 2044,
+   "dy": 25,
+   "pct": 3.493,
+   "rows": [
+    528,
+    2012
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.493% -> 3.493%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 600,
+   "footer_o": 1064,
+   "footer_s": 1089,
+   "dy": 25,
+   "pct": 3.965,
+   "rows": [
+    164,
+    860
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 3.965% -> 3.965%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 600,
+   "footer_o": 1637,
+   "footer_s": 1662,
+   "dy": 25,
+   "pct": 2.911,
+   "rows": [
+    164,
+    1532
+   ],
+   "verdict": "known: header 481-600 px 24.8 px taller (top menu below the logo, 1.4.10); content identical after the shift",
+   "vs_2026_12_21": "same (geometry equal, block diff 2.911% -> 2.911%)"
+  },
+  {
+   "page": "about",
+   "w": 768,
+   "footer_o": 1514,
+   "footer_s": 1514,
+   "dy": 0,
+   "pct": 0.008,
+   "rows": [
+    184,
+    204
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.008% -> 0.008%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 768,
+   "footer_o": 1555,
+   "footer_s": 1352,
+   "dy": -203,
+   "pct": 8.94,
+   "rows": [
+    140,
+    1108
+   ],
+   "verdict": "known: Old site bug: stray text before doctype (quirks mode) and Jssor error, banner stays 1920 px wide; user decision 17.12: not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 8.940% -> 8.940%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 768,
+   "footer_o": 1434,
+   "footer_s": 1433,
+   "dy": 0,
+   "pct": 0.115,
+   "rows": [
+    204,
+    1340
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.111% -> 0.115%)"
+  },
+  {
+   "page": "careers",
+   "w": 768,
+   "footer_o": 934,
+   "footer_s": 1118,
+   "dy": 0,
+   "pct": 0.977,
+   "rows": [
+    164,
+    904
+   ],
+   "verdict": "known: AODA section \"Accommodation during Recruitment\" added (+161 px on desktop); everything above it matches; mail link underlined",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.977% -> 0.977%)"
+  },
+  {
+   "page": "commitments",
+   "w": 768,
+   "footer_o": 2292,
+   "footer_s": 2352,
+   "dy": 60,
+   "pct": 35.02,
+   "rows": [
+    340,
+    2288
+   ],
+   "verdict": "known: Contrast fixes (1.4.3, log row Our Commitments): white 50% layer over the fixed photo, 70% panel behind the top title, orange #A16800, blue #1873CC, green band .9, link underlined; on <=768 the original has no MENU (JS error) so staging is +60 px",
+   "vs_2026_12_21": "same (geometry equal, block diff 34.990% -> 35.020%)"
+  },
+  {
+   "page": "compliance",
+   "w": 768,
+   "footer_o": 1542,
+   "footer_s": 1610,
+   "dy": 0,
+   "pct": 11.864,
+   "rows": [
+    184,
+    1536
+   ],
+   "verdict": "known: \"(PDF)\" after every Read More (2.4.4) wraps some rows; links underlined (1.4.1)",
+   "vs_2026_12_21": "same (geometry equal, block diff 11.864% -> 11.864%)"
+  },
+  {
+   "page": "distribution",
+   "w": 768,
+   "footer_o": 1182,
+   "footer_s": 1091,
+   "dy": 0,
+   "pct": 9.542,
+   "rows": [
+    164,
+    1084
+   ],
+   "verdict": "known: Map image is fixed 623 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 9.542% -> 9.542%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 768,
+   "footer_o": 1012,
+   "footer_s": 1012,
+   "dy": 0,
+   "pct": 0.004,
+   "rows": [
+    652,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.004% -> 0.004%)"
+  },
+  {
+   "page": "green",
+   "w": 768,
+   "footer_o": 1624,
+   "footer_s": 1496,
+   "dy": 0,
+   "pct": 10.741,
+   "rows": [
+    164,
+    1492
+   ],
+   "verdict": "known: Product image is fixed 730 px and cut off on the original at <=768; staging scales it (1.4.10), page shorter",
+   "vs_2026_12_21": "same (geometry equal, block diff 10.741% -> 10.741%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 768,
+   "footer_o": 2055,
+   "footer_s": 1875,
+   "dy": -180,
+   "pct": 5.125,
+   "rows": [
+    140,
+    864
+   ],
+   "verdict": "known: Old site bug: Jssor has no prototype, banner stays 1920 px wide below 1920 (horizontal scroll); not copied",
+   "vs_2026_12_21": "same (geometry equal, block diff 5.127% -> 5.125%)"
+  },
+  {
+   "page": "home",
+   "w": 768,
+   "footer_o": 2222,
+   "footer_s": 2222,
+   "dy": 0,
+   "pct": 0.027,
+   "rows": [
+    184,
+    456
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.027% -> 0.027%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 768,
+   "footer_o": 1439,
+   "footer_s": 1439,
+   "dy": 0,
+   "pct": 0.003,
+   "rows": [
+    652,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.003% -> 0.003%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 768,
+   "footer_o": 1456,
+   "footer_s": 1456,
+   "dy": 0,
+   "pct": 0.01,
+   "rows": [
+    184,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.010% -> 0.010%)"
+  },
+  {
+   "page": "mission",
+   "w": 768,
+   "footer_o": 1588,
+   "footer_s": 1588,
+   "dy": 0,
+   "pct": 0.013,
+   "rows": [
+    176,
+    216
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.013% -> 0.013%)"
+  },
+  {
+   "page": "msds",
+   "w": 768,
+   "footer_o": 1410,
+   "footer_s": 1570,
+   "dy": 0,
+   "pct": 4.436,
+   "rows": [
+    512,
+    1388
+   ],
+   "verdict": "known: \"(PDF)\" after every link (2.4.4) wraps rows on <=768",
+   "vs_2026_12_21": "same (geometry equal, block diff 4.436% -> 4.436%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 768,
+   "footer_o": 1024,
+   "footer_s": 1024,
+   "dy": 0,
+   "pct": 0.004,
+   "rows": [
+    652,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.004% -> 0.004%)"
+  },
+  {
+   "page": "offices",
+   "w": 768,
+   "footer_o": 1392,
+   "footer_s": 1392,
+   "dy": 0,
+   "pct": 0.311,
+   "rows": [
+    232,
+    1280
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.302% -> 0.311%)"
+  },
+  {
+   "page": "privacy",
+   "w": 768,
+   "footer_o": 1332,
+   "footer_s": 1332,
+   "dy": 0,
+   "pct": 0.138,
+   "rows": [
+    164,
+    196
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.138% -> 0.138%)"
+  },
+  {
+   "page": "products",
+   "w": 768,
+   "footer_o": 2256,
+   "footer_s": 2256,
+   "dy": 0,
+   "pct": 0.134,
+   "rows": [
+    164,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.134% -> 0.134%)"
+  },
+  {
+   "page": "research",
+   "w": 768,
+   "footer_o": 1127,
+   "footer_s": 1127,
+   "dy": 0,
+   "pct": 0.289,
+   "rows": [
+    164,
+    196
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.289% -> 0.289%)"
+  },
+  {
+   "page": "services",
+   "w": 768,
+   "footer_o": 1800,
+   "footer_s": 1801,
+   "dy": 0,
+   "pct": 1.014,
+   "rows": [
+    164,
+    1792
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 1.014% -> 1.014%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 768,
+   "footer_o": 1080,
+   "footer_s": 1080,
+   "dy": 0,
+   "pct": 0.004,
+   "rows": [
+    652,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.004% -> 0.004%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 768,
+   "footer_o": 1635,
+   "footer_s": 1635,
+   "dy": 0,
+   "pct": 0.003,
+   "rows": [
+    652,
+    864
+   ],
+   "verdict": "identical",
+   "vs_2026_12_21": "same (geometry equal, block diff 0.003% -> 0.003%)"
+  },
+  {
+   "page": "about",
+   "w": 991,
+   "footer_o": 1586,
+   "footer_s": 1590,
+   "dy": 4,
+   "pct": 27.842,
+   "rows": [
+    140,
+    1520
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 27.842% -> 27.842%)"
+  },
+  {
+   "page": "animal-testing",
+   "w": 991,
+   "footer_o": 1622,
+   "footer_s": 1438,
+   "dy": -184,
+   "pct": 14.751,
+   "rows": [
+    140,
+    1324
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 14.751% -> 14.751%)"
+  },
+  {
+   "page": "body-wash",
+   "w": 991,
+   "footer_o": 1010,
+   "footer_s": 1065,
+   "dy": 55,
+   "pct": 25.168,
+   "rows": [
+    140,
+    928
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 25.172% -> 25.168%)"
+  },
+  {
+   "page": "careers",
+   "w": 991,
+   "footer_o": 1052,
+   "footer_s": 1199,
+   "dy": 0,
+   "pct": 32.607,
+   "rows": [
+    20,
+    1048
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 32.607% -> 32.607%)"
+  },
+  {
+   "page": "commitments",
+   "w": 991,
+   "footer_o": 2334,
+   "footer_s": 2272,
+   "dy": 0,
+   "pct": 41.042,
+   "rows": [
+    20,
+    2268
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 41.072% -> 41.042%)"
+  },
+  {
+   "page": "compliance",
+   "w": 991,
+   "footer_o": 1376,
+   "footer_s": 1521,
+   "dy": 145,
+   "pct": 22.52,
+   "rows": [
+    140,
+    1308
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 22.520% -> 22.520%)"
+  },
+  {
+   "page": "distribution",
+   "w": 991,
+   "footer_o": 1138,
+   "footer_s": 1177,
+   "dy": 39,
+   "pct": 25.508,
+   "rows": [
+    140,
+    1052
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 25.508% -> 25.508%)"
+  },
+  {
+   "page": "gift-seasonal",
+   "w": 991,
+   "footer_o": 974,
+   "footer_s": 1058,
+   "dy": 84,
+   "pct": 21.799,
+   "rows": [
+    140,
+    880
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 21.799% -> 21.799%)"
+  },
+  {
+   "page": "green",
+   "w": 991,
+   "footer_o": 1463,
+   "footer_s": 1495,
+   "dy": 32,
+   "pct": 24.504,
+   "rows": [
+    148,
+    1364
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 24.504% -> 24.504%)"
+  },
+  {
+   "page": "hair-care",
+   "w": 991,
+   "footer_o": 1535,
+   "footer_s": 1470,
+   "dy": -65,
+   "pct": 29.676,
+   "rows": [
+    140,
+    1388
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 29.678% -> 29.676%)"
+  },
+  {
+   "page": "home",
+   "w": 991,
+   "footer_o": 2118,
+   "footer_s": 2151,
+   "dy": 33,
+   "pct": 15.008,
+   "rows": [
+    140,
+    2008
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 15.008% -> 15.008%)"
+  },
+  {
+   "page": "kids-baby",
+   "w": 991,
+   "footer_o": 974,
+   "footer_s": 1058,
+   "dy": 84,
+   "pct": 28.324,
+   "rows": [
+    140,
+    880
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 28.324% -> 28.324%)"
+  },
+  {
+   "page": "liquid-soap",
+   "w": 991,
+   "footer_o": 974,
+   "footer_s": 1058,
+   "dy": 84,
+   "pct": 31.63,
+   "rows": [
+    140,
+    880
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 31.630% -> 31.630%)"
+  },
+  {
+   "page": "mission",
+   "w": 991,
+   "footer_o": 1329,
+   "footer_s": 1461,
+   "dy": 132,
+   "pct": 25.993,
+   "rows": [
+    140,
+    1260
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 25.993% -> 25.993%)"
+  },
+  {
+   "page": "msds",
+   "w": 991,
+   "footer_o": 1300,
+   "footer_s": 1364,
+   "dy": 64,
+   "pct": 15.531,
+   "rows": [
+    140,
+    1212
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 15.531% -> 15.531%)"
+  },
+  {
+   "page": "nutraceuticals",
+   "w": 991,
+   "footer_o": 974,
+   "footer_s": 1058,
+   "dy": 84,
+   "pct": 21.534,
+   "rows": [
+    140,
+    880
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 21.535% -> 21.534%)"
+  },
+  {
+   "page": "offices",
+   "w": 991,
+   "footer_o": 1271,
+   "footer_s": 1326,
+   "dy": 55,
+   "pct": 21.402,
+   "rows": [
+    140,
+    1204
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 21.388% -> 21.402%)"
+  },
+  {
+   "page": "privacy",
+   "w": 991,
+   "footer_o": 1186,
+   "footer_s": 1241,
+   "dy": 55,
+   "pct": 17.743,
+   "rows": [
+    140,
+    1104
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 17.743% -> 17.743%)"
+  },
+  {
+   "page": "products",
+   "w": 991,
+   "footer_o": 1817,
+   "footer_s": 1948,
+   "dy": 131,
+   "pct": 27.856,
+   "rows": [
+    140,
+    1748
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 27.856% -> 27.856%)"
+  },
+  {
+   "page": "research",
+   "w": 991,
+   "footer_o": 1138,
+   "footer_s": 1170,
+   "dy": 32,
+   "pct": 27.983,
+   "rows": [
+    148,
+    1056
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 27.983% -> 27.983%)"
+  },
+  {
+   "page": "services",
+   "w": 991,
+   "footer_o": 1633,
+   "footer_s": 1711,
+   "dy": 78,
+   "pct": 20.114,
+   "rows": [
+    140,
+    1628
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 20.114% -> 20.114%)"
+  },
+  {
+   "page": "skin-care",
+   "w": 991,
+   "footer_o": 974,
+   "footer_s": 1058,
+   "dy": 84,
+   "pct": 25.795,
+   "rows": [
+    140,
+    880
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 25.795% -> 25.795%)"
+  },
+  {
+   "page": "specialty-bath",
+   "w": 991,
+   "footer_o": 1107,
+   "footer_s": 1196,
+   "dy": 0,
+   "pct": 35.058,
+   "rows": [
+    20,
+    1092
+   ],
+   "verdict": "deliberate: 769-991 mobile menu instead of the desktop menu wider than the screen (1.4.10)",
+   "vs_2026_12_21": "same (geometry equal, block diff 35.058% -> 35.058%)"
+  }
+ ]
+}
