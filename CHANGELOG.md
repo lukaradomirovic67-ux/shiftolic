@@ -14,6 +14,7 @@ Tvoje „ajde samo ovaj nas trenutni prepravi da bude dizajnerski kao ovaj“. T
 - Nove boje (#4a5a52, #e3eae6, #f1f4f1, #eaf7f0, #1f6b4a) su upisane direktno u cookie klase, nisu dodate kao promenljive sajta.
 Provera na stagingu (Playwright, `notes/cookie-restyle-2026-12-22/`):
 - EU Decline / Accept, US OK, Settings → uključi → Save, Settings → Accept all: kolačić `nues_consent` i GA isključen/uključen tačno kao pre. Esc, klik na pozadinu i × zatvaraju prozor bez odluke. Fokus ostaje u prozoru (Tab kruži). Nijedno dugme ne seče tekst. Nema horizontalnog skrola na 360, 375, 768, 1280, 1366, 1440.
+- Staging i www upoređeni na svih 44 stranica: osim cookie bloka razlikuju se samo `sizes` atributi na 197 slika. Njih je Webflow sam preračunao pri ovoj objavi; nijedna slika ne učitava manju verziju nego što joj treba (`tools/sizes.js`, isti rezultat kao live). U CSS-u se, osim cookie klasa, razlikuje samo jedna Webflow-ova ugrađena linija (lightbox, list-style).
 - Visina bannera: 263 px na desktopu (pre 220), 255 na telefonu (pre 234). Zato sada potpuno pokriva „Meet Your Strategist“ i na 1440×900 i 1536×864 (pre 45% i 75%); na 1280 i 1366 je i pre pokrivao 100%, na 1680+ ništa.
 
 ## 04.12.2026: LANSIRANO, www.nues.agency je na novom sajtu
