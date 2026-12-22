@@ -3,8 +3,8 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
-## 22.12.2026: Cookie banner i prozor „Cookie settings“ u dizajnerovom stilu (samo staging)
-Tvoje „ajde samo ovaj nas trenutni prepravi da bude dizajnerski kao ovaj“. Tekstovi, dugmad, `data-cookie` atributi, logika i EU/US ponašanje su isti; promenjen je samo izgled. Kategorija Marketing nije dodata. Objavljeno samo na staging; pravi domen čeka tvoju dozvolu. Kopija pre izmene: `backup/cookie-design-2026-12-22/` (objavljeni HTML i CSS sa staginga i www, plus izdvojena cookie pravila).
+## 22.12.2026: Cookie banner i prozor „Cookie settings“ u dizajnerovom stilu (objavljeno na www)
+Tvoje „ajde samo ovaj nas trenutni prepravi da bude dizajnerski kao ovaj“. Tekstovi, dugmad, `data-cookie` atributi, logika i EU/US ponašanje su isti; promenjen je samo izgled. Kategorija Marketing nije dodata. Prvo objavljeno samo na staging; posle tvog „Objavi na www“ objavljeno i na www.nues.agency i nues.agency (21:16 UTC). Kopija pre izmene: `backup/cookie-design-2026-12-22/` (objavljeni HTML i CSS sa staginga i www, plus izdvojena cookie pravila).
 - Banner (`cookie-banner_component`): širina 400, odmak 24 od ivice, padding 28, radius 24, ivica #e3eae6, nova senka, mint svetlo gore desno i tanka mint linija na vrhu (background-image). Naslov 20/26, tekst #4a5a52 15/24. Telefon: padding 24, radius 20.
 - Dugmad (`cookie-button`): visina 48, radius 12, 16/500, bez ivice; Settings i Save settings svetlo sivo (#f1f4f1), Decline/Accept/OK/Accept all tamna (#0d1928, hover #13233a). Decline i Accept ostaju jednaki. Na hover se tekst pomeri levo i pojavi se strelica (mint na tamnim). Banner: dugmad u jednom redu (grid), i na telefonu.
 - Prozor: pozadina zatamnjena 40% sa blur 6px; kartica do 560 širine, radius 28, padding 36, nova senka, mint svetlo i linija kao na banneru. Naslov 26/32. Kategorije bez okvira, odvojene linijom. „Always on“ kao mint pilula sa tačkom. Prekidač 44×26, uključen je mint; oko prekidača je tanka tamnija ivica da bi se video i kad je isključen (dizajnerova verzija bez ivice ima kontrast 1,2:1). Dugme × je sivi krug i okrene se na hover. Dno sa dugmićima odvojeno linijom. Telefon: prozor uz dno ekrana, dugmad pola-pola.
@@ -15,6 +15,7 @@ Tvoje „ajde samo ovaj nas trenutni prepravi da bude dizajnerski kao ovaj“. T
 Provera na stagingu (Playwright, `notes/cookie-restyle-2026-12-22/`):
 - EU Decline / Accept, US OK, Settings → uključi → Save, Settings → Accept all: kolačić `nues_consent` i GA isključen/uključen tačno kao pre. Esc, klik na pozadinu i × zatvaraju prozor bez odluke. Fokus ostaje u prozoru (Tab kruži). Nijedno dugme ne seče tekst. Nema horizontalnog skrola na 360, 375, 768, 1280, 1366, 1440.
 - Staging i www upoređeni na svih 44 stranica: osim cookie bloka razlikuju se samo `sizes` atributi na 197 slika. Njih je Webflow sam preračunao pri ovoj objavi; nijedna slika ne učitava manju verziju nego što joj treba (`tools/sizes.js`, isti rezultat kao live). U CSS-u se, osim cookie klasa, razlikuje samo jedna Webflow-ova ugrađena linija (lightbox, list-style).
+- Posle objave na www isti test ponovljen na www.nues.agency (`live/results.json`): svi tokovi, fokus i reduced motion isti kao na stagingu. Svih 44 stranica iz sitemap-a vraća 200, nues.agency → 301 na www, staging i dalje ima `Disallow: /`.
 - Visina bannera: 263 px na desktopu (pre 220), 255 na telefonu (pre 234). Zato sada potpuno pokriva „Meet Your Strategist“ i na 1440×900 i 1536×864 (pre 45% i 75%); na 1280 i 1366 je i pre pokrivao 100%, na 1680+ ništa.
 
 ## 04.12.2026: LANSIRANO, www.nues.agency je na novom sajtu
