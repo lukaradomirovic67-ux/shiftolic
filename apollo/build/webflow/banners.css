@@ -23,9 +23,17 @@
 .ban-t.is-green-s { left: 43.125cqw; top: 7.955cqw; font-size: 1.4127cqw; line-height: 1.6667cqw; letter-spacing: -0.001em; font-weight: 500; color: #4f4f4e; }
 .ban-t.is-contact-h { left: 45.5208cqw; top: 2.963cqw; font-size: 4.1809cqw; line-height: 4.2188cqw; letter-spacing: -0.0579em; font-weight: 500; background-image: linear-gradient(4.1deg, rgb(7, 60, 91), rgb(13, 138, 208)); background-clip: text; -webkit-text-fill-color: transparent; color: transparent; text-transform: uppercase; }
 .ban-t.is-contact-s { left: 46.0938cqw; top: 6.8284cqw; font-size: 1.6287cqw; line-height: 1.7188cqw; letter-spacing: -0.0022em; font-weight: 500; color: #020202; }
-.ban-t.is-contact-t1 { left: 45.9896cqw; top: 12.7138cqw; font-size: 1.6344cqw; line-height: 1.5104cqw; letter-spacing: 0.0072em; font-weight: 500; color: #737373; }
-.ban-t.is-contact-t2 { left: 46.0938cqw; top: 14.8492cqw; font-size: 1.6122cqw; line-height: 1.5104cqw; letter-spacing: 0.0041em; font-weight: 500; color: #737373; }
+.ban-t.is-contact-t1 { left: 45.9896cqw; top: 12.7138cqw; font-size: 1.6344cqw; line-height: 1.5104cqw; letter-spacing: 0.0072em; font-weight: 500; color: #6a6a6a; }
+.ban-t.is-contact-t2 { left: 46.0938cqw; top: 14.8492cqw; font-size: 1.6122cqw; line-height: 1.5104cqw; letter-spacing: 0.0041em; font-weight: 500; color: #6a6a6a; }
 .ban-t.is-privacy-h { left: 46.5104cqw; top: 4.4618cqw; font-size: 3.4495cqw; line-height: 3.4896cqw; letter-spacing: -0.0611em; font-weight: 500; background-image: linear-gradient(6.2deg, rgb(4, 2, 2), rgb(10, 100, 148)); background-clip: text; -webkit-text-fill-color: transparent; color: transparent; text-transform: uppercase; }
 .ban-t.is-privacy-s { left: 46.8229cqw; top: 8.0894cqw; font-size: 1.4348cqw; line-height: 1.4583cqw; letter-spacing: -0.0089em; font-weight: 500; color: #4f4f4f; }
 .ban-t.is-careers-h { left: 42.5cqw; top: 4.4618cqw; font-size: 3.4375cqw; line-height: 3.4896cqw; letter-spacing: -0.059em; font-weight: 500; background-image: linear-gradient(7.2deg, rgb(4, 0, 0), rgb(9, 103, 154)); background-clip: text; -webkit-text-fill-color: transparent; color: transparent; text-transform: uppercase; }
 .ban-t.is-careers-s { left: 43.125cqw; top: 8.0894cqw; font-size: 1.4348cqw; line-height: 1.4583cqw; letter-spacing: -0.0089em; font-weight: 500; color: #4f4f4f; }
+/* Contrast margin, 22. 12. 2026 (user approved): below 768px these four headings are normal-size text,
+   so their light gradient end is a little darker there (worst glyph pixel >= 5.1:1). Desktop and tablet unchanged. */
+@media screen and (max-width: 767px) {
+  .ban-t.is-hpb1-h { background-image: linear-gradient(13deg, #0e3752, #1677a9); }
+  .ban-t.is-about-h { background-image: linear-gradient(4.3deg, #06141c, #0a7dbd); }
+  .ban-t.is-dist-h { background-image: linear-gradient(4.3deg, #020609, #0e76ae); }
+  .ban-t.is-contact-h { background-image: linear-gradient(4.1deg, #063550, #0b79b7); }
+}

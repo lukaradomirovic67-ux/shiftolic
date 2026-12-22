@@ -61,7 +61,7 @@
     "same_as": "CSS unchanged since 17.12; earlier measurement used the white value (4.54:1)",
     "option": "#737373 (3 RGB steps darker): median 4.70:1, 1st percentile 4.55:1; needs user approval (visible change, however small)"
    },
-   "result": "pass with margin since 22.12 (Contact banner gray lines #737373, worst 4.54:1)",
+   "result": "pass with margin since 22.12: worst glyph pixel >= 5.1:1 for normal text and >= 3.48:1 for large text on all 27 pages",
    "fixed_2026_12_22": {
     "user_decision": "Potamni na 737373",
     "change": "Webflow combo classes .ban-t.is-contact-t1 and .ban-t.is-contact-t2 color #767676 -> #737373, published",
@@ -70,6 +70,38 @@
     "site_diff": "27 pages HTML unchanged; site CSS: only these 2 color values",
     "axe_wcag20": "offices-locations 1280/375: 0 violations",
     "old_site": "#9d9d9d (2.71:1); the difference from the old site exists since 17.12 and stays invisible to the eye"
+   },
+   "margin_2026_12_22": {
+    "user_request": "ajde uradi sve da ne bude na granici nego da bude dobar kontrast po standardu",
+    "target": "worst glyph pixel (1st percentile) at least about 5.0:1 for normal text and 3.5:1 for large text (WCAG 2.0 AA minimum 4.5:1 / 3:1)",
+    "gap_found_in_earlier_check": "the earlier pixel tool skipped gradient-filled banner headings; a new per-glyph-pixel check (gradient colour computed per pixel, all slides, 1440/991/768/600/479/375/320) found mobile headings at or below the limit and product captions over the splash image below it",
+    "before": {
+     "hero-cap-text (product captions, #333 over water droplets)": "worst 2.44:1 (Hair Care 1440), 3.53:1 (Body Wash 1440); about 2% of glyph pixels under 4.5:1 on Hair Care",
+     "is-contact-h (Contact Us heading, <=479px normal-size text)": "worst 4.13:1 at 320",
+     "is-hpb1-h (Media & News)": "worst 4.50:1 at 375",
+     "is-about-h (About, Compliance)": "worst 4.75:1 at 320",
+     "is-dist-h (Distribution)": "worst 4.95:1 at 479",
+     "is-contact-t1/t2 (#737373)": "worst 4.54:1",
+     "Our Commitments goals (53px, large)": "orange #a16800 3.02-3.33:1, blue #1873CC 3.22-3.44:1, green #008000 3.44:1",
+     "Our Commitments green band (white 28px on rgba(0,156,86,.9))": "3.14:1"
+    },
+    "changes_published": [
+     ".hero-cap-text: text-shadow 0 0 2px #fff, 0 0 2px #fff, 0 0 4px #fff, 0 0 4px #fff (white halo, invisible on white, separates text from droplets)",
+     ".ban-t.is-contact-t1 / is-contact-t2: color #737373 -> #6a6a6a",
+     "@media (max-width:767px) only: is-hpb1-h #0f3c59/#1881b8 -> #0e3752/#1677a9, is-about-h #06151d/#0a84c7 -> #06141c/#0a7dbd, is-dist-h #020609/#0f7cb7 -> #020609/#0e76ae, is-contact-h #073c5b/#0d8ad0 -> #063550/#0b79b7 (desktop and tablet unchanged)",
+     ".cm-goal.is-orange #a16800 -> #946000, .is-blue #1873cc -> #176cc0, .is-green #008000 -> #007d00",
+     ".cm-row.is-band background rgba(0,156,86,.9) -> rgba(0,142,76,.9)"
+    ],
+    "after": {
+     "banners_and_captions": "398 measurements, 27 pages, all slides, 7 widths: lowest 5.13:1 (about-s, unchanged), contact-h 5.14, hpb1-h 5.15, about-h 5.18, contact-t1/t2 5.18-5.23, dist-h 5.37, hero-cap-title 6.85, hero-cap-text 8.61; Hair Care caption glyph pixels under 4.5:1: 89 -> 0",
+     "our_commitments": "6 widths 1440-320: goals worst 3.56-3.69:1, band and link 3.48-3.65:1 (large text, need 3.0)",
+     "whole_site_text": "27 pages x 1440/768/375, 9708 text boxes: nothing new below target; remaining low numbers in that tool are known artifacts (gradient headings measured as transparent, parallax/carousel motion) covered by the two exact tools above",
+     "hover_focus": "no :hover/:focus text colour below 5.5:1 on its background"
+    },
+    "not_contrast": "Kids & Bath at 768px: title line 'PRODUCTS' overlaps the caption text; same on the original site (whole-site comparison 0.003% difference), left as is",
+    "pixels": "changes only inside the listed texts: product captions (halo, a few to 1643 px per page), Contact lines, 4 mobile headings at <=767px, Our Commitments goals and band; page heights unchanged",
+    "site_diff": "27 pages HTML unchanged; site CSS: only the listed rules",
+    "axe_wcag20": "27 pages x 1280/375: 0 violations"
    }
   },
   "5_zoom_200_and_320": {

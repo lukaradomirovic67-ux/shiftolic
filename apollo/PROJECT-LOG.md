@@ -206,7 +206,7 @@ Provereno na objavljenom stagingu (apollo-corp-v2.webflow.io), 12. 12. 2026:
 | 4.1.2 Name, Role, Value | A | Ispunjeno | Dugmad sa imenom, `aria-expanded`/`aria-controls`; carousel `aria-roledescription`, slajdovi `role=group` "1 of 3"; axe aria/button-name/link-name 0 |
 | 1.2.4 Captions (Live) | AA | Nije primenljivo | Nema live medija |
 | 1.2.5 Audio Description (Prerecorded) | AA | Nije primenljivo | Nema videa |
-| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1). Contact Us baner (Offices & Locations): 2 sive linije "Telephone" i "Email" bile #9d9d9d = 2.71:1 (isto na originalnoj slici); 17. 12. po odluci korisnika potamnjene na #767676; 22. 12. na #737373 jer je JPEG pozadina iza teksta #FEFEFE, a ne čisto bela (najlošiji piksel 4.54:1, medijana 4.70:1) |
+| 1.4.3 Contrast (Minimum) | AA | Ispunjeno | Piksel-merenje svih tekstova na svim stranama (1440/768/375): 0 ispod 4.5:1 (3:1 za veliki tekst); #777 → #767676 (4.54:1). Contact Us baner (Offices & Locations): 2 sive linije "Telephone" i "Email" bile #9d9d9d = 2.71:1 (isto na originalnoj slici); 17. 12. po odluci korisnika potamnjene na #767676; 22. 12. na #737373, pa na #6a6a6a. Od 22. 12. ceo sajt ima rezervu: najlošiji piksel ≥ 5.1:1 za običan tekst i ≥ 3.48:1 za veliki (vidi „Kontrast sa rezervom“) |
 | 1.4.4 Resize text | AA | Ispunjeno | 200% zoom (640px) i 320px: bez horizontalnog skrola i sečenja na 27 strana; meni prelazi u mobilni ispod 992px |
 | 1.4.5 Images of Text | AA | Ispunjeno | Svih 12 banera (14 mesta) ima natpis kao pravi HTML tekst (font Gotham) preko pozadine bez teksta; izgleda isto kao original. U slici ostaju samo logotipi (izuzetak u WCAG). Kategorije proizvoda su već imale pravi tekst. Detalji: "Izmene 17. 12. 2026 (banneri" |
 | 2.4.5 Multiple Ways | AA | Ispunjeno | Gornji meni + nova strana Site Map (link u footeru svake strane) + footer kolone |
@@ -526,3 +526,19 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Pikseli | Menjaju se samo te 2 linije, najviše 3 nijanse po kanalu; visina strane ista |
 | Ceo sajt | HTML svih 27 strana isti; u CSS-u samo te 2 boje. axe WCAG 2.0 na Offices 1280/375: 0 grešaka |
 | Zapis | `qa/wcag/complete-qa-2026-12-21.json` (automated.4_contrast.fixed_2026_12_22) |
+
+### Kontrast sa rezervom, ceo sajt, 22. 12. 2026
+
+| Stavka | Rezultat |
+|---|---|
+| Zahtev | Korisnik: "ajde uradi sve da ne bude na granici nego da bude dobar kontrast po standardu" |
+| Cilj | Najlošiji piksel slova (1%) oko 5:1 za običan tekst i 3.5:1 za veliki (minimum po WCAG 2.0 AA je 4.5:1 / 3:1) |
+| Rupa u ranijoj proveri | Stari alat preskakao naslove banera sa gradijentom; novo merenje po pikselu slova (boja gradijenta računata za svaki piksel, svi slajdovi, 7 širina) |
+| Pre | Opisi proizvoda (#333 preko kapljica): najlošije 2.44:1 (Hair Care), 3.53:1 (Body Wash). Telefon ≤479px: Contact Us naslov 4.13:1, Media & News 4.50:1, About/Compliance 4.75:1, Distribution 4.95:1. Contact sive linije 4.54:1. Our Commitments: narandžasti cilj 3.02:1, plavi 3.22:1, zeleni 3.44:1, zelena traka 3.14:1 |
+| Izmene (objavljeno) | `.hero-cap-text` beli oreol (text-shadow 2px/4px #fff). Contact sive linije #737373 → #6a6a6a. Samo ≤767px: svetliji kraj gradijenta malo tamniji za Media & News, About, Distribution, Contact Us (desktop i tablet isti). Our Commitments: narandžasta #a16800 → #946000, plava #1873cc → #176cc0, zelena #008000 → #007d00, traka rgba(0,156,86,.9) → rgba(0,142,76,.9) |
+| Posle | Baneri i opisi (27 strana, 398 merenja): najniže 5.13:1; opisi proizvoda 8.61:1 (Hair Care pikseli ispod 4.5: 89 → 0). Our Commitments (6 širina): ciljevi 3.56–3.69:1, traka 3.48–3.65:1 (veliki tekst). Hover/fokus boje: sve ≥ 5.5:1 |
+| Pikseli | Menja se samo navedeni tekst; visine strana iste. HTML svih 27 strana isti, u CSS-u samo ova pravila |
+| axe WCAG 2.0 | 27 strana × 1280/375: 0 grešaka |
+| Nije kontrast | Kids & Bath na 768px: "PRODUCTS" preklapa opis, isto kao na starom sajtu; ostavljeno |
+| Zapis | `qa/wcag/complete-qa-2026-12-21.json` (automated.4_contrast.margin_2026_12_22), `build/webflow/banners.css` |
+
