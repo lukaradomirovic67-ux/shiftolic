@@ -8,7 +8,7 @@ const MOBILE = process.env.MOBILE === '1';
 (async () => {
   const b = await chromium.launch();
   const c = await b.newContext(MOBILE ? { ...devices['iPhone 13'], timezoneId: 'Europe/Belgrade', locale: 'en-US' } : { viewport: { width: 1440, height: 900 }, timezoneId: 'Europe/Belgrade', locale: 'en-US' });
-  await c.route(/googletagmanager|google-analytics|challenges\.cloudflare/, r => r.abort());
+  if (!process.env.NOROUTE) await c.route(/googletagmanager|google-analytics|challenges\.cloudflare/, r => r.abort()); // Playwright routing stalls keepalive fetches (lead saves), NOROUTE=1 turns it off
   const p = await c.newPage(); const out = { errors: [], leadPosts: 0 }; let booking = null;
   p.on('pageerror', e => out.errors.push(String(e).slice(0, 160)));
   p.on('request', r => { if (/script\.google\.com/.test(r.url()) && r.method() === 'POST') out.leadPosts++; });
@@ -22,7 +22,7 @@ const MOBILE = process.env.MOBILE === '1';
   await p.click('[data-lt-next]'); await p.waitForTimeout(400);
   out.emptyContinueStaysOn = await stage();
   await p.fill('[name="Email"]', 'hello@nues.agency');
-  await p.fill('[name="Name"]', 'TEST - Nues website test (not a real client)');
+  await p.fill('[name="Name"]', process.env.NAME || 'TEST - Nues website test (not a real client)');
   await shot('1-contact');
   await p.click('[data-lt-next]'); await p.waitForTimeout(800);
   out.afterStep1 = await stage();
@@ -75,6 +75,7 @@ const MOBILE = process.env.MOBILE === '1';
     await p.goto('about:blank');            // leaving the page sends the last state
     await p.waitForTimeout(3000);
   }
+  if (MOBILE) { await p.waitForTimeout(8000); }
   console.log(JSON.stringify(out, null, 1));
   await b.close();
 })();

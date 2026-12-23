@@ -3,6 +3,20 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Objavljeno na www: Danilov Cal.com, nova tabela leadova, popravka izabranog dana
+Tvoje „Objavi na www“. Objava na www.nues.agency, nues.agency i staging (task `02f86b28-…`). Backup stanja pre: `backup/cal-danilo-2026-12-23/lets-talk-www.nues.agency.html` i `backup/cal-day-hover-2026-12-23/styles-before.json`.
+
+| Gde | Pre (www) | Posle (www) |
+|---|---|---|
+| Let's talk, `data-cal-link` | `luka-radomirovic-0rujrx/30min` | `danilos/30min` |
+| Let's talk, `data-lead-url` | stara skripta (vraća `error`, ništa se ne upisuje) | nova skripta → tabela „Nues Leads“ (Luka) |
+| Kalendar, izabrani dan pod mišem / posle dodira | broj se ne vidi | ostaje taman sa belim brojem |
+
+Provera na www posle objave:
+- Obe adrese (www i bez www, koja vodi na www) imaju novi link za kalendar i za tabelu, a CSS ima novi stil.
+- Telefon (iPhone 13), koraci 1–3 i kalendar: Danilovi dani 24, 25, 28–31.12., promena zone radi, nema grešaka. U tabeli je red sa www sa svim poljima i korakom „4 Calendar“ („TEST - live phone check“). Nije zakazivano.
+- Napomena za test: kada Playwright presreće zahteve (blokada analitike), čuvanje leada ostane da visi, pa su ranije probe sa telefona upisale samo email. U običnom browseru isti zahtev prođe za ~1,2 s, a proba bez presretanja upisala je sve. Forma je u redu; `full.js` sada ima `NOROUTE=1`.
+
 ## 23.12.2026: Let's talk kalendar: izabrani dan se vidi i pod mišem / posle dodira (samo staging)
 Tvoje „Popravi izabrani dan“. Backup: `backup/cal-day-hover-2026-12-23/styles-before.json`.
 
