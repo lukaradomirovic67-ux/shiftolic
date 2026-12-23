@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sr"><head><meta charset="utf-8"><title>Nues Leads u Slack-u – skica</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:#f4f4f6;color:#1d1c1d}
+.wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:28px;max-width:1360px}
+h1{grid-column:1/-1;margin:0;font-size:22px}h1 small{display:block;font-weight:400;color:#616061;font-size:14px;margin-top:4px}
+.col h2{font-size:15px;margin:0 0 10px;color:#3d3c3d}.col h2 span{display:inline-block;background:#1d1c1d;color:#fff;border-radius:6px;padding:1px 8px;margin-right:6px;font-size:13px}
+.ch{background:#fff;border:1px solid #ddd;border-radius:10px;overflow:hidden;margin-bottom:22px}
+.bar{padding:10px 16px;border-bottom:1px solid #e8e8e8;font-weight:700}.bar i{font-style:normal;color:#616061;font-weight:400;margin-left:6px;font-size:13px}
+.msg{display:flex;gap:10px;padding:12px 16px}.msg+.msg{border-top:1px solid #f0f0f0}
+.av{width:36px;height:36px;border-radius:7px;background:#0d1928;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.av.p{background:#e8912d}.who b{margin-right:6px}.who span{color:#616061;font-size:12px}.app{font-size:10px;background:#e8e8e8;color:#616061;border-radius:3px;padding:0 4px;margin-right:6px;font-weight:700}
+.head{font-weight:700;margin:2px 0 6px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin:6px 0}.fields div b{display:block;font-size:13px}
+.note{border-left:4px solid #ddd;padding-left:10px;color:#1d1c1d;margin:6px 0}
+.ctx{color:#616061;font-size:12.5px;margin-top:6px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.btn{border:1px solid #c9c9c9;border-radius:6px;padding:4px 12px;font-weight:700;font-size:13px;background:#fff}
+.btn.g{background:#007a5a;border-color:#007a5a;color:#fff}.btn.r{color:#e01e5a;border-color:#e8b8c8}
+.thread{color:#1264a3;font-size:13px;font-weight:700;margin-top:8px}
+.ann{background:#fff8d6;border:1px dashed #d8b500;border-radius:8px;padding:8px 12px;font-size:13px;color:#5c4a00;margin:-12px 0 22px}
+.done{background:#eef7f2;border-radius:6px;padding:6px 10px;margin-top:8px;font-size:13.5px}
+.sum td{padding:2px 14px 2px 0}.sum td:last-child{font-weight:700}
+</style></head><body><div class="wrap">
+<h1>Nues Leads u Slack-u: skica (izmišljeni primeri)<small>Leva kolona: samo obaveštenja (nivo 1–2, bez servera, sve iz postojeće Google skripte). Desna: dugmad koja menjaju tabelu (nivo 3).</small></h1>
+
+<div class="col">
+<h2><span>1–2</span>Kanal #leads, samo obaveštenja</h2>
+<div class="ch"><div class="bar"># leads <i>privatni kanal</i></div>
+<div class="msg"><div class="av">N</div><div style="flex:1">
+<div class="who"><span class="app">APP</span><b>Nues Leads</b><span>20:41</span></div>
+<div class="head">🟢 Booked a call · Wed 30 Dec, 21:30–22:00 (Belgrade)</div>
+<div class="fields"><div><b>Name</b>Ana Primer</div><div><b>Company</b>Primer d.o.o.</div>
+<div><b>Email</b>ana@primer.com</div><div><b>Budget</b>$10k – $15k</div>
+<div><b>Website</b>primer.com</div><div><b>Heard about us</b>AI Search</div></div>
+<div class="note">We need a new Webflow site before our Series A in March.</div>
+<div class="btns"><span class="btn g">Open in the sheet</span><span class="btn">Google Meet</span><span class="btn">Email Ana</span></div>
+<div class="ctx">Came from: Google · Let&rsquo;s talk page · local time 20:41 (Belgrade)</div>
+</div></div>
+<div class="msg"><div class="av">N</div><div style="flex:1">
+<div class="who"><span class="app">APP</span><b>Nues Leads</b><span>21:12</span></div>
+<div class="head">🟡 Did not book · stopped at step 2 (About you) · 35 min ago</div>
+<div class="fields"><div><b>Name</b>Marko Test</div><div><b>Email</b>marko@example.com</div>
+<div><b>Phone</b>+381 60 000 0000</div><div><b>Company</b>—</div></div>
+<div class="btns"><span class="btn g">Open in the sheet</span><span class="btn">Email Marko</span><span class="btn">Call</span></div>
+</div></div>
+</div>
+<div class="ann">Ovo već postoji u skripti (samo običan tekst). Za ovaj izgled sa poljima i dugmićima-linkovima menja se samo skripta, bez dodatnog podešavanja Slack-a. Dugmad otvaraju tabelu, Meet, mejl ili poziv.</div>
+
+<div class="ch"><div class="bar"># leads</div>
+<div class="msg"><div class="av">N</div><div style="flex:1">
+<div class="who"><span class="app">APP</span><b>Nues Leads</b><span>09:00</span></div>
+<div class="head">☀️ Yesterday on the website (Tue 29 Dec)</div>
+<table class="sum"><tr><td>Started the form</td><td>6</td></tr><tr><td>🟢 Booked a call</td><td>2</td></tr><tr><td>🟡 Left contact, did not book</td><td>3</td></tr><tr><td>Only opened, no contact</td><td>1</td></tr></table>
+<div class="btns"><span class="btn">Open the sheet</span></div>
+</div></div></div>
+<div class="ann">Opciono: jutarnji pregled, samo radnim danima u 9:00. Može i nedeljni, ponedeljkom.</div>
+</div>
+
+<div class="col">
+<h2><span>3</span>Isto, ali sa dugmićima koji upisuju u tabelu</h2>
+<div class="ch"><div class="bar"># leads</div>
+<div class="msg"><div class="av">N</div><div style="flex:1">
+<div class="who"><span class="app">APP</span><b>Nues Leads</b><span>21:12</span></div>
+<div class="head">🟡 Did not book · stopped at step 2 (About you) · 35 min ago</div>
+<div class="fields"><div><b>Name</b>Marko Test</div><div><b>Email</b>marko@example.com</div></div>
+<div class="btns"><span class="btn g">✋ I'll take it</span><span class="btn">✅ Contacted</span><span class="btn r">🚫 Spam / not a lead</span><span class="btn">Open in the sheet</span></div>
+</div></div></div>
+<div class="ann">Klik na dugme upiše u tabelu ko je preuzeo lead i u kom je statusu (nove kolone „Owner“ i „Status“), i izmeni poruku. Ovo traži Slack app sa uključenim „Interactivity“ i bot tokenom.</div>
+
+<div class="ch"><div class="bar"># leads <i>posle klika</i></div>
+<div class="msg"><div class="av">N</div><div style="flex:1">
+<div class="who"><span class="app">APP</span><b>Nues Leads</b><span>21:12 (edited)</span></div>
+<div class="head">🟡 Did not book · stopped at step 2 (About you)</div>
+<div class="fields"><div><b>Name</b>Marko Test</div><div><b>Email</b>marko@example.com</div></div>
+<div class="done">✋ <b>Luka</b> took it · 21:20 &nbsp;→&nbsp; ✅ contacted · 21:46</div>
+<div class="thread">2 replies</div>
+</div></div>
+<div class="msg" style="padding-left:62px"><div class="av p">L</div><div style="flex:1">
+<div class="who"><b>Luka</b><span>21:46</span></div>Poslao mejl, kaže da se javlja posle praznika.</div></div>
+<div class="msg" style="padding-left:62px"><div class="av">N</div><div style="flex:1">
+<div class="who"><span class="app">APP</span><b>Nues Leads</b><span>Jan 4, 10:03</span></div>
+🟢 Same visitor booked a call · Thu 7 Jan, 11:00–11:30 (Belgrade)</div></div>
+</div>
+<div class="ann">Ako se isti posetilac kasnije vrati i zakaže, poruka ide u isti thread, pa se vidi cela priča na jednom mestu. Bez nivoa 3 bila bi to nova poruka u kanalu.</div>
+</div>
+</div></body></html>
