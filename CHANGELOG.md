@@ -3,6 +3,11 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Tabele leadova: brisanje starih
+Tvoje „ajde da staru tabelu obrišemo, da ostavimo samo novu“.
+- Prazna „Nues Leads“ (Drive ID `1R9nsznC02W57MyqptmeHtHp9sSwM5oKkpIzB0ELGWV8`, napravio sam je danas, nije korišćena) premeštena u otpad na luka@nues.agency (Drive je čuva 30 dana).
+- Stara „Nues Leads (test)“ (`1eoNaNGZDoF9CQGsKPiv0pYXwhxyjWNls0NcB2VlkXHk`) nije obrisana: vlasnik je danilo@nues.agency i Drive konektor nema dozvolu (`canTrash: false`). Briše je Danilo (MANUAL_TASKS.md).
+
 ## 23.12.2026: Let's talk upisuje leadove u novu tabelu (samo staging)
 Tvoje „Promenio sam“ (nova skripta, pristup „Anyone“).
 

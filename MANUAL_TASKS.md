@@ -18,9 +18,9 @@ Napravljeno na stagingu. Detalji u CHANGELOG-u 04.12.
 Urađeno: Luka napravio tabelu sa skriptom („Untitled spreadsheet“, luka@nues.agency, https://docs.google.com/spreadsheets/d/1skjBKwv-FAf_aT2gYxHur5r0O1Nt5tDoP0haNPGxvM0/edit), deploy „Anyone“. Link skripte je na formi na stagingu i radi; www čeka objavu.
 - [ ] Preimenovati „Untitled spreadsheet“ u „Nues Leads“ (Drive konektor ne može da menja fajl koji nije sam napravio).
 - [ ] Obrisati 2 probna reda „Test (Claude…) - obrisati“.
-- [ ] Prazna tabela „Nues Leads“ koju je Claude napravio (https://docs.google.com/spreadsheets/d/1R9nsznC02W57MyqptmeHtHp9sSwM5oKkpIzB0ELGWV8/edit) se ne koristi: obrisati je, ili reci Claude-u da je obriše.
+- [x] Prazna tabela „Nues Leads“ koju je Claude napravio: premeštena u otpad 23.12. (tvoje „ajde da staru tabelu obrišemo, da ostavimo samo novu“).
 - [ ] Po želji podeliti tabelu sa Danilom (Share). Slack obaveštenja i dalje nisu uključena.
-- Stara „Nues Leads (test)“ i njena skripta (vraća `error`) ostaju netaknute; www piše u nju dok se ne objavi nova verzija.
+- [ ] Staru „Nues Leads (test)“ briše Danilo (vlasnik; Drive konektor nema dozvolu): Drive → desni klik → Move to trash. U njoj su samo probni redovi iz novembra. www do objave i dalje šalje njenoj skripti, koja ionako vraća `error`, pa brisanje ništa ne kvari.
 
 ## Tabela leadova ne prima podatke (otkriveno 23.12.2026)
 Skripta tabele (`data-lead-url` na formi Let's talk, isti link na www i stagingu) na probni unos 23.12. dva puta vraća `error`, a tabela „Nues Leads (test)“ (vlasnik sada danilo@nues.agency) nije menjana od 22.11. U Webflow-u od lansiranja postoje 2 prijave preko forme (18. i 19.12.), a u tabeli ih nema. Prijave u Webflow-u (Forms → Book a call) i zakazivanje u Cal.com-u rade normalno; ne čuva se samo tabela (ko je stao u formi i ko je zakazao).
