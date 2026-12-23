@@ -14,6 +14,14 @@ Napravljeno na stagingu. Detalji u CHANGELOG-u 04.12.
 - **Posle prelaska na pravi domen**: jednom proveriti banner iz EU i iz SAD (Claude može Playwright-om). Prepoznavanje zemlje (`/cdn-cgi/trace`) već radi i na www.nues.agency.
 - **Novi alat koji postavlja kolačiće** (Hotjar, LinkedIn ili Meta piksel, chat…): mora da ide kroz pristanak i u Cookie Policy. GA4 ostaje u Webflow integraciji; ako se ikad prebaci na Google Tag Manager, kod za pristanak treba prilagoditi.
 
+## Nova tabela leadova „Nues Leads“ (23.12.2026, tvoje „aj da napravimo novi dokument koji će od sad beležiti“)
+Napravljena prazna tabela „Nues Leads“ na luka@nues.agency: https://docs.google.com/spreadsheets/d/1R9nsznC02W57MyqptmeHtHp9sSwM5oKkpIzB0ELGWV8/edit. Stara „Nues Leads (test)“ ostaje kakva jeste (ništa se ne briše).
+1. Otvoriti tabelu → Extensions → Apps Script. Obrisati sve, nalepiti ceo `webflow-assets/lead-capture/leads-apps-script.gs`, Save.
+2. Deploy → New deployment → tip „Web app“. Execute as: Me. Who has access: Anyone. Deploy.
+3. Authorize access: izabrati luka@nues.agency, Advanced → Go to … (unsafe) → Allow.
+4. Kopirati „Web app URL“ (završava se na /exec) i poslati Claude-u. On ga upisuje u `data-lead-url` na formi, objavljuje staging, šalje jedan probni unos i proverava red u novoj tabeli; www na tvoje „da“.
+- Tabelu po želji podeliti sa Danilom (Share). Slack obaveštenja i dalje nisu uključena.
+
 ## Tabela leadova ne prima podatke (otkriveno 23.12.2026)
 Skripta tabele (`data-lead-url` na formi Let's talk, isti link na www i stagingu) na probni unos 23.12. dva puta vraća `error`, a tabela „Nues Leads (test)“ (vlasnik sada danilo@nues.agency) nije menjana od 22.11. U Webflow-u od lansiranja postoje 2 prijave preko forme (18. i 19.12.), a u tabeli ih nema. Prijave u Webflow-u (Forms → Book a call) i zakazivanje u Cal.com-u rade normalno; ne čuva se samo tabela (ko je stao u formi i ko je zakazao).
 1. Vlasnik tabele (Danilo) ili Luka otvori tabelu → Extensions → Apps Script → levo „Executions“ → otvori jedan neuspeli `doPost` → kopira tekst greške i pošalje Claude-u (bez lozinki).
