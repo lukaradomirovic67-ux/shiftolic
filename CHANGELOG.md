@@ -3,6 +3,18 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Let's talk upisuje leadove u novu tabelu (samo staging)
+Tvoje „Promenio sam“ (nova skripta, pristup „Anyone“).
+
+| Gde | Staro | Novo |
+|---|---|---|
+| Let's talk, `.lt-form` (`71fe9368-7bd4-7931-075d-2d2d5f621ca1`), atribut `data-lead-url` | `https://script.google.com/macros/s/AKfycbyfoKxH…/exec` (stara skripta, vraća `error`) | `https://script.google.com/macros/s/AKfycbwY1h--…/exec` (nova skripta u Lukinoj tabeli „Untitled spreadsheet“) |
+
+- Skripta je ista kao u repou (`webflow-assets/lead-capture/leads-apps-script.gs`, v4). Prvi deploy je bio samo za nues.agency (link je vodio na Google prijavu); posle promene na „Anyone“ link odgovara bez prijave.
+- Provereno: probni unos direktno u skriptu → `ok`, red u tabeli; zatim sa stranice na stagingu (ime upisano u formu, `notes/cal-danilo-2026-12-23/tools/lead.js`) → novi red sa stranicom `/lets-talk` sa stagingu. Kolone, boje i list „Leads“ skripta je napravila sama.
+- Objavljeno samo na staging (zajedno sa Danilovim Cal.com linkom). www i dalje šalje na staru skriptu do objave.
+- Prazna tabela „Nues Leads“ koju sam napravio (Drive ID `1R9nsznC…`) se ne koristi; Luka je napravio svoju. Ostatak u MANUAL_TASKS.md.
+
 ## 23.12.2026: Nova Google tabela „Nues Leads“ (prazna, čeka skriptu)
 Tvoje „aj da napravimo novi dokument koji će od sad beležiti“. Napravljena prazna tabela „Nues Leads“ na luka@nues.agency (Drive ID `1R9nsznC02W57MyqptmeHtHp9sSwM5oKkpIzB0ELGWV8`). Kolone, boje i list „Leads“ pravi skripta sama pri prvom unosu. Sajt još šalje na staru skriptu; `data-lead-url` se menja kad stigne link nove skripte (koraci u MANUAL_TASKS.md).
 
