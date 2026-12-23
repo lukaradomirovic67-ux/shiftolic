@@ -3,6 +3,20 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Let's talk zakazuje na Danilov Cal.com događaj (samo staging)
+Tvoje „https://cal.com/danilos/30min“ (prelazak sa Lukinog Cal.com naloga). Rezervna kopija: `backup/cal-danilo-2026-12-23/` (objavljena stranica /lets-talk sa stagingu i www pre izmene).
+
+| Gde | Staro | Novo |
+|---|---|---|
+| Let's talk, `.lt-form` (element `71fe9368-7bd4-7931-075d-2d2d5f621ca1`), atribut `data-cal-link` | `luka-radomirovic-0rujrx/30min` | `danilos/30min` |
+
+- Kod forme nije menjan; menjan je samo ovaj atribut. Tabela leadova (`data-lead-url`) ostaje ista.
+- Danilov događaj preko javnog Cal.com API-ja: „30 min meeting“, 30 min, Google Meet, najranije 2 h unapred, bez pauza, javan, bez potvrde, bez provere emaila, gosti dozvoljeni, podrazumevana pitanja. Isto kao Lukin događaj, osim radnog vremena: radnim danima 9:00–22:00 (Europe/Belgrade), ponedeljkom od 16:00, pa zauzeti termini iz kalendara (Lukin: 9:00–17:00, i subotom).
+- Objavljeno samo na staging. Provereno na stagingu (`notes/cal-danilo-2026-12-23/tools/check.js`): zahtevi idu na `username=danilos`, slobodni dani u decembru 23, 24, 25, 28, 29, 30, 31.
+- Probno zakazivanje preko dugmeta Confirm na stagingu: sreda 30.12.2026, 21:30–22:00, ime „Website test (Nues) - will be cancelled“, email hello@nues.agency (javna adresa sa sajta). Cal.com: 201, „success“, uid `wfSHiH89hy4UGwwkThKM94`, napravljen Google Meet link. Termin je odmah otkazan preko API-ja („cancelled“) i 21:30 je ponovo slobodan. Danilu su stigli mejlovi o zakazivanju i otkazivanju.
+- Webflow forma nije poslata (kalendar je otvoren prikazom poruke o uspehu), a upis u tabelu leadova je blokiran u testu, pa obaveštenje timu i probni red u tabeli nisu nastali.
+- www i dalje zakazuje na Lukin događaj, dok ne kažeš da se objavi.
+
 ## 22.12.2026: Cookie banner i prozor „Cookie settings“ u dizajnerovom stilu (objavljeno na www)
 Tvoje „ajde samo ovaj nas trenutni prepravi da bude dizajnerski kao ovaj“. Tekstovi, dugmad, `data-cookie` atributi, logika i EU/US ponašanje su isti; promenjen je samo izgled. Kategorija Marketing nije dodata. Prvo objavljeno samo na staging; posle tvog „Objavi na www“ objavljeno i na www.nues.agency i nues.agency (21:16 UTC). Kopija pre izmene: `backup/cookie-design-2026-12-22/` (objavljeni HTML i CSS sa staginga i www, plus izdvojena cookie pravila).
 - Banner (`cookie-banner_component`): širina 400, odmak 24 od ivice, padding 28, radius 24, ivica #e3eae6, nova senka, mint svetlo gore desno i tanka mint linija na vrhu (background-image). Naslov 20/26, tekst #4a5a52 15/24. Telefon: padding 24, radius 20.
