@@ -17,7 +17,7 @@ Napravljeno na stagingu. Detalji u CHANGELOG-u 04.12.
 ## Nova tabela leadova (23.12.2026, tvoje „aj da napravimo novi dokument koji će od sad beležiti“)
 Urađeno: Luka napravio tabelu sa skriptom („Untitled spreadsheet“, luka@nues.agency, https://docs.google.com/spreadsheets/d/1skjBKwv-FAf_aT2gYxHur5r0O1Nt5tDoP0haNPGxvM0/edit), deploy „Anyone“. Link skripte je na formi i na www (objavljeno 23.12.) i radi.
 - [x] Preimenovati „Untitled spreadsheet“ u „Nues Leads“ (urađeno 23.12.).
-- [ ] Danilo: potvrditi da je stigao mejl za test termin sreda 30.12. 21:30 („TEST - Nues website test“), pa ga otkazati (ili reći Claude-u da ga otkaže).
+- [ ] Danilo: potvrditi da je stigao mejl za test termin sreda 30.12. 21:30 („TEST - Nues website test“), Termin ostaje zakazan (tvoja odluka 23.12.); Danilo ga otkazuje kad hoće, iz Cal.com-a ili iz mejla.
 - [ ] Obrisati probne redove u „Nues Leads“: sve sa imenom „Test (Claude…)“ ili „TEST - …“ i 3 reda koji imaju samo email hello@nues.agency (23.12. 20:00–20:07). Pravih leadova među njima nema.
 - [x] Prazna tabela „Nues Leads“ koju je Claude napravio: premeštena u otpad 23.12. (tvoje „ajde da staru tabelu obrišemo, da ostavimo samo novu“).
 - [ ] Po želji podeliti tabelu sa Danilom (Share). Slack obaveštenja i dalje nisu uključena.
