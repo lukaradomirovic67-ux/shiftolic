@@ -14,6 +14,12 @@ Napravljeno na stagingu. Detalji u CHANGELOG-u 04.12.
 - **Posle prelaska na pravi domen**: jednom proveriti banner iz EU i iz SAD (Claude može Playwright-om). Prepoznavanje zemlje (`/cdn-cgi/trace`) već radi i na www.nues.agency.
 - **Novi alat koji postavlja kolačiće** (Hotjar, LinkedIn ili Meta piksel, chat…): mora da ide kroz pristanak i u Cookie Policy. GA4 ostaje u Webflow integraciji; ako se ikad prebaci na Google Tag Manager, kod za pristanak treba prilagoditi.
 
+## Tabela leadova ne prima podatke (otkriveno 23.12.2026)
+Skripta tabele (`data-lead-url` na formi Let's talk, isti link na www i stagingu) na probni unos 23.12. dva puta vraća `error`, a tabela „Nues Leads (test)“ (vlasnik sada danilo@nues.agency) nije menjana od 22.11. U Webflow-u od lansiranja postoje 2 prijave preko forme (18. i 19.12.), a u tabeli ih nema. Prijave u Webflow-u (Forms → Book a call) i zakazivanje u Cal.com-u rade normalno; ne čuva se samo tabela (ko je stao u formi i ko je zakazao).
+1. Vlasnik tabele (Danilo) ili Luka otvori tabelu → Extensions → Apps Script → levo „Executions“ → otvori jedan neuspeli `doPost` → kopira tekst greške i pošalje Claude-u (bez lozinki).
+2. Ako je greška o dozvoli ili pristupu: vlasnik tabele napravi novi deploy (Deploy → New deployment → Web app, Execute as: Me, Who has access: Anyone) i pošalje novi link koji se završava na `/exec`. Claude ga upisuje u `data-lead-url`, objavljuje staging, proverava jednim probnim unosom, pa na tvoje „da“ i www.
+3. Ako je greška u kodu: Claude ispravlja `webflow-assets/lead-capture/leads-apps-script.gs`, a vlasnik nalepi novu verziju (Deploy → Manage deployments → olovka → New version).
+
 ## Lead tabela za Let's talk formu (proba, 21.11.2026)
 Na luka@nues.agency nalogu, jednom (oko 5 minuta). Ceo kod je u `webflow-assets/lead-capture/leads-apps-script.gs`.
 1. Otvoriti novu Google tabelu (sheets.new), nazvati je „Nues Leads (test)“.

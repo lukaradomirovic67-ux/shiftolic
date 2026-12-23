@@ -3,6 +3,9 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Provera tabele leadova (ništa nije menjano)
+Tvoje „Pošalji probni unos“ (tabela „Nues Leads (test)“). Probni unos (`id` `claude-test-20261223`, ime „Test (Claude) - obrisati“) poslat direktno skripti iz `data-lead-url`, dva puta: odgovor `error` oba puta. Tabela nije menjana (Drive: poslednja izmena 22.11.2026 20:42), pa nema šta da se briše. U Webflow-u forma „Book a call“ na www ima 2 prijave (18. i 19.12.), kojih u tabeli nema: upis u tabelu ne radi bar od tada. Koraci za popravku su u MANUAL_TASKS.md („Tabela leadova ne prima podatke“).
+
 ## 23.12.2026: Let's talk zakazuje na Danilov Cal.com događaj (samo staging)
 Tvoje „https://cal.com/danilos/30min“ (prelazak sa Lukinog Cal.com naloga). Rezervna kopija: `backup/cal-danilo-2026-12-23/` (objavljena stranica /lets-talk sa stagingu i www pre izmene).
 
