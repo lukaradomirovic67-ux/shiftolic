@@ -3,6 +3,18 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Let's talk kalendar: izabrani dan se vidi i pod mišem / posle dodira (samo staging)
+Tvoje „Popravi izabrani dan“. Backup: `backup/cal-day-hover-2026-12-23/styles-before.json`.
+
+| Gde | Pre | Posle |
+|---|---|---|
+| Izabrani dan dok je miš na njemu (na telefonu posle dodira) | svetla pozadina `#dfe5ee` (hover dostupnog dana) i beo broj, broj se ne vidi | ostaje `#0d1928` sa belim brojem |
+
+- Novi Webflow combo stil `lt-cal_day` → `is-available` → `is-selected` (`.lt-cal_day.is-available.is-selected`), osnovno stanje i Hover: pozadina `#0d1928`, tekst `#ffffff`. Postojeći stilovi nisu menjani.
+- Provereno na stagingu (računar 1440 i iPhone 13): izabrani dan `rgb(13,25,40)` / beo i pod mišem i posle dodira; ostali slobodni dani i dalje dobijaju svetliji hover. Slike: `notes/cal-danilo-2026-12-23/fix-selected-*.png`.
+- Termini (slotovi) nisu imali ovaj problem (hover menja samo ivicu).
+- www čeka objavu, zajedno sa Danilovim Cal.com-om i novom tabelom leadova.
+
 ## 23.12.2026: Kompletan test forme Let's talk pre objave (staging, ništa nije menjano na sajtu)
 Tvoje „ajde radi još testiranja … jednom i do kraja popuni formu nek stigne Danilu mejl, ali napiši da je test“. Skripta `notes/cal-danilo-2026-12-23/tools/full.js`, slike `notes/cal-danilo-2026-12-23/d-*.png` (računar) i `m-*.png` (telefon).
 
@@ -18,7 +30,7 @@ Tvoje „ajde radi još testiranja … jednom i do kraja popuni formu nek stigne
 
 - Termin je označen kao test (ime „TEST - Nues website test (not a real client)“, firma „TEST…“, poruka „TEST: … please ignore“), email hello@nues.agency. Danilu bi trebalo da stigne mejl od Cal.com-a (to ne mogu da proverim). Termin NIJE otkazan.
 - Webflow slanje forme nije deo testa: Cloudflare Turnstile se ne učitava sa ove mašine, pa je uspeh forme simuliran. Ta prijava ide u Webflow Forms kao i do sada.
-- Nađena greška (postojala je i ranije, i na www): kad je miš ili prst ostao na izabranom danu, dan dobija svetlu pozadinu hover-a, a broj ostaje beo, pa se ne vidi. Na telefonu tako ostaje posle dodira. Nije popravljeno, čeka tvoje „da“.
+- Nađena greška (postojala je i ranije, i na www): kad je miš ili prst ostao na izabranom danu, dan dobija svetlu pozadinu hover-a, a broj ostaje beo, pa se ne vidi. Na telefonu tako ostaje posle dodira. Popravljeno na stagingu (unos iznad).
 - Slack obaveštenja i dalje isključena (odluka od 21.11.).
 
 ## 23.12.2026: Tabele leadova: brisanje starih

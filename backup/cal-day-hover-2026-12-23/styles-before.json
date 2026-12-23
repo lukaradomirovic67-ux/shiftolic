@@ -1,0 +1,5 @@
+{"note":"Let's talk calendar day styles before the selected-day hover fix (23.12.2026). No 3-level combo existed.",
+ ".lt-cal_day.is-selected":{"background-color":"#0d1928","color":"#ffffff","font-weight":"500","cursor":"pointer"},
+ ".lt-cal_day.is-available":{"background-color":"#eef1f6","color":"#0d1928","font-weight":"500","cursor":"pointer"},
+ ".lt-cal_day.is-available:hover":{"background-color":"#dfe5ee"},
+ ".lt-cal_day.is-today":{"font-weight":"600"}}
