@@ -3,6 +3,24 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 23.12.2026: Kompletan test forme Let's talk pre objave (staging, ništa nije menjano na sajtu)
+Tvoje „ajde radi još testiranja … jednom i do kraja popuni formu nek stigne Danilu mejl, ali napiši da je test“. Skripta `notes/cal-danilo-2026-12-23/tools/full.js`, slike `notes/cal-danilo-2026-12-23/d-*.png` (računar) i `m-*.png` (telefon).
+
+| Provera | Računar 1440 | Telefon 390 |
+|---|---|---|
+| Continue sa praznim poljima ostaje na koraku 1 | da | da |
+| Koraci 1 → 2 → 3, pozivni broj na telefonu, čipovi za budžet i izvor | radi | radi |
+| Kalendar: Danilov `danilos/30min`, slobodni dani 24, 25, 28–31.12. | da | da |
+| Promena zone (Beograd → New York → Beograd), termini se pomeraju za 6 h | da | da |
+| Horizontalno pomeranje strane, JS greške | nema | nema |
+| Zakazivanje | HTTP 201, uid `4hcjdZFDLisXctWdHtNiw8`, sreda 30.12. 21:30–22:00 (Beograd), Google Meet link, ekran „You're booked“ | nije zakazivano |
+| Red u tabeli „Nues Leads“ | „5 Booked“, sva polja i termin | – |
+
+- Termin je označen kao test (ime „TEST - Nues website test (not a real client)“, firma „TEST…“, poruka „TEST: … please ignore“), email hello@nues.agency. Danilu bi trebalo da stigne mejl od Cal.com-a (to ne mogu da proverim). Termin NIJE otkazan.
+- Webflow slanje forme nije deo testa: Cloudflare Turnstile se ne učitava sa ove mašine, pa je uspeh forme simuliran. Ta prijava ide u Webflow Forms kao i do sada.
+- Nađena greška (postojala je i ranije, i na www): kad je miš ili prst ostao na izabranom danu, dan dobija svetlu pozadinu hover-a, a broj ostaje beo, pa se ne vidi. Na telefonu tako ostaje posle dodira. Nije popravljeno, čeka tvoje „da“.
+- Slack obaveštenja i dalje isključena (odluka od 21.11.).
+
 ## 23.12.2026: Tabele leadova: brisanje starih
 Tvoje „ajde da staru tabelu obrišemo, da ostavimo samo novu“.
 - Prazna „Nues Leads“ (Drive ID `1R9nsznC02W57MyqptmeHtHp9sSwM5oKkpIzB0ELGWV8`, napravio sam je danas, nije korišćena) premeštena u otpad na luka@nues.agency (Drive je čuva 30 dana).
