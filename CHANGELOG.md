@@ -3,6 +3,33 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 24.12.2026: Cookie settings u Pavlovom dizajnu, sa našom funkcionalnošću (samo staging)
+Tvoje „Napravi na stagingu“ (posle skice `notes/cookie-modal-skica-2026-12-24/skica.png`). Objava samo na staging (task `826e9d4b-…`), www nije diran. Backup: `backup/cookie-modal-v2-2026-12-24/` (objavljeni HTML staginga i www, markup prozora, stilovi koji su menjani, site footer kod).
+
+| Gde | Pre | Posle |
+|---|---|---|
+| Necessary i Analytics | samo naslov, tekst i Always on / prekidač | + „Cookies used (2)“ sa strelicom; klik otvara ili zatvara tabelu Name / Provider / Expiry |
+| Tabela Necessary | – | nues_consent · Nues · 12 months; _cfuvid · Cloudflare · Session |
+| Tabela Analytics | – | _ga · Google · 2 years; _ga_NNTMD9FV5D · Google · 2 years |
+| Dugmad (računar) | Save settings · Accept all, oba desno | Save settings levo · Reject all · Accept all desno, sva tri 146 px |
+| Dugmad (telefon) | Save settings · Accept all u jednom redu | Reject all · Accept all u jednom redu, Save settings ispod preko cele širine |
+| Reject all | – | tamno dugme kao Accept all, `data-cookie="decline"`: isto što radi Decline na banneru |
+| Dugmad pri skrolovanju | skroluju se sa sadržajem | zakačena za dno prozora (vide se i kad su obe tabele otvorene) |
+| Prekidač uključen | uži mint sjaj (4 px) | širi meki sjaj (6 px) + senka, kao kod Pavla; isključen ostaje sa tankom ivicom |
+
+Webflow (Footer komponenta `a84f52e6-…`, svi elementi su nativni):
+- Novi stilovi: `cookie-modal_used`, `cookie-modal_used-toggle`, `cookie-modal_used-count`, `cookie-modal_used-icon` (+ `is-open`), `cookie-modal_table` (+ `is-open`), `cookie-modal_table-row` (+ `is-head`), `cookie-modal_table-cell` (+ `is-name`), `cookie-button is-save`.
+- Menjani stilovi: `cookie-modal_item` (flex-wrap), `cookie-modal_actions` (3 kolone, sticky dno, telefon 2 kolone), `cookie-modal_toggle.is-on` (sjaj). Stare vrednosti: `backup/cookie-modal-v2-2026-12-24/styles-before.md`.
+- „Cookies used“ su prava `<button>` dugmad sa `aria-expanded` i `aria-controls`; tabele imaju `role="table"`, `row`, `columnheader`, `cell`.
+- Otvaranje lista: mali Code Embed na kraju `cookie-modal_list` (414 znakova, izvor `webflow-assets/site-code/cookie-used-embed.html`). Site footer kod nije menjan (logika pristanka, EU/US, GPC, čuvanje izbora ostaju iste).
+- Tekstovi postojećih elemenata nisu menjani. Nove oznake („Cookies used“, „Name“, „Provider“, „Expiry“, „Session“, „Reject all“) su iz Figme; idu Danilu na odobrenje zajedno sa ostalim copy-jem.
+
+Provera na stagingu (`notes/cookie-modal-v2-2026-12-24/tools/test.js`, 26/26 OK; slike u istom folderu):
+- EU računar: liste zatvorene na početku, otvaraju se i zatvaraju (aria-expanded, strelica), sjaj na prekidaču, dugmad u prozoru i posle skrolovanja do dna, Esc zatvara, bez grešaka.
+- Reject all i kad je prekidač uključen: `analytics=0`, prozor i banner zatvoreni, nema `_ga` kolačića, banner se ne vraća posle osvežavanja. Accept all i Save settings (uključen) čuvaju `analytics=1`.
+- Telefon 375 i 320: Reject all i Accept all jedno pored drugog, Save settings ispod, ništa nije odsečeno, tabela staje, nema skrola u stranu.
+- US: banner OK bez Decline, prekidač počinje uključen, Reject all isključuje analitiku.
+
 ## 23.12.2026: Objavljeno na www: Danilov Cal.com, nova tabela leadova, popravka izabranog dana
 Tvoje „Objavi na www“. Objava na www.nues.agency, nues.agency i staging (task `02f86b28-…`). Backup stanja pre: `backup/cal-danilo-2026-12-23/lets-talk-www.nues.agency.html` i `backup/cal-day-hover-2026-12-23/styles-before.json`.
 

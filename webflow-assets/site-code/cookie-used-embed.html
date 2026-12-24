@@ -1,0 +1,6 @@
+<!-- Nues: "Cookies used" lists in Cookie settings (24.12.2026). Lives in a Code Embed at the end of cookie-modal_list in the
+     Footer component, not in the site footer code. Clicking a button with data-cookie="used" opens or closes the list whose
+     id is in its aria-controls: aria-expanded on the button, class is-open on the list (.cookie-modal_table) and on its
+     arrow (.cookie-modal_used-icon). The consent logic itself stays in the site footer code ("cookie consent, part 2");
+     "Reject all" there is data-cookie="decline", the same action as Decline on the banner. -->
+<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest('[data-cookie="used"]');if(!b)return;var o=b.getAttribute("aria-expanded")!=="true",l=document.getElementById(b.getAttribute("aria-controls")),i=b.querySelector(".cookie-modal_used-icon");b.setAttribute("aria-expanded",o?"true":"false");l&&l.classList.toggle("is-open",o);i&&i.classList.toggle("is-open",o)});</script>
