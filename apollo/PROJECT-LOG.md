@@ -582,3 +582,15 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Provera | Svih 15 starih adresa danas vraća 200 na starom sajtu; cilj `/msds-information` 200 na stagingu; 82 jedinstvene stare adrese, bez duplikata |
 | Go-live | Uneti 82 reda u Webflow (Site settings → Publishing → 301 redirects), pa `python3 tools/check-redirects.py https://www.apollocorp.com` |
 
+
+## Spremnost za objavu na apollocorp.com, 27. 12. 2026
+
+| Stavka | Rezultat |
+|---|---|
+| Zahtev | Korisnik: ide se uživo što pre; sajt za početak ostaje u našem Webflow workspace-u; spisak šta treba od klijenta i potvrda da sajt može uživo |
+| Sajt | Svež snimak 27 strana + CSS = snimak iz kompletnog QA 22. 12. (hdiff 0 fajlova). Nijedna strana u Webflow-u menjana posle 22. 12. (list_pages `lastUpdated`); sajt u celini ima `lastUpdated` 27. 12. 17:09 UTC (podešavanja, ne strane). Poslednja objava 22. 12. 17:50 UTC |
+| Linkovi | 39/39 PDF linkova 200; 62/62 cilja iz liste 301 vraća 200; sitemap 27 strana |
+| Webflow | `customDomains` prazno, nema Site plana. Sajt nema CMS ni formulare, pa je dovoljan Basic Site plan (webflow.com/pricing: "For simple sites that don't need a CMS", custom domain) |
+| Stari domen danas | www.apollocorp.com i apollocorp.com → 72.140.224.252 (IIS 10, stari server klijenta). `http://` → `https://www`; `https://apollocorp.com` ima sertifikat samo za www (greška u browseru). Na starom serveru nema /owa, /webmail, /autodiscover (404) |
+| DNS za Webflow | Prema help.webflow.com (Manually connect a custom domain): A `@` → 198.202.211.1, CNAME `www` → cdn.webflow.com; stari A/CNAME za `@` i `www` se brišu; MX i ostali zapisi (mejl) ostaju |
+| Zaključak | Sajt je spreman. Fali samo: Basic Site plan u našem workspace-u i promena DNS-a kod klijenta. Na dan objave: domeni (www default), 82 preusmerenja, Global canonical `https://www.apollocorp.com`, robots.txt polje u SEO podešavanjima prazno (staging `Disallow: /` mora da nestane na pravom domenu), objava, `tools/check-redirects.py`, Search Console |
