@@ -66,3 +66,18 @@ old_path,redirect_to,type,note
 /CDFT/Dandruff,/compliance,label URL,printed on 5 product labels; minimum until a /cdft/dandruff page is decided (doc item 16)
 /CDFT,/compliance,old page,"Antibacterial Foaming Soap Drug Facts page, not linked anywhere (doc item 17)"
 /news.html,/,old page,not linked anywhere on the old site (doc item 17)
+/MSDS.html,/msds-information,old page,"older copy of the MSDS page, still in the old sitemap.xml"
+/images/MSDS/SAM%2049435%20%2C%2049431%20%2C%2049428%20Hand%20sanitizer%2070%25%2C%2075%25%2C%2080%25%20Ethyl%20Alcohol%20and%20IPA.pdf,/msds-information,old pdf,"linked only from /MSDS.html: SAM 49435 , 49431 , 49428 Hand sanitizer 70%, 75%, 80% Ethyl Alcohol and IPA.pdf"
+/images/MSDS/SDS%20-%20SAM%2040996%20Liquid%20Hand%20Soap%20-%20Light%20Moisturizing%20Antibacterial_1%20(1).pdf,/msds-information,old pdf,linked only from /MSDS.html: SDS - SAM 40996 Liquid Hand Soap - Light Moisturizing Antibacterial_1 (1).pdf
+/images/MSDS/SDS%20-%20SAM%2048629%20-%20Hand%20Sanitizer%20BZK.pdf,/msds-information,old pdf,linked only from /MSDS.html: SDS - SAM 48629 - Hand Sanitizer BZK.pdf
+/images/MSDS/MSDS_%20Antibac%20Hand%20Soap_Sensitive(25402-MM).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Antibac Hand Soap_Sensitive(25402-MM).pdf
+/images/MSDS/MSDS_%20Antibacterial%20%20Hand%20Soap%20-%20Regular%20(9923).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Antibacterial  Hand Soap - Regular (9923).pdf
+/images/MSDS/MSDS_%20Antibacterial%20Hand%20Soap_Regular%20(25403-MM).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Antibacterial Hand Soap_Regular (25403-MM).pdf
+/images/MSDS/MSDS_%20Hand%20Sanitary%20Gel(21392).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Hand Sanitary Gel(21392).pdf
+/images/MSDS/MSDS_%20Hand%20Sanitizer_(21392).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Hand Sanitizer_(21392).pdf
+/images/MSDS/MSDS_%20Hand%20Sanitizer_Vitamin%20E_Moisturizers(21392).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Hand Sanitizer_Vitamin E_Moisturizers(21392).pdf
+/images/MSDS/MSDS_%20Spray%20Sanitizer-%20Sanitary%20Liquid(24573).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_ Spray Sanitizer- Sanitary Liquid(24573).pdf
+/images/MSDS/MSDS_Aloe%20%20Hand%20Sanitizer(21391).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_Aloe  Hand Sanitizer(21391).pdf
+/images/MSDS/MSDS_Antibac%20Foaming%20Hand%20Soap(23672).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_Antibac Foaming Hand Soap(23672).pdf
+/images/MSDS/MSDS_Antibacterial_Handsoap_Sensitive(15957).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_Antibacterial_Handsoap_Sensitive(15957).pdf
+/images/MSDS/MSDS_Hand%20Sanitizer%20Gel%20Fresh%20Scent(21392).pdf,/msds-information,old pdf,in the 2011-2012 sitemap.xml: MSDS_Hand Sanitizer Gel Fresh Scent(21392).pdf

@@ -56,12 +56,41 @@ rows += [
     ('/news.html', '/', 'old page', 'not linked anywhere on the old site (doc item 17)'),
 ]
 
+# Still answering 200 on the old server on 27.12.2026 but linked from no current old page
+# (found in the SEO check, user approved "Dodaj u listu"): an older copy of the MSDS page,
+# 3 PDFs linked only from that copy, and 11 MSDS PDFs from the 2011-2012 sitemap.xml.
+# All go to the MSDS page.
+rows.append(('/MSDS.html', '/msds-information', 'old page',
+             'older copy of the MSDS page, still in the old sitemap.xml'))
+for name in (
+    'SAM 49435 , 49431 , 49428 Hand sanitizer 70%, 75%, 80% Ethyl Alcohol and IPA.pdf',
+    'SDS - SAM 40996 Liquid Hand Soap - Light Moisturizing Antibacterial_1 (1).pdf',
+    'SDS - SAM 48629 - Hand Sanitizer BZK.pdf',
+):
+    rows.append(('/' + quote('images/MSDS/' + name, safe="/-_.~()&"), '/msds-information', 'old pdf',
+                 'linked only from /MSDS.html: ' + name))
+for name in (
+    'MSDS_ Antibac Hand Soap_Sensitive(25402-MM).pdf',
+    'MSDS_ Antibacterial  Hand Soap - Regular (9923).pdf',
+    'MSDS_ Antibacterial Hand Soap_Regular (25403-MM).pdf',
+    'MSDS_ Hand Sanitary Gel(21392).pdf',
+    'MSDS_ Hand Sanitizer_(21392).pdf',
+    'MSDS_ Hand Sanitizer_Vitamin E_Moisturizers(21392).pdf',
+    'MSDS_ Spray Sanitizer- Sanitary Liquid(24573).pdf',
+    'MSDS_Aloe  Hand Sanitizer(21391).pdf',
+    'MSDS_Antibac Foaming Hand Soap(23672).pdf',
+    'MSDS_Antibacterial_Handsoap_Sensitive(15957).pdf',
+    'MSDS_Hand Sanitizer Gel Fresh Scent(21392).pdf',
+):
+    rows.append(('/' + quote('images/MSDS/' + name, safe="/-_.~()&"), '/msds-information', 'old pdf',
+                 'in the 2011-2012 sitemap.xml: ' + name))
+
 if missing:
     sys.exit('PDF without uploaded asset: ' + ', '.join(missing))
 
 out = os.path.join(ROOT, 'build', 'redirects-301.csv')
 with open(out, 'w', newline='', encoding='utf-8') as f:
-    w = csv.writer(f)
+    w = csv.writer(f, lineterminator='\n')
     w.writerow(['old_path', 'redirect_to', 'type', 'note'])
     w.writerows(rows)
 print(len(rows), 'rows ->', out)

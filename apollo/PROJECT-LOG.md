@@ -570,5 +570,15 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Sadržaj | 1 H1 po strani, bez preskočenih nivoa naslova, 140 slika sa alt tekstom, `lang="en"`, čiste adrese (/about umesto /about.html) |
 | Sitemap / robots | `/sitemap.xml` 27 strana. Staging `robots.txt` = `Disallow: /` (webflow.io namerno sakriven od Google-a); zato PageSpeed SEO na stagingu 66 (`is-crawlable`), na pravom domenu nestaje |
 | Stari sajt | Naslov pretrpan ključnim rečima i imenima; robots.txt 404; sitemap iz 2011–2012 sa 34 adrese (12 strana već 404); Google Analytics UA-20473733-3 (Universal Analytics ne beleži podatke od jula 2023) |
-| Rupa u listi preusmerenja | Na starom serveru i dalje rade (200), a nisu u `build/redirects-301.csv`: `/MSDS.html` (stara kopija MSDS strane), 3 PDF-a linkovana samo sa nje, 11 starih `MSDS_*.pdf` iz sitemap-a 2011. Predlog: sve na `/msds-information` (čeka korisnika) |
+| Rupa u listi preusmerenja | Na starom serveru i dalje rade (200), a nisu u `build/redirects-301.csv`: `/MSDS.html` (stara kopija MSDS strane), 3 PDF-a linkovana samo sa nje, 11 starih `MSDS_*.pdf` iz sitemap-a 2011. Korisnik: "Dodaj u listu" → dodato, sve na `/msds-information` (vidi ispod) |
 | Za go-live | 301 lista; proveriti `https://www.apollocorp.com/robots.txt` (API za robots.txt traži Enterprise, 403); Global canonical URL u Webflow SEO podešavanjima; sitemap u Google Search Console; GA4 je pitanje za klijenta |
+
+### Lista preusmerenja dopunjena, 27. 12. 2026
+
+| Stavka | Rezultat |
+|---|---|
+| Odluka | Korisnik: "Dodaj u listu" |
+| Izmena | `tools/mkredirects.py` dopunjen sa 15 redova (`/MSDS.html`, 3 PDF-a linkovana samo sa nje, 11 `MSDS_*.pdf` iz sitemap-a 2011–2012), svi → `/msds-information`; generator sada piše `\n` kao i fajl u repou. `build/redirects-301.csv`: 67 → 82 reda, prethodnih 67 nepromenjeno |
+| Provera | Svih 15 starih adresa danas vraća 200 na starom sajtu; cilj `/msds-information` 200 na stagingu; 82 jedinstvene stare adrese, bez duplikata |
+| Go-live | Uneti 82 reda u Webflow (Site settings → Publishing → 301 redirects), pa `python3 tools/check-redirects.py https://www.apollocorp.com` |
+

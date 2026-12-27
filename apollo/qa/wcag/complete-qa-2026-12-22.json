@@ -197,7 +197,7 @@
  },
  "wcag20_summary": "26 pass, 12 not applicable, 0 fail (same as 17.12); 1.4.3 pass with margin after the 22.12 fix",
  "open": [
-  "At go-live: 67 redirects (build/redirects-301.csv), then tools/check-redirects.py; Webflow badge (region) disappears with a Site plan",
+  "At go-live: 82 redirects (67 + 15 added 27.12 after the SEO check) (build/redirects-301.csv), then tools/check-redirects.py; Webflow badge (region) disappears with a Site plan",
   "Client: AODA compliance report by 31.12.2026"
  ],
  "files": [
