@@ -559,3 +559,16 @@ Rezime (17. 12. 2026): 26 ispunjeno (3.1.1 uz ručnu stavku u Site settings), 12
 | Kontrast | Prolazi sa rezervom: najlošiji piksel ≥ 5.1:1 (običan tekst), ≥ 3.48:1 (veliki), merenje posle objave 22. 12. |
 | Memo | Footer ACCESSIBILITY kolona na 27/27, /accessibility sve sekcije, Careers accommodation |
 | Zapis | `qa/wcag/complete-qa-2026-12-22.json`, `qa/wcag/fullcmp-2026-12-22.json` |
+
+## SEO provera, 27. 12. 2026 (staging, samo čitanje)
+
+| Stavka | Rezultat |
+|---|---|
+| Naslovi i opisi | 27/27 strana: svaki naslov i opis jedinstven; naslov 37–59 znakova, opis 87–154 |
+| Društvene mreže | Open Graph + Twitter kartica na 27/27, slika 1200×630 |
+| Strukturisani podaci | Home: Organization + WebSite; ostalih 26: BreadcrumbList; svi se ispravno čitaju |
+| Sadržaj | 1 H1 po strani, bez preskočenih nivoa naslova, 140 slika sa alt tekstom, `lang="en"`, čiste adrese (/about umesto /about.html) |
+| Sitemap / robots | `/sitemap.xml` 27 strana. Staging `robots.txt` = `Disallow: /` (webflow.io namerno sakriven od Google-a); zato PageSpeed SEO na stagingu 66 (`is-crawlable`), na pravom domenu nestaje |
+| Stari sajt | Naslov pretrpan ključnim rečima i imenima; robots.txt 404; sitemap iz 2011–2012 sa 34 adrese (12 strana već 404); Google Analytics UA-20473733-3 (Universal Analytics ne beleži podatke od jula 2023) |
+| Rupa u listi preusmerenja | Na starom serveru i dalje rade (200), a nisu u `build/redirects-301.csv`: `/MSDS.html` (stara kopija MSDS strane), 3 PDF-a linkovana samo sa nje, 11 starih `MSDS_*.pdf` iz sitemap-a 2011. Predlog: sve na `/msds-information` (čeka korisnika) |
+| Za go-live | 301 lista; proveriti `https://www.apollocorp.com/robots.txt` (API za robots.txt traži Enterprise, 403); Global canonical URL u Webflow SEO podešavanjima; sitemap u Google Search Console; GA4 je pitanje za klijenta |
