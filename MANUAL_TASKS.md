@@ -4,6 +4,12 @@ Ažurirano: 10.11.2026 (faza 0). Webflow API na ovom planu ne može: 301 preusme
 greška `not_enterprise_plan_site`), sitemap kontrole po stranici (403) i podešavanja sajta (global canonical, auto sitemap).
 Putanje u meniju proverite u trenutnom Webflow interfejsu. Nazivi se ponekad menjaju.
 
+## Dva nova bloga (30.12.2026): pre objave na www
+Uneta su i objavljena samo na staging. Detalji u CHANGELOG-u 30.12.
+- [ ] **Thumbnail slika za oba posta** (CMS → Blogs → post → Thumbnail Image, sa alt tekstom). Bez nje je ispod naslova prazan tamni okvir, kartica na /blog nema sliku, a deljenje na LinkedIn/X nema sliku (og:image prazan).
+- [ ] Po želji promeniti datum (polje Date, sada 30.12.2026) i uključiti „Featured“ prekidače ako postovi treba da budu na Home ili Resources.
+- [ ] **Objava**: ako cookie settings v2 još ne ide na www („Ne još“), ne objavljuj ceo sajt. Objavi samo stavke: CMS → FAQs → označi 10 novih pitanja (spisak u `notes/blogs-2026-12-30/created-ids.md`) → Publish; zatim CMS → Blogs → označi 2 posta → Publish. FAQ stavke moraju da budu objavljene, inače je FAQ blok na www prazan. Ako cookie v2 može na www, običan Publish celog sajta objavljuje sve zajedno.
+
 ## Cookie banner i Cookie settings (04.12.2026)
 Napravljeno na stagingu. Detalji u CHANGELOG-u 04.12.
 - **Tekst na odobrenje, pa pravni pregled pre lansiranja**: banner (EU i SAD), prozor „Cookie settings“, stranica Cookie Policy i rečenica u Privacy Policy. Copy nije finalan.

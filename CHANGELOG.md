@@ -3,6 +3,30 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 30.12.2026: Dva nova bloga iz Word dokumenata (samo staging)
+Tvoja poruka „treba da mi dodas 2 nova bloga… Nemoj ti da publishas na production“. Objava samo na staging (taskovi `4dbb98cc-…` i `9741d361-…`), www nije diran. Ništa postojeće nije menjano: sve stavke su nove, ID-jevi su u `notes/blogs-2026-12-30/created-ids.md` (za vraćanje: obrisati te stavke).
+
+| Post | Slug | Autor | Read time | FAQ |
+|---|---|---|---|---|
+| Best Easy Website Builder: 8 Picks and Where Each One Stops | `best-easy-website-builder-8-picks-and-where-each-one-stops` | Aleksandar Dumic | 18 min | 5 novih |
+| SaaS Webflow Agency: How to Pick One That Fits Your Team | `saas-webflow-agency-how-to-pick-one-that-fits-your-team` | Danilo Stikovic | 17 min | 5 novih |
+
+Polja (Blogs `6aba6bc07d6279b4b5617769`, postojeća polja, nova nisu dodavana):
+- Name = H1 iz dokumenta; Meta title = Name + „ | Nues“; Meta description iz reda „Meta description:“; Short description = isti tekst (dokument nema poseban).
+- Content: tekst dokumenta od uvoda do „The Short Version“ (H2/H3, liste, bold, linkovi). TL;DR, FAQ i „About the Author“ nisu u Content-u jer ih šablon prikazuje iz svojih polja (Key takeaways, FAQ blok, autor iz Teams).
+- TL;DR: 5 tačaka iz dokumenta (šablon ih deli po rečenicama, ispadne tačno 5).
+- Tabele: isti „NUES TABLE EMBED“ kao u postojećim postovima. Tabela sa 5 kolona ima min-width 680 px, da stane u kolonu teksta na računaru od 1280 px naviše (sa 900 px se poslednja kolona sekla); na tabletu i telefonu se skroluje u stranu, kao ostale.
+- Interni linkovi relativni (`/lets-talk`, `/pricing`, `/our-work/...`, `/blog/...`, svi vraćaju 200), spoljni u novom tabu. CTA rečenice su ostale kao u dokumentu: link na kraju pasusa.
+- Category: Webflow (oba). Date (`custom-date`): 30.12.2026. Featured prekidači isključeni (postovi su na /blog, ne na Home/Resources).
+- Thumbnail: prazan, dokumenti nemaju sliku. Na stranici se vidi prazan tamni okvir ispod naslova, a `og:image` i slika u schemi su prazni: slika mora da se doda pre objave na www.
+- FAQs (`6aba6bc07d6279b4b5617810`): 10 novih pitanja (Question + Answer), vezana za postove redom kao u dokumentu.
+
+Provera na stagingu (`notes/blogs-2026-12-30/tools/check.js`; slike u `notes/blogs-2026-12-30/`):
+- Tekst Content-a, Key takeaways i FAQ identični dokumentu; broj H2/H3/lista/tačaka/linkova isti; nema praznih pasusa ni blockquote ostataka iz Word-a.
+- Bullet tačke izgledaju isto kao u postojećem postu (Webflow vs Squarespace): zelena tačka #5bd3a9, 10 px na računaru i 8 px na telefonu, poravnata sa prvim redom.
+- Sadržaj članka (In this Article) sa 8 H2, FAQPage schema sa 5 pitanja, autor, datum, read time, kategorija, 3 povezana posta.
+- 1440, 768, 375 i 320 px: bez skrola u stranu, bez JS grešaka; tabele staju na računaru, na telefonu se skroluju sa senkom desno.
+
 ## 24.12.2026: Cookie settings u Pavlovom dizajnu, sa našom funkcionalnošću (samo staging)
 Tvoje „Napravi na stagingu“ (posle skice `notes/cookie-modal-skica-2026-12-24/skica.png`). Objava samo na staging (task `826e9d4b-…`), www nije diran. Backup: `backup/cookie-modal-v2-2026-12-24/` (objavljeni HTML staginga i www, markup prozora, stilovi koji su menjani, site footer kod).
 
