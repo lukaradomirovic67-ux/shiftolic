@@ -7,8 +7,8 @@ const W = process.env.W || 'https://nues-v2-0b5daf042c4fc951d8bc2555a97d416.webf
 const DIR = __dirname + '/..';
 const REF = '/blog/webflow-vs-squarespace-in-2026-when-each-one-makes-sense';
 const POSTS = [
-  { key: 'a', file: 'best-easy-website-builder.json', author: 'Aleksandar Dumic', cols: 5, thumb: 'best-easy-website-builder-share.webp' },
-  { key: 'b', file: 'saas-webflow-agency.json', author: 'Danilo Stikovic', cols: 3, thumb: 'saas-webflow-agency-share.webp' },
+  { key: 'a', file: 'best-easy-website-builder.json', author: 'Aleksandar Dumic', cols: 5, thumb: 'best-easy-website-builder-share-v2.webp' },
+  { key: 'b', file: 'saas-webflow-agency.json', author: 'Danilo Stikovic', cols: 3, thumb: 'saas-webflow-agency-share-v2.webp' },
 ];
 let fails = 0; const ok = (c, m) => { console.log((c ? 'OK   ' : 'FAIL ') + m); if (!c) fails++; };
 const norm = s => s.replace(/\s+/g, ' ').trim();

@@ -3,6 +3,20 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 31.12.2026 (2): Thumbnail slike v2, mirnije i čistije (samo staging)
+Tvoja poruka „previse su mozda i sareci vidi kako su clean ovi sto vec imamo“. Objava samo na staging (task `569dd689-…`), www nije diran.
+
+| Post | v1 (zamenjena) | v2 (sada) |
+|---|---|---|
+| Best Easy Website Builder | browser sa puno UI linija, 3 kocke, 2 svetleće linije, roze/ljubičasto/plavo | jedna tamna ploča sajta od belih blokova; poslednji blok (jedina boja, ljubičasta) kursor stavlja na mesto |
+| SaaS Webflow Agency | 3 kartice sa UI detaljima, zelene kvačice, reflektor, 2 linije | tri pločice: bočne tamne, srednja bela sa plavim Webflow znakom i malom plavom kvačicom |
+
+- Isti princip kao postojeće slike: 1-2 velika predmeta u sredini, skoro crn fon, najviše jedna boja, mek odsjaj na podu, bez sitnih UI detalja.
+- Alt nepromenjen. Fajlovi 1920×1080 WebP, 23 KB i 26 KB (`*-share-v2.webp`, novo ime da keš ne prikaže stare). Kopije u `notes/blogs-2026-12-30/thumbnails/`.
+- Asset-i u biblioteci: `6b35b32089d77c6fc210b57d`, `6b35b3208aa32995c819f5ad`; CMS kopije `6b35b34d9416837a4635eb03`, `…eafe`. Asset-i iz v1 (biblioteka `6b35b08789d77c6fc20f7d6d`, `6b35b087b277c24fbff56ce4` i CMS kopije `6b35b0c9ae9a63663e106604`, `…6607`) se više ne koriste, nisu brisani.
+- Provera (`tools/check.js`, ALL OK): nova slika u hero okviru, na /blog karticama, u `og:image` i BlogPosting schemi.
+- Za vraćanje na v1: u polje `thumbnail-image` vratiti v1 URL iz unosa ispod.
+
 ## 31.12.2026: Thumbnail slike za dva nova bloga (samo staging)
 Tvoja poruka „mozes ti da napravis thumnail slike… i ubaci slobodno“. Objava samo na staging (task `f997622b-…`), www nije diran.
 
