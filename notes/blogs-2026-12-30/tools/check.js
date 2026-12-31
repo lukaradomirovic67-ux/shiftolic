@@ -7,8 +7,8 @@ const W = process.env.W || 'https://nues-v2-0b5daf042c4fc951d8bc2555a97d416.webf
 const DIR = __dirname + '/..';
 const REF = '/blog/webflow-vs-squarespace-in-2026-when-each-one-makes-sense';
 const POSTS = [
-  { key: 'a', file: 'best-easy-website-builder.json', author: 'Aleksandar Dumic', cols: 5 },
-  { key: 'b', file: 'saas-webflow-agency.json', author: 'Danilo Stikovic', cols: 3 },
+  { key: 'a', file: 'best-easy-website-builder.json', author: 'Aleksandar Dumic', cols: 5, thumb: 'best-easy-website-builder-share.webp' },
+  { key: 'b', file: 'saas-webflow-agency.json', author: 'Danilo Stikovic', cols: 3, thumb: 'saas-webflow-agency-share.webp' },
 ];
 let fails = 0; const ok = (c, m) => { console.log((c ? 'OK   ' : 'FAIL ') + m); if (!c) fails++; };
 const norm = s => s.replace(/\s+/g, ' ').trim();
@@ -123,7 +123,11 @@ const inspect = p => p.evaluate(() => {
         ok(s.related.length === 3, 'related posts: ' + s.related.length);
         ok(s.links.every(l => l.href.startsWith('/') ? l.target !== '_blank' : l.target === '_blank'), 'internal links same tab, external new tab');
         ok(s.links.every(l => /underline/.test(l.deco)), 'all links underlined');
-        ok(!s.ogImage, 'og:image empty (no thumbnail yet): "' + s.ogImage + '"');
+        ok((s.ogImage || '').includes(post.thumb), 'og:image is the thumbnail: "' + s.ogImage + '"');
+        const hm = s.heroMedia;
+        ok(hm && hm.img && hm.img.src.includes(post.thumb) && hm.img.w > 0 && hm.img.display !== 'none', 'hero shows the thumbnail' + (hm && hm.img ? ` (${hm.img.w}px wide, box ${hm.box.w}x${hm.box.h})` : ''));
+        const sch = await p.$$eval('script[type="application/ld+json"]', ss => ss.map(x => x.textContent).join(' '));
+        ok(sch.includes(post.thumb), 'BlogPosting schema image is the thumbnail');
       }
       // bullets must look like the reference post
       const rb = vp.phone ? refBPh : refB;
@@ -153,11 +157,11 @@ const inspect = p => p.evaluate(() => {
       await c.close();
     }
   }
-  // blog listing: new posts show up, card without image
+  // blog listing: new posts show up with their thumbnails
   { const { c, p, errs } = await open(b, '/blog');
     const cards = await p.$$eval('a.blog-card_component, .blog-card_component', as => as.map(a => ({ t: a.textContent.replace(/\s+/g, ' ').trim(), href: a.getAttribute('href'), img: (a.querySelector('img') || {}).src || '' })));
     for (const post of POSTS) { const d = JSON.parse(fs.readFileSync(DIR + '/' + post.file, 'utf8')); const card = cards.find(x => x.t.includes(d.name));
-      ok(!!card, '/blog lists: ' + d.name + (card ? ` (img "${card.img}")` : '')); }
+      ok(!!card && card.img.includes(post.thumb), '/blog card shows the thumbnail: ' + d.name + (card ? ` (img "${card.img}")` : '')); }
     const el = await p.$('text=' + JSON.parse(fs.readFileSync(DIR + '/' + POSTS[0].file, 'utf8')).name);
     if (el) { await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(600); await p.screenshot({ path: DIR + '/blog-listing.png' }); }
     ok(errs.length === 0, '/blog no JS errors'); await c.close(); }

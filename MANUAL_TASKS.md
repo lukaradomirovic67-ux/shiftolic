@@ -6,7 +6,7 @@ Putanje u meniju proverite u trenutnom Webflow interfejsu. Nazivi se ponekad men
 
 ## Dva nova bloga (30.12.2026): pre objave na www
 Uneta su i objavljena samo na staging. Detalji u CHANGELOG-u 30.12.
-- [ ] **Thumbnail slika za oba posta** (CMS → Blogs → post → Thumbnail Image, sa alt tekstom). Bez nje je ispod naslova prazan tamni okvir, kartica na /blog nema sliku, a deljenje na LinkedIn/X nema sliku (og:image prazan).
+- [x] **Thumbnail slika za oba posta**: ubačene 31.12 na staging (moje 3D slike u stilu ostalih). Ako ti se ne sviđaju, zameni u CMS → Blogs → post → Thumbnail Image (i alt).
 - [ ] Po želji promeniti datum (polje Date, sada 30.12.2026) i uključiti „Featured“ prekidače ako postovi treba da budu na Home ili Resources.
 - [ ] **Objava**: ako cookie settings v2 još ne ide na www („Ne još“), ne objavljuj ceo sajt. Objavi samo stavke: CMS → FAQs → označi 10 novih pitanja (spisak u `notes/blogs-2026-12-30/created-ids.md`) → Publish; zatim CMS → Blogs → označi 2 posta → Publish. FAQ stavke moraju da budu objavljene, inače je FAQ blok na www prazan. Ako cookie v2 može na www, običan Publish celog sajta objavljuje sve zajedno.
 

@@ -3,6 +3,20 @@
 Svaka izmena u Webflow-u: šta, gde (stranica, kolekcija ili element ID), staro → novo, zašto.
 Stanje pre svih izmena je u `backup/` (10.11.2026).
 
+## 31.12.2026: Thumbnail slike za dva nova bloga (samo staging)
+Tvoja poruka „mozes ti da napravis thumnail slike… i ubaci slobodno“. Objava samo na staging (task `f997622b-…`), www nije diran.
+
+| Post (Blogs item) | Slika | Alt |
+|---|---|---|
+| Best Easy Website Builder (`6b359898ea0caf9f4ffedcdf`) | browser prozor složen od blokova, jedna kartica se kursorom prevlači na svoje mesto | `Best Easy Website Builder article cover` |
+| SaaS Webflow Agency (`6b3598dfef53856038fd6c53`) | tri kartice agencija, srednja pod reflektorom sa Webflow znakom i kvačicom | `SaaS Webflow Agency article cover` |
+
+- **Polje:** `thumbnail-image` null → nova slika (backup u `notes/blogs-2026-12-30/backup-before-thumbnails.md`; za vraćanje polje opet na null).
+- **Kako su napravljene:** 3D scena u browseru (three.js, `notes/blogs-2026-12-30/tools/thumbs.html` + `render-thumbs.js`) u stilu postojećih naslovnih slika: tamni fon, ljubičasto-rozi sjaj, sjajni objekti, reflektujući pod. Webflow znak je pravi SVG iz footera sajta, ne crtan. Bez AI generatora (Higgsfield 0 kredita, Figma troši AI kredite).
+- **Fajl:** 1920×1080 WebP (49 KB i 43 KB), isto kao novije slike (`*-share.webp`). Kopije u `notes/blogs-2026-12-30/thumbnails/`.
+- **Asset-i:** otpremljeni u biblioteku (`6b35b08789d77c6fc20f7d6d`, `6b35b087b277c24fbff56ce4`); Webflow je za CMS polje napravio svoje kopije (`6b35b0c9ae9a63663e106604`, `…6607`). Originali u biblioteci se ne koriste, nisu brisani.
+- **Provera (`tools/check.js`, ALL OK):** slika u hero okviru ispod naslova (desktop i telefon), na /blog karticama, u `og:image` i u BlogPosting schemi; tekst, bullet-i, tabele i FAQ nepromenjeni.
+
 ## 30.12.2026: Dva nova bloga iz Word dokumenata (samo staging)
 Tvoja poruka „treba da mi dodas 2 nova bloga… Nemoj ti da publishas na production“. Objava samo na staging (taskovi `4dbb98cc-…` i `9741d361-…`), www nije diran. Ništa postojeće nije menjano: sve stavke su nove, ID-jevi su u `notes/blogs-2026-12-30/created-ids.md` (za vraćanje: obrisati te stavke).
 
